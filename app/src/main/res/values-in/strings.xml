@@ -1,0 +1,269 @@
+<resources>
+    <string name="app_name">Trecho</string>
+    <string name="accessibility_service_label">Trecho · Layar jeda</string>
+    <string name="accessibility_service_description">Mengecek saat kamu membuka aplikasi yang dijeda agar Trecho bisa menampilkan layar jalan kaki. Tidak pernah membaca layarmu dan bekerja sepenuhnya offline.</string>
+
+    <!-- Aksi umum -->
+    <string name="back">Kembali</string>
+    <string name="save">Simpan</string>
+    <string name="cancel">Batal</string>
+    <string name="close">Tutup</string>
+    <string name="not_now">Nanti saja</string>
+    <string name="step_progress">Langkah %1$d dari %2$d</string>
+    <string name="steps_goal_suffix">/ %1$s langkah</string>
+
+    <!-- Notifikasi -->
+    <string name="notif_channel_progress_name">Progres jalan harian</string>
+    <string name="notif_channel_progress_desc">Notifikasi tenang saat Trecho menghitung langkah harianmu.</string>
+    <string name="notif_channel_goal_name">Jalan selesai</string>
+    <string name="notif_channel_goal_desc">Satu notifikasi lembut saat target harianmu tercapai.</string>
+    <string name="notif_channel_done_name">Jalan hari ini selesai</string>
+    <string name="notif_channel_done_desc">Muncul setelah jalanmu selesai. Geser untuk menyingkirkannya kalau mau; Trecho tetap menghitung.</string>
+    <plurals name="notif_progress_locked">
+        <item quantity="other">Sekitar %1$d mnt lagi · %2$s / %3$s langkah</item>
+    </plurals>
+    <plurals name="notif_progress_done">
+        <item quantity="other">Jalan selesai · %1$s langkah hari ini</item>
+    </plurals>
+    <string name="notif_progress_rest_day">Hari istirahat · Aktif lagi otomatis besok</string>
+    <string name="notif_progress_moment">%1$s terbuka sebentar · sisa %2$s</string>
+    <string name="notif_goal_title">Jalan hari ini selesai</string>
+    <string name="notif_goal_body">Aplikasimu terbuka bebas untuk sisa hari ini.</string>
+
+    <!-- Orientasi -->
+    <string name="onb_1_title">Jalan dulu. Baru buka aplikasimu.</string>
+    <string name="onb_1_body">Pilih aplikasi seperti Instagram atau TikTok. Trecho menjedanya sampai kamu jalan kaki sebentar setiap hari.</string>
+    <string name="onb_1_seal">Gratis · Tanpa akun · Tanpa internet</string>
+    <string name="onb_start">Mulai</string>
+    <string name="onb_next">Lanjut</string>
+    <string name="onb_skip_for_now">Lewati dulu</string>
+    <string name="onb_done">Siap dipakai</string>
+    <string name="onb_done_later">Selesaikan nanti</string>
+    <string name="onb_2_title">Seberapa jauh kamu mau jalan tiap hari?</string>
+    <string name="onb_2_body">Mulai yang ringan dulu. Simpan ponsel di saku—langkah dihitung otomatis. Kamu bisa ubah kapan saja.</string>
+    <string name="onb_3_title">Aplikasi mana yang mau dijeda?</string>
+    <string name="onb_3_body">Telepon, SMS, kontak, dan peta selalu tetap terbuka.</string>
+    <string name="onb_apps_none_hint">Pilih minimal 1 aplikasi agar Trecho tahu apa yang perlu dijeda.</string>
+    <plurals name="onb_apps_selected_count">
+        <item quantity="other">%1$d aplikasi dipilih</item>
+    </plurals>
+    <string name="onb_4_title">Aktifkan izin</string>
+    <string name="onb_4_body">Beberapa izin singkat agar Trecho bisa menghitung langkah dan menjeda aplikasi pilihanmu.</string>
+    <string name="onb_perm_steps_title">Hitung langkahmu</string>
+    <string name="onb_perm_steps_sub">Memakai penghitung langkah bawaan ponselmu.</string>
+    <string name="onb_perm_notif_title">Notifikasi progres</string>
+    <string name="onb_perm_notif_sub">Menjaga penghitungan tetap stabil dan memberi tahu saat selesai.</string>
+    <string name="onb_perm_usage_title">Ketahui saat aplikasi yang dijeda dibuka</string>
+    <string name="onb_perm_usage_sub">Cari Trecho di daftar lalu aktifkan.</string>
+    <string name="onb_perm_overlay_title">Tampilkan layar jeda</string>
+    <string name="onb_perm_overlay_sub">Mengizinkan Trecho muncul di atas aplikasi yang dijeda.</string>
+    <string name="onb_perm_acc_title">Tampilkan layar jeda</string>
+    <string name="onb_perm_acc_sub">Hanya mengecek aplikasi apa yang dibuka; tidak pernah membaca layarmu.</string>
+    <string name="onb_perm_done">Selesai</string>
+    <string name="onb_perm_allow">Izinkan</string>
+    <string name="onb_perm_turn_on">Aktifkan</string>
+    <string name="onb_perm_missing_hint">Aktifkan izin di atas agar Trecho bisa bekerja.</string>
+    <string name="disclosure_usage_title">Izinkan akses penggunaan</string>
+    <string name="disclosure_usage_body">Trecho hanya mengecek aplikasi apa yang sedang terbuka agar bisa menjeda pilihanmu. Di layar berikutnya, cari Trecho lalu aktifkan.</string>
+    <string name="disclosure_overlay_title">Izinkan tampil di atas aplikasi lain</string>
+    <string name="disclosure_overlay_body">Ini memungkinkan Trecho menampilkan layar jalan kaki saat aplikasi yang dijeda dibuka. Di layar berikutnya, cari Trecho lalu aktifkan.</string>
+    <string name="disclosure_restricted_tip">Jika Android menampilkan “Setelan terbatas”: buka Setelan → Aplikasi → Trecho → ⋮ → Izinkan setelan terbatas.</string>
+    <string name="disclosure_title">Izinkan layar jeda</string>
+    <string name="disclosure_body">Trecho hanya mendeteksi saat aplikasi yang dijeda dibuka untuk menampilkan layar jalan kaki. Tidak pernah membaca layarmu dan sepenuhnya offline.</string>
+    <string name="disclosure_accept">Buka setelan</string>
+
+    <!-- Preset -->
+    <string name="preset_get_up">Bangun saja</string>
+    <string name="preset_short">Singkat</string>
+    <string name="preset_gentle">Disarankan</string>
+    <string name="preset_nice">Jalan santai</string>
+    <string name="preset_long">Jauh</string>
+    <string name="preset_marathon">Maraton</string>
+    <plurals name="approx_min">
+        <item quantity="other">Sekitar %1$d mnt</item>
+    </plurals>
+    <plurals name="steps_count">
+        <item quantity="other">%1$s langkah</item>
+    </plurals>
+
+    <!-- Beranda -->
+    <plurals name="home_greeting_almost">
+        <item quantity="other">Hampir sampai · sekitar %1$d mnt lagi</item>
+    </plurals>
+    <plurals name="home_greeting_locked">
+        <item quantity="other">Sekitar %1$d mnt lagi</item>
+    </plurals>
+    <string name="home_greeting_done">Jalan selesai · Aplikasi terbuka hari ini</string>
+    <string name="home_greeting_rest_day">Hari istirahat · Terbuka sampai besok</string>
+    <string name="home_walk_tip">Simpan ponsel di saku—langkah dihitung otomatis.</string>
+    <string name="home_rest_day_resume">Aktifkan Trecho lagi hari ini</string>
+    <string name="home_rest_day_link">Mau libur hari ini?</string>
+    <string name="rest_day_confirm_title">Libur hari ini?</string>
+    <string name="rest_day_confirm_body">Semua aplikasimu terbuka sampai besok, lalu Trecho aktif lagi otomatis. Cocok saat sakit, bepergian, atau butuh istirahat.</string>
+    <string name="rest_day_confirm_yes">Ya, libur hari ini</string>
+    <string name="rest_day_confirm_no">Tetap jalan</string>
+    <string name="diary_rest_day">Hari istirahat</string>
+    <string name="settings_rest_day_title">Libur hari ini</string>
+    <string name="settings_rest_day_off">Biarkan semua aplikasi terbuka hari ini jika sakit, bepergian, atau butuh istirahat</string>
+    <string name="settings_rest_day_on">Terbuka hari ini · Aktif lagi otomatis besok</string>
+    <string name="home_perm_banner_title">Layar jeda belum aktif</string>
+    <string name="home_perm_banner_body">Aktifkan izin Trecho agar aplikasi pilihanmu tetap dijeda.</string>
+    <string name="home_perm_banner_btn">Aktifkan</string>
+    <string name="home_steps_perm_banner_title">Langkah belum dihitung</string>
+    <string name="home_steps_perm_banner_body">Izinkan penghitungan langkah agar Trecho bisa melacak jalanmu.</string>
+    <string name="home_steps_perm_banner_btn">Izinkan</string>
+    <string name="home_no_sensor_banner">Ponsel ini tidak memiliki sensor langkah bawaan.</string>
+    <string name="home_moment_active">%1$s terbuka sebentar · sisa %2$s</string>
+    <string name="home_moment_end">Jeda sekarang</string>
+    <string name="home_streak_title">Seminggu penuh jalan kaki!</string>
+    <plurals name="home_streak_body">
+        <item quantity="other">Mau naikkan target harian ke %1$s langkah (sekitar %2$d mnt)?</item>
+    </plurals>
+    <string name="home_streak_yes">Ya, naikkan</string>
+    <string name="home_streak_no">Biarkan saja</string>
+    <string name="home_resting_title">Dijeda sampai selesai jalan</string>
+    <string name="home_resting_done_title">Terbuka untuk hari ini</string>
+    <string name="home_resting_empty">Pilih aplikasi yang mau dijeda sampai kamu selesai jalan</string>
+    <plurals name="home_resting_locked_count">
+        <item quantity="other">%1$d aplikasi dijeda sampai jalan selesai</item>
+    </plurals>
+    <plurals name="home_resting_done_count">
+        <item quantity="other">%1$d aplikasi siap dibuka kapan saja</item>
+    </plurals>
+    <string name="home_more_apps">+%1$d</string>
+    <string name="home_change">Ubah</string>
+    <string name="home_week_title">Minggumu</string>
+    <string name="home_see_diary">Catatan jalan</string>
+    <string name="home_dot_legend">Titik = membuka aplikasi lebih awal</string>
+
+    <!-- Aplikasi -->
+    <string name="apps_title">Aplikasi dijeda</string>
+    <string name="apps_intro">Aktifkan aplikasi yang mau dijeda sampai target jalan harianmu tercapai.</string>
+    <string name="apps_search_hint">Cari aplikasi…</string>
+    <string name="apps_section_selected">Dijeda</string>
+    <string name="apps_section_suggested">Disarankan</string>
+    <string name="apps_section_other">Aplikasi lain</string>
+    <string name="apps_status_locked">Dijeda sampai selesai jalan</string>
+    <string name="apps_status_open">Selalu terbuka</string>
+    <plurals name="apps_show_all">
+        <item quantity="other">Tampilkan semua aplikasi (%1$d)</item>
+    </plurals>
+    <string name="apps_hide_other">Tampilkan lebih sedikit</string>
+    <string name="apps_chat_caution">Aplikasi chat: biarkan mati jika dibutuhkan untuk keluarga atau keperluan penting.</string>
+    <string name="apps_protected_footer">Telepon, SMS, kontak, peta, dan setelan ponsel selalu bisa dipakai.</string>
+    <string name="confirm_unblock_title">Berhenti menjeda %1$s?</string>
+    <plurals name="confirm_unblock_body">
+        <item quantity="other">Masih ada sekitar %1$d mnt jalan hari ini. Ini akan menghapusnya dari daftar jeda.</item>
+    </plurals>
+    <string name="confirm_unblock_yes">Hapus dari daftar</string>
+    <string name="confirm_unblock_no">Tetap dijeda</string>
+    <plurals name="confirm_goal_title">
+        <item quantity="other">Turunkan target harian ke %1$s langkah?</item>
+    </plurals>
+    <plurals name="confirm_goal_body">
+        <item quantity="other">Masih tersisa sekitar %1$d mnt hari ini. Turunkan target harian sekarang?</item>
+    </plurals>
+    <string name="confirm_yes">Ya, ubah sekarang</string>
+    <string name="confirm_cancel">Biarkan saja</string>
+
+    <!-- Catatan -->
+    <string name="diary_title">Catatan jalan</string>
+    <plurals name="diary_summary">
+        <item quantity="other">Jalan selesai (%1$d dari %2$d hari)</item>
+    </plurals>
+    <string name="diary_today">Hari ini</string>
+    <string name="diary_yesterday">Kemarin</string>
+    <string name="diary_goal_reached">Target tercapai</string>
+    <string name="diary_in_progress">Sedang berjalan</string>
+    <plurals name="diary_moment_count">
+        <item quantity="other">Membuka aplikasi lebih awal %1$d kali</item>
+    </plurals>
+    <plurals name="diary_went_back_count">
+        <item quantity="other">Kembali %1$d kali tanpa membuka</item>
+    </plurals>
+    <string name="diary_no_note">Tanpa catatan</string>
+
+    <!-- Setelan -->
+    <string name="settings_title">Setelan</string>
+    <string name="settings_walk_title">Target jalan harian</string>
+    <plurals name="settings_walk_sub">
+        <item quantity="other">%1$s langkah · sekitar %2$d mnt</item>
+    </plurals>
+    <string name="settings_apps_title">Aplikasi dijeda</string>
+    <plurals name="settings_apps_sub">
+        <item quantity="other">%1$d aplikasi dijeda</item>
+    </plurals>
+    <string name="settings_day_title">Waktu reset harian</string>
+    <string name="settings_day_reset_sub">Langkah kembali ke 0 dan aplikasi dijeda lagi pukul %1$s.</string>
+    <string name="settings_permissions_title">Izin ponsel &amp; baterai</string>
+    <string name="settings_perm_steps_btn">Penghitungan langkah</string>
+    <string name="settings_how_title">Privasi &amp; tentang</string>
+    <string name="settings_how_body">Trecho menghitung langkah lewat sensor ponsel dan hanya menjeda aplikasi pilihanmu. Tanpa akun, tanpa iklan, dan sepenuhnya offline.</string>
+    <string name="settings_battery_btn">Tetap aktif di latar belakang</string>
+    <string name="settings_battery_sub">Mencegah Android menghentikan hitungan langkah saat layar mati</string>
+    <string name="battery_dialog_title">Jaga Trecho tetap aktif</string>
+    <string name="battery_dialog_body">Di layar berikutnya, cari Trecho lalu pilih Tidak dibatasi (atau Jangan optimalkan) agar langkahmu tetap terhitung seharian.</string>
+    <string name="battery_dialog_open">Buka setelan baterai</string>
+    <string name="settings_dynamic_color">Ikuti warna wallpaper ponsel</string>
+    <string name="settings_language_title">Bahasa</string>
+    <string name="settings_language_system">Bahasa ponsel</string>
+    <string name="onb_language_offer">Pakai bahasa Indonesia</string>
+    <string name="onb_language_offer_dismiss">Nanti saja</string>
+    <string name="settings_acc_btn">Izin layar jeda</string>
+    <string name="settings_status_on">Aktif</string>
+    <string name="settings_status_off">Nonaktif</string>
+    <string name="settings_license">Aplikasi gratis &amp; sumber terbuka · v%1$s</string>
+    <string name="settings_credit_prefix">Dibuat dengan ❤️‍🔥 oleh </string>
+    <string name="settings_credit_domain">heyanabelle</string>
+    <string name="settings_debug_title">Simulator emulator (Debug)</string>
+    <string name="settings_debug_reboot">Simulasikan restart</string>
+    <string name="settings_debug_next_day">Hari berikutnya</string>
+    <string name="settings_debug_streak">Simulasikan 7 hari berturut</string>
+    <string name="settings_debug_preview_pause">Pratinjau layar jeda</string>
+
+    <!-- Layar jeda -->
+    <string name="pause_headline">%1$s sedang dijeda</string>
+    <plurals name="pause_body">
+        <item quantity="other">Sekitar %1$d mnt jalan lagi untuk membuka</item>
+    </plurals>
+    <string name="cue_start">Mulai dengan langkah pertama.</string>
+    <string name="cue_early">Awal yang bagus. Terus jalan.</string>
+    <string name="cue_halfway">Sudah lewat setengah jalan.</string>
+    <string name="cue_almost">Hampir sampai—tinggal beberapa langkah lagi.</string>
+    <string name="pause_primary">Kembali</string>
+    <string name="pause_secondary">Perlu buka darurat?</string>
+    <string name="sheet_note_hint">Untuk apa? (opsional)</string>
+    <string name="sheet_later">Batal</string>
+    <string name="celebrate_pause_title">Jalan selesai!</string>
+    <string name="celebrate_pause_opening">Membuka %1$s…</string>
+    <string name="celebrate_break_title">Istirahat selesai!</string>
+    <string name="celebrate_home_badge">Jalan selesai · Aplikasi terbuka</string>
+    <string name="rest_day_reserve_zero">Belum ada hari istirahat bulan ini. Tidak ada batas—hanya pengingat agar ritmemu terjaga.</string>
+    <plurals name="rest_day_reserve_used">
+        <item quantity="other">Kamu sudah libur %1$d hari bulan ini (tidak ada batas, hanya pengingat).</item>
+    </plurals>
+    <string name="settings_session_break_title">Pengingat jeda saat lama scroll</string>
+    <string name="settings_session_break_body">Opsional. Setelah lama diam memakai aplikasi terpilih, meminta 250 langkah (sekitar 2 mnt) untuk bergerak dan istirahatkan mata. Memakainya sambil berjalan tidak dihitung.</string>
+    <string name="settings_session_break_off">Mati</string>
+    <plurals name="settings_session_break_min">
+        <item quantity="other">Tiap %1$d mnt</item>
+    </plurals>
+    <string name="settings_debug_session_break">Coba jeda jalan</string>
+    <string name="pause_break_headline">%1$s · Jeda jalan sebentar</string>
+    <plurals name="pause_break_after_min">
+        <item quantity="other">Sudah %1$d mnt di aplikasi · jalan sekitar %2$d mnt</item>
+    </plurals>
+    <plurals name="pause_break_body">
+        <item quantity="other">Jalan sekitar %1$d mnt untuk peregangan dan istirahatkan mata</item>
+    </plurals>
+    <string name="sheet_intent_title">Buka %1$s sebentar?</string>
+    <string name="sheet_intent_body">Pilih berapa lama kamu perlu, lalu tarik napas tenang 10 detik.</string>
+    <string name="sheet_breathe_cta">Mulai napas 10 detik</string>
+    <string name="sheet_inhale">Tarik napas pelan…</string>
+    <string name="sheet_exhale">Hembuskan pelan…</string>
+    <string name="sheet_confirm_title">Masih ingin membuka %1$s?</string>
+    <string name="sheet_confirm_cancel">Tidak jadi, kembali</string>
+    <plurals name="sheet_confirm_open">
+        <item quantity="other">Buka %1$s (%2$d mnt)</item>
+    </plurals>
+</resources>

@@ -1,0 +1,394 @@
+<resources>
+    <string name="app_name">Trecho</string>
+    <string name="accessibility_service_label">Trecho · شاشة الإيقاف المؤقت</string>
+    <string name="accessibility_service_description">يتحقق فقط عند فتح أحد التطبيقات الموقوفة مؤقتاً لعرض شاشة المشي. لا يقرأ شاشتك أبداً ويعمل دون إنترنت تماماً.</string>
+
+    <!-- أزرار عامة -->
+    <string name="back">رجوع</string>
+    <string name="save">حفظ</string>
+    <string name="cancel">إلغاء</string>
+    <string name="close">إغلاق</string>
+    <string name="not_now">ليس الآن</string>
+    <string name="step_progress">الخطوة %1$d من %2$d</string>
+    <string name="steps_goal_suffix">/ %1$s خطوة</string>
+
+    <!-- الإشعارات -->
+    <string name="notif_channel_progress_name">تقدّم المشي اليومي</string>
+    <string name="notif_channel_progress_desc">إشعار هادئ أثناء حساب Trecho لخطواتك اليومية.</string>
+    <string name="notif_channel_goal_name">انتهى المشي</string>
+    <string name="notif_channel_goal_desc">إشعار لطيف واحد عند بلوغ هدفك اليومي.</string>
+    <string name="notif_channel_done_name">اكتمل مشي اليوم</string>
+    <string name="notif_channel_done_desc">يظهر بعد إتمام مشيك. اسحبه لإخفائه إن شئت؛ يواصل Trecho العدّ.</string>
+    <plurals name="notif_progress_locked">
+        <item quantity="zero">تبقّى نحو %1$d د · %2$s / %3$s خطوة</item>
+        <item quantity="one">تبقّى نحو %1$d د · %2$s / %3$s خطوة</item>
+        <item quantity="two">تبقّى نحو %1$d د · %2$s / %3$s خطوة</item>
+        <item quantity="few">تبقّى نحو %1$d د · %2$s / %3$s خطوة</item>
+        <item quantity="many">تبقّى نحو %1$d د · %2$s / %3$s خطوة</item>
+        <item quantity="other">تبقّى نحو %1$d د · %2$s / %3$s خطوة</item>
+    </plurals>
+    <plurals name="notif_progress_done">
+        <item quantity="zero">انتهى المشي · %1$s خطوة اليوم</item>
+        <item quantity="one">انتهى المشي · %1$s خطوة اليوم</item>
+        <item quantity="two">انتهى المشي · %1$s خطوتان اليوم</item>
+        <item quantity="few">انتهى المشي · %1$s خطوات اليوم</item>
+        <item quantity="many">انتهى المشي · %1$s خطوة اليوم</item>
+        <item quantity="other">انتهى المشي · %1$s خطوة اليوم</item>
+    </plurals>
+    <string name="notif_progress_rest_day">يوم راحة · يعود للعمل تلقائياً غداً</string>
+    <string name="notif_progress_moment">%1$s مفتوح قليلاً · تبقّى %2$s</string>
+    <string name="notif_goal_title">انتهت مشية اليوم</string>
+    <string name="notif_goal_body">تطبيقاتك مفتوحة لبقية اليوم.</string>
+
+    <!-- البداية -->
+    <string name="onb_1_title">امشِ أولاً، ثم افتح تطبيقاتك.</string>
+    <string name="onb_1_body">اختر تطبيقات مثل إنستغرام أو تيك توك. يوقفها Trecho مؤقتاً حتى تمشي مسافة قصيرة كل يوم.</string>
+    <string name="onb_1_seal">مجاني · بلا حساب · دون إنترنت</string>
+    <string name="onb_start">ابدأ</string>
+    <string name="onb_next">التالي</string>
+    <string name="onb_skip_for_now">تخطّي الآن</string>
+    <string name="onb_done">كل شيء جاهز</string>
+    <string name="onb_done_later">إكمال لاحقاً</string>
+    <string name="onb_2_title">كم تريد أن تمشي كل يوم؟</string>
+    <string name="onb_2_body">ابدأ بهدف سهل. ضع هاتفك في جيبك وستُحسب الخطوات تلقائياً. يمكنك تغييره في أي وقت.</string>
+    <string name="onb_3_title">ما التطبيقات التي تريد إيقافها مؤقتاً؟</string>
+    <string name="onb_3_body">المكالمات والرسائل وجهات الاتصال والخرائط تبقى مفتوحة دائماً.</string>
+    <string name="onb_apps_none_hint">اختر تطبيقاً واحداً على الأقل ليعرف Trecho ما الذي سيوقفه مؤقتاً.</string>
+    <plurals name="onb_apps_selected_count">
+        <item quantity="zero">تم اختيار %1$d تطبيق</item>
+        <item quantity="one">تم اختيار %1$d تطبيق</item>
+        <item quantity="two">تم اختيار %1$d تطبيقين</item>
+        <item quantity="few">تم اختيار %1$d تطبيقات</item>
+        <item quantity="many">تم اختيار %1$d تطبيقاً</item>
+        <item quantity="other">تم اختيار %1$d تطبيق</item>
+    </plurals>
+    <string name="onb_4_title">فعّل الأذونات</string>
+    <string name="onb_4_body">بضع خطوات سريعة ليتمكن Trecho من حساب خطواتك وإيقاف التطبيقات المختارة مؤقتاً.</string>
+    <string name="onb_perm_steps_title">حساب خطواتك</string>
+    <string name="onb_perm_steps_sub">يستخدم عدّاد الخطوات المدمج في هاتفك.</string>
+    <string name="onb_perm_notif_title">إشعار التقدّم</string>
+    <string name="onb_perm_notif_sub">يحافظ على استقرار العدّ وينبّهك عند انتهاء المشي.</string>
+    <string name="onb_perm_usage_title">معرفة متى يُفتح تطبيق موقوف مؤقتاً</string>
+    <string name="onb_perm_usage_sub">ابحث عن Trecho في القائمة وفعّله.</string>
+    <string name="onb_perm_overlay_title">عرض شاشة الإيقاف المؤقت</string>
+    <string name="onb_perm_overlay_sub">يسمح لـ Trecho بالظهور فوق التطبيقات الموقوفة مؤقتاً.</string>
+    <string name="onb_perm_acc_title">عرض شاشة الإيقاف المؤقت</string>
+    <string name="onb_perm_acc_sub">يتحقق فقط من التطبيق المفتوح؛ لا يقرأ شاشتك أبداً.</string>
+    <string name="onb_perm_done">تم</string>
+    <string name="onb_perm_allow">سماح</string>
+    <string name="onb_perm_turn_on">تفعيل</string>
+    <string name="onb_perm_missing_hint">فعّل الأذونات أعلاه حتى يعمل Trecho.</string>
+    <string name="disclosure_usage_title">السماح بالوصول إلى الاستخدام</string>
+    <string name="disclosure_usage_body">يتحقق Trecho فقط من التطبيق المفتوح ليتمكن من إيقاف تطبيقاتك المختارة مؤقتاً. في الشاشة التالية، ابحث عن Trecho وفعّله.</string>
+    <string name="disclosure_overlay_title">السماح بالظهور فوق التطبيقات الأخرى</string>
+    <string name="disclosure_overlay_body">يسمح هذا لـ Trecho بعرض شاشة المشي عند فتح تطبيق موقوف مؤقتاً. في الشاشة التالية، ابحث عن Trecho وفعّله.</string>
+    <string name="disclosure_restricted_tip">إذا ظهرت رسالة «إعداد محظور»: افتح الإعدادات ← التطبيقات ← Trecho ← ⋮ ← السماح بالإعدادات المحظورة.</string>
+    <string name="disclosure_title">السماح بشاشة الإيقاف المؤقت</string>
+    <string name="disclosure_body">يتحقق Trecho فقط عند فتح تطبيق موقوف مؤقتاً لعرض شاشة المشي. لا يقرأ شاشتك أبداً ويعمل دون إنترنت تماماً.</string>
+    <string name="disclosure_accept">فتح الإعدادات</string>
+
+    <!-- الأهداف الجاهزة -->
+    <string name="preset_get_up">فقط انهض</string>
+    <string name="preset_short">قصيرة</string>
+    <string name="preset_gentle">موصى به</string>
+    <string name="preset_nice">مشية لطيفة</string>
+    <string name="preset_long">طويلة</string>
+    <string name="preset_marathon">ماراثون</string>
+    <plurals name="approx_min">
+        <item quantity="zero">نحو %1$d د</item>
+        <item quantity="one">نحو %1$d د</item>
+        <item quantity="two">نحو %1$d د</item>
+        <item quantity="few">نحو %1$d د</item>
+        <item quantity="many">نحو %1$d د</item>
+        <item quantity="other">نحو %1$d د</item>
+    </plurals>
+    <plurals name="steps_count">
+        <item quantity="zero">%1$s خطوة</item>
+        <item quantity="one">%1$s خطوة</item>
+        <item quantity="two">%1$s خطوتان</item>
+        <item quantity="few">%1$s خطوات</item>
+        <item quantity="many">%1$s خطوة</item>
+        <item quantity="other">%1$s خطوة</item>
+    </plurals>
+
+    <!-- الرئيسية -->
+    <plurals name="home_greeting_almost">
+        <item quantity="zero">أوشكت · نحو %1$d د</item>
+        <item quantity="one">أوشكت · نحو %1$d د</item>
+        <item quantity="two">أوشكت · نحو %1$d د</item>
+        <item quantity="few">أوشكت · نحو %1$d د</item>
+        <item quantity="many">أوشكت · نحو %1$d د</item>
+        <item quantity="other">أوشكت · نحو %1$d د</item>
+    </plurals>
+    <plurals name="home_greeting_locked">
+        <item quantity="zero">تبقّى نحو %1$d د</item>
+        <item quantity="one">تبقّى نحو %1$d د</item>
+        <item quantity="two">تبقّى نحو %1$d د</item>
+        <item quantity="few">تبقّى نحو %1$d د</item>
+        <item quantity="many">تبقّى نحو %1$d د</item>
+        <item quantity="other">تبقّى نحو %1$d د</item>
+    </plurals>
+    <string name="home_greeting_done">انتهى المشي · التطبيقات مفتوحة اليوم</string>
+    <string name="home_greeting_rest_day">يوم راحة · التطبيقات مفتوحة حتى الغد</string>
+    <string name="home_walk_tip">ضع هاتفك في جيبك وستُحسب الخطوات تلقائياً.</string>
+    <string name="home_rest_day_resume">إعادة تفعيل Trecho اليوم</string>
+    <string name="home_rest_day_link">تأخذ اليوم راحة؟</string>
+    <string name="rest_day_confirm_title">تأخذ اليوم راحة؟</string>
+    <string name="rest_day_confirm_body">تبقى تطبيقاتك مفتوحة حتى الغد، ويعود Trecho للعمل تلقائياً. مناسب إذا كنت مريضاً أو مسافراً أو تحتاج استراحة.</string>
+    <string name="rest_day_confirm_yes">نعم، اليوم راحة</string>
+    <string name="rest_day_confirm_no">إكمال المشي</string>
+    <string name="diary_rest_day">يوم راحة</string>
+    <string name="settings_rest_day_title">أخذ اليوم راحة</string>
+    <string name="settings_rest_day_off">إبقاء كل التطبيقات مفتوحة اليوم عند المرض أو السفر أو الحاجة للراحة</string>
+    <string name="settings_rest_day_on">مفتوحة اليوم · يعود للعمل تلقائياً غداً</string>
+    <string name="home_perm_banner_title">شاشة الإيقاف المؤقت غير مفعّلة بعد</string>
+    <string name="home_perm_banner_body">فعّل أذونات Trecho لتبقى التطبيقات المختارة موقوفة مؤقتاً.</string>
+    <string name="home_perm_banner_btn">تفعيل</string>
+    <string name="home_steps_perm_banner_title">لا يتم حساب خطواتك</string>
+    <string name="home_steps_perm_banner_body">اسمح بحساب الخطوات ليتابع Trecho مشيتك.</string>
+    <string name="home_steps_perm_banner_btn">سماح</string>
+    <string name="home_no_sensor_banner">لا يحتوي هذا الهاتف على عدّاد خطوات مدمج.</string>
+    <string name="home_moment_active">%1$s مفتوح قليلاً · تبقّى %2$s</string>
+    <string name="home_moment_end">إيقاف مؤقت الآن</string>
+    <string name="home_streak_title">أسبوع كامل من المشي اليومي!</string>
+    <plurals name="home_streak_body">
+        <item quantity="zero">هل تريد رفع هدفك اليومي إلى %1$s خطوة (نحو %2$d د)؟</item>
+        <item quantity="one">هل تريد رفع هدفك اليومي إلى %1$s خطوة (نحو %2$d د)؟</item>
+        <item quantity="two">هل تريد رفع هدفك اليومي إلى %1$s خطوة (نحو %2$d د)؟</item>
+        <item quantity="few">هل تريد رفع هدفك اليومي إلى %1$s خطوة (نحو %2$d د)؟</item>
+        <item quantity="many">هل تريد رفع هدفك اليومي إلى %1$s خطوة (نحو %2$d د)؟</item>
+        <item quantity="other">هل تريد رفع هدفك اليومي إلى %1$s خطوة (نحو %2$d د)؟</item>
+    </plurals>
+    <string name="home_streak_yes">نعم، ارفعه</string>
+    <string name="home_streak_no">أبقه كما هو</string>
+    <string name="home_resting_title">موقوفة مؤقتاً حتى تنتهي من المشي</string>
+    <string name="home_resting_done_title">مفتوحة اليوم</string>
+    <string name="home_resting_empty">اختر التطبيقات التي تريد إيقافها مؤقتاً حتى تنهي مشيتك</string>
+    <plurals name="home_resting_locked_count">
+        <item quantity="zero">%1$d تطبيق موقوف مؤقتاً حتى تنهي المشي</item>
+        <item quantity="one">%1$d تطبيق موقوف مؤقتاً حتى تنهي المشي</item>
+        <item quantity="two">%1$d تطبيقان موقوفان مؤقتاً حتى تنهي المشي</item>
+        <item quantity="few">%1$d تطبيقات موقوفة مؤقتاً حتى تنهي المشي</item>
+        <item quantity="many">%1$d تطبيقاً موقوفاً مؤقتاً حتى تنهي المشي</item>
+        <item quantity="other">%1$d تطبيق موقوف مؤقتاً حتى تنهي المشي</item>
+    </plurals>
+    <plurals name="home_resting_done_count">
+        <item quantity="zero">%1$d تطبيق جاهز متى شئت</item>
+        <item quantity="one">%1$d تطبيق جاهز متى شئت</item>
+        <item quantity="two">%1$d تطبيقان جاهزان متى شئت</item>
+        <item quantity="few">كل %1$d تطبيقات جاهزة متى شئت</item>
+        <item quantity="many">كل %1$d تطبيقاً جاهز متى شئت</item>
+        <item quantity="other">كل %1$d تطبيق جاهز متى شئت</item>
+    </plurals>
+    <string name="home_more_apps">+%1$d</string>
+    <string name="home_change">تغيير</string>
+    <string name="home_week_title">أسبوعك</string>
+    <string name="home_see_diary">سجل المشي</string>
+    <string name="home_dot_legend">النقطة = تم فتح تطبيق مبكراً</string>
+
+    <!-- التطبيقات -->
+    <string name="apps_title">التطبيقات الموقوفة مؤقتاً</string>
+    <string name="apps_intro">فعّل التطبيقات التي تريد إيقافها مؤقتاً حتى تنهي مشيتك اليومية.</string>
+    <string name="apps_search_hint">ابحث عن تطبيق…</string>
+    <string name="apps_section_selected">موقوفة مؤقتاً</string>
+    <string name="apps_section_suggested">مقترحة</string>
+    <string name="apps_section_other">تطبيقات أخرى</string>
+    <string name="apps_status_locked">موقوف مؤقتاً حتى تنتهي من المشي</string>
+    <string name="apps_status_open">مفتوح دائماً</string>
+    <plurals name="apps_show_all">
+        <item quantity="zero">عرض كل التطبيقات (%1$d)</item>
+        <item quantity="one">عرض %1$d تطبيق آخر</item>
+        <item quantity="two">عرض كل التطبيقات (%1$d)</item>
+        <item quantity="few">عرض كل التطبيقات (%1$d)</item>
+        <item quantity="many">عرض كل التطبيقات (%1$d)</item>
+        <item quantity="other">عرض كل التطبيقات (%1$d)</item>
+    </plurals>
+    <string name="apps_hide_other">عرض أقل</string>
+    <string name="apps_chat_caution">تطبيق محادثة: اتركه غير مفعّل إذا كنت تحتاجه للعائلة أو المهام اليومية.</string>
+    <string name="apps_protected_footer">المكالمات والرسائل وجهات الاتصال والخرائط وإعدادات الهاتف تعمل دائماً.</string>
+    <string name="confirm_unblock_title">إنهاء إيقاف %1$s مؤقتاً؟</string>
+    <plurals name="confirm_unblock_body">
+        <item quantity="zero">تبقّى نحو %1$d د من المشي اليوم. سيؤدي هذا لإزالته من قائمة الإيقاف المؤقت.</item>
+        <item quantity="one">تبقّى نحو %1$d د من المشي اليوم. سيؤدي هذا لإزالته من قائمة الإيقاف المؤقت.</item>
+        <item quantity="two">تبقّى نحو %1$d د من المشي اليوم. سيؤدي هذا لإزالته من قائمة الإيقاف المؤقت.</item>
+        <item quantity="few">تبقّى نحو %1$d د من المشي اليوم. سيؤدي هذا لإزالته من قائمة الإيقاف المؤقت.</item>
+        <item quantity="many">تبقّى نحو %1$d د من المشي اليوم. سيؤدي هذا لإزالته من قائمة الإيقاف المؤقت.</item>
+        <item quantity="other">تبقّى نحو %1$d د من المشي اليوم. سيؤدي هذا لإزالته من قائمة الإيقاف المؤقت.</item>
+    </plurals>
+    <string name="confirm_unblock_yes">إزالة من القائمة</string>
+    <string name="confirm_unblock_no">إبقاؤه موقوفاً مؤقتاً</string>
+    <plurals name="confirm_goal_title">
+        <item quantity="zero">خفض هدفك اليومي إلى %1$s خطوة؟</item>
+        <item quantity="one">خفض هدفك اليومي إلى %1$s خطوة؟</item>
+        <item quantity="two">خفض هدفك اليومي إلى %1$s خطوة؟</item>
+        <item quantity="few">خفض هدفك اليومي إلى %1$s خطوة؟</item>
+        <item quantity="many">خفض هدفك اليومي إلى %1$s خطوة؟</item>
+        <item quantity="other">خفض هدفك اليومي إلى %1$s خطوة؟</item>
+    </plurals>
+    <plurals name="confirm_goal_body">
+        <item quantity="zero">لا يزال أمامك نحو %1$d د اليوم. هل تريد خفض الهدف الآن؟</item>
+        <item quantity="one">لا يزال أمامك نحو %1$d د اليوم. هل تريد خفض الهدف الآن؟</item>
+        <item quantity="two">لا يزال أمامك نحو %1$d د اليوم. هل تريد خفض الهدف الآن؟</item>
+        <item quantity="few">لا يزال أمامك نحو %1$d د اليوم. هل تريد خفض الهدف الآن؟</item>
+        <item quantity="many">لا يزال أمامك نحو %1$d د اليوم. هل تريد خفض الهدف الآن؟</item>
+        <item quantity="other">لا يزال أمامك نحو %1$d د اليوم. هل تريد خفض الهدف الآن؟</item>
+    </plurals>
+    <string name="confirm_yes">نعم، غيّر الآن</string>
+    <string name="confirm_cancel">إبقاء كما هو</string>
+
+    <!-- السجل -->
+    <string name="diary_title">سجل المشي</string>
+    <plurals name="diary_summary">
+        <item quantity="zero">أيام المشي المكتملة (%1$d من %2$d يوم)</item>
+        <item quantity="one">أيام المشي المكتملة (%1$d من %2$d يوم)</item>
+        <item quantity="two">أيام المشي المكتملة (%1$d من %2$d يومين)</item>
+        <item quantity="few">أيام المشي المكتملة (%1$d من %2$d أيام)</item>
+        <item quantity="many">أيام المشي المكتملة (%1$d من %2$d يوماً)</item>
+        <item quantity="other">أيام المشي المكتملة (%1$d من %2$d يوم)</item>
+    </plurals>
+    <string name="diary_today">اليوم</string>
+    <string name="diary_yesterday">أمس</string>
+    <string name="diary_goal_reached">اكتمل الهدف</string>
+    <string name="diary_in_progress">قيد التقدّم</string>
+    <plurals name="diary_moment_count">
+        <item quantity="zero">تم فتح تطبيق مبكراً %1$d مرة</item>
+        <item quantity="one">تم فتح تطبيق مبكراً %1$d مرة</item>
+        <item quantity="two">تم فتح تطبيق مبكراً %1$d مرتين</item>
+        <item quantity="few">تم فتح تطبيق مبكراً %1$d مرات</item>
+        <item quantity="many">تم فتح تطبيق مبكراً %1$d مرة</item>
+        <item quantity="other">تم فتح تطبيق مبكراً %1$d مرة</item>
+    </plurals>
+    <plurals name="diary_went_back_count">
+        <item quantity="zero">عدت للخلف %1$d مرة دون فتح</item>
+        <item quantity="one">عدت للخلف %1$d مرة دون فتح</item>
+        <item quantity="two">عدت للخلف %1$d مرتين دون فتح</item>
+        <item quantity="few">عدت للخلف %1$d مرات دون فتح</item>
+        <item quantity="many">عدت للخلف %1$d مرة دون فتح</item>
+        <item quantity="other">عدت للخلف %1$d مرة دون فتح</item>
+    </plurals>
+    <string name="diary_no_note">بلا ملاحظة</string>
+
+    <!-- الإعدادات -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_walk_title">مشيتك اليومية</string>
+    <plurals name="settings_walk_sub">
+        <item quantity="zero">%1$s خطوة · نحو %2$d د</item>
+        <item quantity="one">%1$s خطوة · نحو %2$d د</item>
+        <item quantity="two">%1$s خطوتان · نحو %2$d د</item>
+        <item quantity="few">%1$s خطوات · نحو %2$d د</item>
+        <item quantity="many">%1$s خطوة · نحو %2$d د</item>
+        <item quantity="other">%1$s خطوة · نحو %2$d د</item>
+    </plurals>
+    <string name="settings_apps_title">التطبيقات الموقوفة مؤقتاً</string>
+    <plurals name="settings_apps_sub">
+        <item quantity="zero">%1$d تطبيق موقوف مؤقتاً</item>
+        <item quantity="one">%1$d تطبيق موقوف مؤقتاً</item>
+        <item quantity="two">%1$d تطبيقان موقوفان مؤقتاً</item>
+        <item quantity="few">%1$d تطبيقات موقوفة مؤقتاً</item>
+        <item quantity="many">%1$d تطبيقاً موقوفاً مؤقتاً</item>
+        <item quantity="other">%1$d تطبيق موقوف مؤقتاً</item>
+    </plurals>
+    <string name="settings_day_title">وقت إعادة الضبط اليومي</string>
+    <string name="settings_day_reset_sub">تعود الخطوات إلى 0 وتتوقف التطبيقات مؤقتاً من جديد الساعة %1$s.</string>
+    <string name="settings_permissions_title">أذونات الهاتف والبطارية</string>
+    <string name="settings_perm_steps_btn">حساب الخطوات</string>
+    <string name="settings_how_title">الخصوصية وحول التطبيق</string>
+    <string name="settings_how_body">يحسب Trecho الخطوات بمستشعر هاتفك ويوقف مؤقتاً فقط التطبيقات التي تختارها. بلا حساب وبلا إعلانات ودون إنترنت تماماً.</string>
+    <string name="settings_battery_btn">إبقاؤه يعمل في الخلفية</string>
+    <string name="settings_battery_sub">يمنع أندرويد من إيقاف حساب الخطوات عند إطفاء الشاشة</string>
+    <string name="battery_dialog_title">إبقاء Trecho يعمل</string>
+    <string name="battery_dialog_body">في الشاشة التالية، ابحث عن Trecho واختر «غير مقيّد» (أو عدم التحسين) حتى يستمر حساب خطواتك طوال اليوم.</string>
+    <string name="battery_dialog_open">فتح إعدادات البطارية</string>
+    <string name="settings_dynamic_color">استخدام ألوان خلفية الهاتف</string>
+    <string name="settings_language_title">اللغة</string>
+    <string name="settings_language_system">لغة الهاتف</string>
+    <string name="onb_language_offer">استخدام Trecho بالعربية</string>
+    <string name="onb_language_offer_dismiss">ليس الآن</string>
+    <string name="settings_acc_btn">إذن شاشة الإيقاف المؤقت</string>
+    <string name="settings_status_on">مفعّل</string>
+    <string name="settings_status_off">متوقف</string>
+    <string name="settings_license">تطبيق مجاني ومفتوح المصدر · v%1$s</string>
+    <string name="settings_credit_prefix">صُنع بـ❤️‍🔥 بواسطة </string>
+    <string name="settings_credit_domain">heyanabelle</string>
+    <string name="settings_debug_title">محاكي الاختبار (Debug)</string>
+    <string name="settings_debug_reboot">محاكاة إعادة التشغيل</string>
+    <string name="settings_debug_next_day">اليوم التالي</string>
+    <string name="settings_debug_streak">محاكاة 7 أيام متتالية</string>
+    <string name="settings_debug_preview_pause">معاينة شاشة الإيقاف المؤقت</string>
+
+    <!-- شاشة الإيقاف المؤقت -->
+    <string name="pause_headline">%1$s متوقف مؤقتاً</string>
+    <plurals name="pause_body">
+        <item quantity="zero">تبقّى نحو %1$d د من المشي للفتح</item>
+        <item quantity="one">تبقّى نحو %1$d د من المشي للفتح</item>
+        <item quantity="two">تبقّى نحو %1$d د من المشي للفتح</item>
+        <item quantity="few">تبقّى نحو %1$d د من المشي للفتح</item>
+        <item quantity="many">تبقّى نحو %1$d د من المشي للفتح</item>
+        <item quantity="other">تبقّى نحو %1$d د من المشي للفتح</item>
+    </plurals>
+    <string name="cue_start">ابدأ بالخطوة الأولى.</string>
+    <string name="cue_early">بداية ممتازة. واصل المشي.</string>
+    <string name="cue_halfway">تجاوزت منتصف الطريق.</string>
+    <string name="cue_almost">أوشكت على الوصول—بضع خطوات فقط.</string>
+    <string name="pause_primary">رجوع</string>
+    <string name="pause_secondary">هل تحتاج فتحه بشكل عاجل؟</string>
+    <string name="sheet_note_hint">لماذا تحتاجه؟ (اختياري)</string>
+    <string name="sheet_later">إلغاء</string>
+    <string name="celebrate_pause_title">انتهى المشي!</string>
+    <string name="celebrate_pause_opening">جارٍ فتح %1$s…</string>
+    <string name="celebrate_break_title">انتهت الاستراحة!</string>
+    <string name="celebrate_home_badge">انتهى المشي · التطبيقات مفتوحة</string>
+    <string name="rest_day_reserve_zero">لم تأخذ أيام راحة هذا الشهر بعد. لا يوجد حد صارم—فقط تذكير للحفاظ على عادتك.</string>
+    <plurals name="rest_day_reserve_used">
+        <item quantity="zero">أخذت %1$d يوم راحة هذا الشهر (بلا حد صارم، للتذكير فقط).</item>
+        <item quantity="one">أخذت %1$d يوم راحة هذا الشهر (بلا حد صارم، للتذكير فقط).</item>
+        <item quantity="two">أخذت %1$d يومي راحة هذا الشهر (بلا حد صارم، للتذكير فقط).</item>
+        <item quantity="few">أخذت %1$d أيام راحة هذا الشهر (بلا حد صارم، للتذكير فقط).</item>
+        <item quantity="many">أخذت %1$d يوماً للراحة هذا الشهر (بلا حد صارم، للتذكير فقط).</item>
+        <item quantity="other">أخذت %1$d يوم راحة هذا الشهر (بلا حد صارم، للتذكير فقط).</item>
+    </plurals>
+    <string name="settings_session_break_title">تذكير بالاستراحة عند التصفح الطويل</string>
+    <string name="settings_session_break_body">اختياري. بعد وقت طويل من الجلوس دون حركة في تطبيق مختار، يطلب 250 خطوة (نحو دقيقتين) للحركة وإراحة عينيك. استخدامه وأنت تمشي لا يُحتسب.</string>
+    <string name="settings_session_break_off">متوقف</string>
+    <plurals name="settings_session_break_min">
+        <item quantity="zero">كل %1$d د</item>
+        <item quantity="one">كل %1$d د</item>
+        <item quantity="two">كل %1$d د</item>
+        <item quantity="few">كل %1$d د</item>
+        <item quantity="many">كل %1$d د</item>
+        <item quantity="other">كل %1$d د</item>
+    </plurals>
+    <string name="settings_debug_session_break">تجربة استراحة المشي</string>
+    <string name="pause_break_headline">%1$s · استراحة مشي سريعة</string>
+    <plurals name="pause_break_after_min">
+        <item quantity="zero">%1$d د في التطبيق · امشِ نحو %2$d د</item>
+        <item quantity="one">%1$d د في التطبيق · امشِ نحو %2$d د</item>
+        <item quantity="two">%1$d د في التطبيق · امشِ نحو %2$d د</item>
+        <item quantity="few">%1$d د في التطبيق · امشِ نحو %2$d د</item>
+        <item quantity="many">%1$d د في التطبيق · امشِ نحو %2$d د</item>
+        <item quantity="other">%1$d د في التطبيق · امشِ نحو %2$d د</item>
+    </plurals>
+    <plurals name="pause_break_body">
+        <item quantity="zero">امشِ نحو %1$d د لتمديد جسمك وإراحة عينيك</item>
+        <item quantity="one">امشِ نحو %1$d د لتمديد جسمك وإراحة عينيك</item>
+        <item quantity="two">امشِ نحو %1$d د لتمديد جسمك وإراحة عينيك</item>
+        <item quantity="few">امشِ نحو %1$d د لتمديد جسمك وإراحة عينيك</item>
+        <item quantity="many">امشِ نحو %1$d د لتمديد جسمك وإراحة عينيك</item>
+        <item quantity="other">امشِ نحو %1$d د لتمديد جسمك وإراحة عينيك</item>
+    </plurals>
+    <string name="sheet_intent_title">فتح %1$s قليلاً؟</string>
+    <string name="sheet_intent_body">اختر المدة التي تحتاجها، ثم خذ نفساً هادئاً لمدة 10 ثوانٍ.</string>
+    <string name="sheet_breathe_cta">ابدأ تنفس 10 ثوانٍ</string>
+    <string name="sheet_inhale">شهيق ببطء…</string>
+    <string name="sheet_exhale">زفير ببطء…</string>
+    <string name="sheet_confirm_title">هل ما زلت تريد فتح %1$s؟</string>
+    <string name="sheet_confirm_cancel">ليس الآن، رجوع</string>
+    <plurals name="sheet_confirm_open">
+        <item quantity="zero">فتح %1$s (%2$d د)</item>
+        <item quantity="one">فتح %1$s (%2$d د)</item>
+        <item quantity="two">فتح %1$s (%2$d د)</item>
+        <item quantity="few">فتح %1$s (%2$d د)</item>
+        <item quantity="many">فتح %1$s (%2$d د)</item>
+        <item quantity="other">فتح %1$s (%2$d د)</item>
+    </plurals>
+</resources>

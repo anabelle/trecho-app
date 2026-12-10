@@ -1,0 +1,269 @@
+<resources>
+    <string name="app_name">Trecho</string>
+    <string name="accessibility_service_label">Trecho · 일시정지 화면</string>
+    <string name="accessibility_service_description">잠시 멈춘 앱을 열었을 때 걷기 화면을 보여 주기 위해 확인합니다. 화면 내용은 절대 읽지 않으며 완전히 오프라인으로 작동합니다.</string>
+
+    <!-- 공통 동작 -->
+    <string name="back">뒤로</string>
+    <string name="save">저장</string>
+    <string name="cancel">취소</string>
+    <string name="close">닫기</string>
+    <string name="not_now">나중에</string>
+    <string name="step_progress">%2$d단계 중 %1$d단계</string>
+    <string name="steps_goal_suffix">/ %1$s걸음</string>
+
+    <!-- 알림 -->
+    <string name="notif_channel_progress_name">오늘 걷기 진행 상황</string>
+    <string name="notif_channel_progress_desc">Trecho가 오늘 걸음을 세는 동안 표시되는 조용한 알림입니다.</string>
+    <string name="notif_channel_goal_name">걷기 완료</string>
+    <string name="notif_channel_goal_desc">하루 목표를 채우면 한 번 부드럽게 알려 드립니다.</string>
+    <string name="notif_channel_done_name">오늘 걷기 완료</string>
+    <string name="notif_channel_done_desc">걷기를 마친 뒤 표시됩니다. 원하면 밀어서 지우세요. Trecho는 계속 셉니다.</string>
+    <plurals name="notif_progress_locked">
+        <item quantity="other">약 %1$d분 남음 · %2$s / %3$s걸음</item>
+    </plurals>
+    <plurals name="notif_progress_done">
+        <item quantity="other">걷기 완료 · 오늘 %1$s걸음</item>
+    </plurals>
+    <string name="notif_progress_rest_day">오늘 쉬는 날 · 내일 저절로 다시 켜집니다</string>
+    <string name="notif_progress_moment">%1$s 잠깐 열림 · %2$s 남음</string>
+    <string name="notif_goal_title">오늘 걷기 완료</string>
+    <string name="notif_goal_body">오늘 남은 시간 동안 앱을 자유롭게 쓸 수 있습니다.</string>
+
+    <!-- 온보딩 -->
+    <string name="onb_1_title">먼저 걷고, 앱을 여세요.</string>
+    <string name="onb_1_body">Instagram이나 TikTok 같은 앱을 골라 두세요. 매일 짧게 걷기 전까지 Trecho가 잠시 멈춰 둡니다.</string>
+    <string name="onb_1_seal">무료 · 가입 없음 · 오프라인 작동</string>
+    <string name="onb_start">시작하기</string>
+    <string name="onb_next">계속</string>
+    <string name="onb_skip_for_now">일단 건너뛰기</string>
+    <string name="onb_done">준비 완료</string>
+    <string name="onb_done_later">나중에 마저 설정</string>
+    <string name="onb_2_title">매일 얼마나 걸을까요?</string>
+    <string name="onb_2_body">가볍게 시작하세요. 휴대폰을 주머니에 넣고 다니면 걸음이 자동으로 셉니다. 언제든 바꿀 수 있어요.</string>
+    <string name="onb_3_title">어떤 앱을 잠시 멈출까요?</string>
+    <string name="onb_3_body">전화, 문자, 연락처, 지도는 항상 열려 있습니다.</string>
+    <string name="onb_apps_none_hint">잠시 멈출 앱을 1개 이상 선택해 주세요.</string>
+    <plurals name="onb_apps_selected_count">
+        <item quantity="other">%1$d개 앱 선택됨</item>
+    </plurals>
+    <string name="onb_4_title">권한 켜기</string>
+    <string name="onb_4_body">걸음을 세고 선택한 앱을 잠시 멈추기 위해 몇 가지 권한을 켜 주세요.</string>
+    <string name="onb_perm_steps_title">걸음 수 세기</string>
+    <string name="onb_perm_steps_sub">휴대폰에 기본 내장된 만보기 센서를 사용합니다.</string>
+    <string name="onb_perm_notif_title">진행 알림</string>
+    <string name="onb_perm_notif_sub">걸음 측정을 안정적으로 유지하고 완료되면 알려 줍니다.</string>
+    <string name="onb_perm_usage_title">잠시 멈춘 앱이 열릴 때 확인</string>
+    <string name="onb_perm_usage_sub">목록에서 Trecho를 찾아 켜 주세요.</string>
+    <string name="onb_perm_overlay_title">일시정지 화면 띄우기</string>
+    <string name="onb_perm_overlay_sub">잠시 멈춘 앱 위에 Trecho 화면이 나타나도록 허용합니다.</string>
+    <string name="onb_perm_acc_title">일시정지 화면 띄우기</string>
+    <string name="onb_perm_acc_sub">어떤 앱이 열렸는지만 확인하며 화면 내용은 읽지 않습니다.</string>
+    <string name="onb_perm_done">완료</string>
+    <string name="onb_perm_allow">허용</string>
+    <string name="onb_perm_turn_on">켜기</string>
+    <string name="onb_perm_missing_hint">Trecho가 작동하려면 위 권한을 켜 주세요.</string>
+    <string name="disclosure_usage_title">사용 기록 접근 허용</string>
+    <string name="disclosure_usage_body">선택한 앱을 잠시 멈추기 위해 현재 열린 앱만 확인합니다. 다음 화면에서 Trecho를 찾아 켜 주세요.</string>
+    <string name="disclosure_overlay_title">다른 앱 위에 표시 허용</string>
+    <string name="disclosure_overlay_body">잠시 멈춘 앱을 열었을 때 걷기 화면을 띄우기 위해 필요합니다. 다음 화면에서 Trecho를 찾아 켜 주세요.</string>
+    <string name="disclosure_restricted_tip">‘제한된 설정’이 뜨면: 휴대폰 설정 → 앱 → Trecho → ⋮ → 제한된 설정 허용으로 들어가세요.</string>
+    <string name="disclosure_title">일시정지 화면 허용</string>
+    <string name="disclosure_body">잠시 멈춘 앱을 열 때 걷기 화면을 띄우기 위해서만 사용합니다. 화면 내용은 절대 읽지 않고 완전히 오프라인으로 작동합니다.</string>
+    <string name="disclosure_accept">설정 열기</string>
+
+    <!-- 프리셋 -->
+    <string name="preset_get_up">일어나기만</string>
+    <string name="preset_short">짧게</string>
+    <string name="preset_gentle">추천</string>
+    <string name="preset_nice">넉넉히</string>
+    <string name="preset_long">길게</string>
+    <string name="preset_marathon">마라톤</string>
+    <plurals name="approx_min">
+        <item quantity="other">약 %1$d분</item>
+    </plurals>
+    <plurals name="steps_count">
+        <item quantity="other">%1$s걸음</item>
+    </plurals>
+
+    <!-- 홈 -->
+    <plurals name="home_greeting_almost">
+        <item quantity="other">거의 다 왔어요 · 약 %1$d분 남음</item>
+    </plurals>
+    <plurals name="home_greeting_locked">
+        <item quantity="other">약 %1$d분 남음</item>
+    </plurals>
+    <string name="home_greeting_done">걷기 완료 · 오늘 앱 사용 가능</string>
+    <string name="home_greeting_rest_day">쉬는 날 · 내일까지 앱 사용 가능</string>
+    <string name="home_walk_tip">휴대폰을 주머니에 넣고 걸으면 자동으로 셉니다.</string>
+    <string name="home_rest_day_resume">오늘 Trecho 다시 켜기</string>
+    <string name="home_rest_day_link">오늘은 쉬어 갈까요?</string>
+    <string name="rest_day_confirm_title">오늘은 쉬어 갈까요?</string>
+    <string name="rest_day_confirm_body">내일까지 모든 앱이 열려 있고, 내일 Trecho가 저절로 다시 켜집니다. 아프거나 여행 중일 때 편해요.</string>
+    <string name="rest_day_confirm_yes">네, 오늘 쉴게요</string>
+    <string name="rest_day_confirm_no">계속 걸을게요</string>
+    <string name="diary_rest_day">쉬는 날</string>
+    <string name="settings_rest_day_title">오늘은 쉬어 가기</string>
+    <string name="settings_rest_day_off">아프거나 여행 중일 때 오늘 하루 모든 앱을 열어 둡니다</string>
+    <string name="settings_rest_day_on">오늘 모두 열림 · 내일 저절로 다시 켜집니다</string>
+    <string name="home_perm_banner_title">일시정지 화면이 아직 꺼져 있어요</string>
+    <string name="home_perm_banner_body">선택한 앱이 잠시 멈춰 있도록 Trecho 권한을 켜 주세요.</string>
+    <string name="home_perm_banner_btn">켜기</string>
+    <string name="home_steps_perm_banner_title">걸음이 세어지지 않고 있어요</string>
+    <string name="home_steps_perm_banner_body">걸음을 기록할 수 있도록 걸음 측정 권한을 허용해 주세요.</string>
+    <string name="home_steps_perm_banner_btn">허용</string>
+    <string name="home_no_sensor_banner">이 휴대폰에는 내장 걸음 센서가 없습니다.</string>
+    <string name="home_moment_active">%1$s 잠깐 열림 · %2$s 남음</string>
+    <string name="home_moment_end">지금 일시정지</string>
+    <string name="home_streak_title">일주일 내내 걷기 성공!</string>
+    <plurals name="home_streak_body">
+        <item quantity="other">하루 목표를 %1$s걸음(약 %2$d분)으로 올려 볼까요?</item>
+    </plurals>
+    <string name="home_streak_yes">네, 올릴게요</string>
+    <string name="home_streak_no">지금 그대로 둘게요</string>
+    <string name="home_resting_title">걷기 전까지 잠시 멈춘 앱</string>
+    <string name="home_resting_done_title">오늘 열려 있음</string>
+    <string name="home_resting_empty">걷기가 끝날 때까지 잠시 멈출 앱을 골라 보세요</string>
+    <plurals name="home_resting_locked_count">
+        <item quantity="other">걷기가 끝날 때까지 앱 %1$d개 일시정지</item>
+    </plurals>
+    <plurals name="home_resting_done_count">
+        <item quantity="other">앱 %1$d개를 언제든 열 수 있어요</item>
+    </plurals>
+    <string name="home_more_apps">+%1$d</string>
+    <string name="home_change">변경</string>
+    <string name="home_week_title">이번 주</string>
+    <string name="home_see_diary">걷기 일기</string>
+    <string name="home_dot_legend">점 = 앱을 미리 연 날</string>
+
+    <!-- 앱 -->
+    <string name="apps_title">일시정지 앱</string>
+    <string name="apps_intro">매일 걷기가 끝날 때까지 잠시 멈춰 둘 앱을 켜 주세요.</string>
+    <string name="apps_search_hint">앱 찾기…</string>
+    <string name="apps_section_selected">일시정지</string>
+    <string name="apps_section_suggested">추천</string>
+    <string name="apps_section_other">다른 앱</string>
+    <string name="apps_status_locked">걷기 전까지 일시정지</string>
+    <string name="apps_status_open">항상 열림</string>
+    <plurals name="apps_show_all">
+        <item quantity="other">모든 앱 보기 (%1$d)</item>
+    </plurals>
+    <string name="apps_hide_other">접기</string>
+    <string name="apps_chat_caution">메신저 앱: 가족 연락이나 급한 일에 필요하면 꺼 두세요.</string>
+    <string name="apps_protected_footer">전화, 문자, 연락처, 지도, 휴대폰 설정은 언제나 작동합니다.</string>
+    <string name="confirm_unblock_title">%1$s 일시정지를 해제할까요?</string>
+    <plurals name="confirm_unblock_body">
+        <item quantity="other">오늘 걷기가 아직 약 %1$d분 남았습니다. 해제하면 일시정지 목록에서 빠집니다.</item>
+    </plurals>
+    <string name="confirm_unblock_yes">목록에서 빼기</string>
+    <string name="confirm_unblock_no">일시정지 유지</string>
+    <plurals name="confirm_goal_title">
+        <item quantity="other">하루 목표를 %1$s걸음으로 낮출까요?</item>
+    </plurals>
+    <plurals name="confirm_goal_body">
+        <item quantity="other">오늘 목표까지 약 %1$d분 남아 있습니다. 지금 낮출까요?</item>
+    </plurals>
+    <string name="confirm_yes">네, 지금 변경</string>
+    <string name="confirm_cancel">그대로 두기</string>
+
+    <!-- 일기 -->
+    <string name="diary_title">걷기 일기</string>
+    <plurals name="diary_summary">
+        <item quantity="other">완료한 날 (%1$d / %2$d일)</item>
+    </plurals>
+    <string name="diary_today">오늘</string>
+    <string name="diary_yesterday">어제</string>
+    <string name="diary_goal_reached">목표 달성</string>
+    <string name="diary_in_progress">진행 중</string>
+    <plurals name="diary_moment_count">
+        <item quantity="other">앱을 미리 연 횟수 %1$d번</item>
+    </plurals>
+    <plurals name="diary_went_back_count">
+        <item quantity="other">열지 않고 돌아온 횟수 %1$d번</item>
+    </plurals>
+    <string name="diary_no_note">메모 없음</string>
+
+    <!-- 설정 -->
+    <string name="settings_title">설정</string>
+    <string name="settings_walk_title">하루 걷기 목표</string>
+    <plurals name="settings_walk_sub">
+        <item quantity="other">%1$s걸음 · 약 %2$d분</item>
+    </plurals>
+    <string name="settings_apps_title">일시정지 앱</string>
+    <plurals name="settings_apps_sub">
+        <item quantity="other">%1$d개 일시정지</item>
+    </plurals>
+    <string name="settings_day_title">하루 초기화 시간</string>
+    <string name="settings_day_reset_sub">%1$s에 걸음이 0으로 돌아가고 앱이 다시 일시정지됩니다.</string>
+    <string name="settings_permissions_title">권한 및 배터리</string>
+    <string name="settings_perm_steps_btn">걸음 측정</string>
+    <string name="settings_how_title">개인정보 및 정보</string>
+    <string name="settings_how_body">Trecho는 휴대폰 센서로 걸음을 세고 선택한 앱만 잠시 멈춥니다. 가입 없고 광고 없으며 완전히 오프라인으로 작동합니다.</string>
+    <string name="settings_battery_btn">백그라운드 실행 유지</string>
+    <string name="settings_battery_sub">화면이 꺼졌을 때 Android가 걸음 측정을 멈추지 않게 합니다</string>
+    <string name="battery_dialog_title">Trecho 계속 실행하기</string>
+    <string name="battery_dialog_body">다음 화면에서 Trecho를 찾아 ‘제한 없음’(또는 최적화 안 함)을 선택하면 하루 종일 걸음이 잘 기록됩니다.</string>
+    <string name="battery_dialog_open">배터리 설정 열기</string>
+    <string name="settings_dynamic_color">배경화면 색상 사용</string>
+    <string name="settings_language_title">언어</string>
+    <string name="settings_language_system">휴대폰 언어</string>
+    <string name="onb_language_offer">한국어로 사용하기</string>
+    <string name="onb_language_offer_dismiss">나중에</string>
+    <string name="settings_acc_btn">일시정지 화면 권한</string>
+    <string name="settings_status_on">켜짐</string>
+    <string name="settings_status_off">꺼짐</string>
+    <string name="settings_license">무료 오픈소스 앱 · v%1$s</string>
+    <string name="settings_credit_prefix">만든 사람 ❤️‍🔥 · </string>
+    <string name="settings_credit_domain">heyanabelle</string>
+    <string name="settings_debug_title">에뮬레이터 시뮬레이터 (Debug)</string>
+    <string name="settings_debug_reboot">재부팅 테스트</string>
+    <string name="settings_debug_next_day">다음 날</string>
+    <string name="settings_debug_streak">7일 연속 테스트</string>
+    <string name="settings_debug_preview_pause">일시정지 화면 미리보기</string>
+
+    <!-- 일시정지 화면 -->
+    <string name="pause_headline">%1$s 잠시 멈춤</string>
+    <plurals name="pause_body">
+        <item quantity="other">열기까지 약 %1$d분 걷기 남음</item>
+    </plurals>
+    <string name="cue_start">첫걸음을 내딛으면 시작됩니다.</string>
+    <string name="cue_early">좋은 출발이에요. 계속 걸어 보세요.</string>
+    <string name="cue_halfway">절반을 넘었어요.</string>
+    <string name="cue_almost">거의 다 왔어요, 몇 걸음만 더!</string>
+    <string name="pause_primary">돌아가기</string>
+    <string name="pause_secondary">급하게 열어야 하나요?</string>
+    <string name="sheet_note_hint">왜 필요한가요? (선택)</string>
+    <string name="sheet_later">취소</string>
+    <string name="celebrate_pause_title">걷기 완료!</string>
+    <string name="celebrate_pause_opening">%1$s 여는 중…</string>
+    <string name="celebrate_break_title">휴식 완료!</string>
+    <string name="celebrate_home_badge">걷기 완료 · 앱 사용 가능</string>
+    <string name="rest_day_reserve_zero">이번 달에는 아직 쉬는 날을 쓰지 않았습니다. 횟수 제한은 없습니다.</string>
+    <plurals name="rest_day_reserve_used">
+        <item quantity="other">이번 달 쉬는 날 %1$d일 사용 (제한은 없으며 참고용입니다).</item>
+    </plurals>
+    <string name="settings_session_break_title">오래 볼 때 걷기 휴식</string>
+    <string name="settings_session_break_body">선택 기능. 일시정지 대상 앱을 가만히 앉아 오래 보면 250걸음(약 2분) 걸으며 눈과 몸을 쉬게 해 줍니다. 걸으면서 보는 시간은 세지 않아요.</string>
+    <string name="settings_session_break_off">꺼짐</string>
+    <plurals name="settings_session_break_min">
+        <item quantity="other">%1$d분마다</item>
+    </plurals>
+    <string name="settings_debug_session_break">걷기 휴식 테스트</string>
+    <string name="pause_break_headline">%1$s · 잠깐 걷기 휴식</string>
+    <plurals name="pause_break_after_min">
+        <item quantity="other">앱 %1$d분 사용 중 · 약 %2$d분 걸어 보세요</item>
+    </plurals>
+    <plurals name="pause_break_body">
+        <item quantity="other">약 %1$d분 걸으며 기지개를 켜고 눈을 쉬세요</item>
+    </plurals>
+    <string name="sheet_intent_title">%1$s 잠깐 열까요?</string>
+    <string name="sheet_intent_body">필요한 시간을 고른 뒤 10초 동안 천천히 숨을 고르세요.</string>
+    <string name="sheet_breathe_cta">10초 호흡 시작</string>
+    <string name="sheet_inhale">천천히 들이마시고…</string>
+    <string name="sheet_exhale">천천히 내쉬세요…</string>
+    <string name="sheet_confirm_title">그래도 %1$s 앱을 열까요?</string>
+    <string name="sheet_confirm_cancel">괜찮아요, 돌아가기</string>
+    <plurals name="sheet_confirm_open">
+        <item quantity="other">%1$s 열기 (%2$d분)</item>
+    </plurals>
+</resources>

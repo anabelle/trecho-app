@@ -1,0 +1,294 @@
+<resources>
+    <string name="app_name">Trecho</string>
+    <string name="accessibility_service_label">Trecho · Pause screen</string>
+    <string name="accessibility_service_description">Sinusuri kapag binuksan mo ang naka-pause mong app para ipakita ang screen ng paglalakad. Hindi kailanman binabasa ang screen mo at gumagana nang ganap na offline.</string>
+
+    <!-- Karaniwang aksyon -->
+    <string name="back">Bumalik</string>
+    <string name="save">I-save</string>
+    <string name="cancel">Kanselahin</string>
+    <string name="close">Isara</string>
+    <string name="not_now">Hindi muna</string>
+    <string name="step_progress">Hakbang %1$d ng %2$d</string>
+    <string name="steps_goal_suffix">/ %1$s hakbang</string>
+
+    <!-- Mga abiso -->
+    <string name="notif_channel_progress_name">Progreso ng lakad ngayong araw</string>
+    <string name="notif_channel_progress_desc">Tahimik na abiso habang binibilang ng Trecho ang mga hakbang mo.</string>
+    <string name="notif_channel_goal_name">Tapos na ang lakad</string>
+    <string name="notif_channel_goal_desc">Isang maayos na abiso kapag naabot mo ang target mo sa araw.</string>
+    <string name="notif_channel_done_name">Tapos na ang lakad ngayon</string>
+    <string name="notif_channel_done_desc">Lumalabas kapag tapos na ang lakad mo. I-swipe para alisin kung gusto mo; patuloy na nagbibilang ang Trecho.</string>
+    <plurals name="notif_progress_locked">
+        <item quantity="one">Mga %1$d min pa · %2$s / %3$s hakbang</item>
+        <item quantity="other">Mga %1$d min pa · %2$s / %3$s hakbang</item>
+    </plurals>
+    <plurals name="notif_progress_done">
+        <item quantity="one">Tapos na ang lakad · %1$s hakbang ngayon</item>
+        <item quantity="other">Tapos na ang lakad · %1$s hakbang ngayon</item>
+    </plurals>
+    <string name="notif_progress_rest_day">Day off ngayon · Kusang babalik bukas</string>
+    <string name="notif_progress_moment">Bukas saglit ang %1$s · %2$s pa</string>
+    <string name="notif_goal_title">Tapos na ang lakad mo ngayon</string>
+    <string name="notif_goal_body">Bukas na ang apps mo sa natitirang bahagi ng araw.</string>
+
+    <!-- Simula -->
+    <string name="onb_1_title">Maglakad muna. Buksan ang apps pagkatapos.</string>
+    <string name="onb_1_body">Piliin ang mga app tulad ng Instagram o TikTok. Pino-pause ito ng Trecho hanggang matapos mo ang maikling lakad bawat araw.</string>
+    <string name="onb_1_seal">Libre · Walang account · Gumagana offline</string>
+    <string name="onb_start">Magsimula</string>
+    <string name="onb_next">Magpatuloy</string>
+    <string name="onb_skip_for_now">Laktawan muna</string>
+    <string name="onb_done">Handa na</string>
+    <string name="onb_done_later">Tapusin mamaya</string>
+    <string name="onb_2_title">Gaano kalayo ang gusto mong lakarin bawat araw?</string>
+    <string name="onb_2_body">Magsimula sa madali. Ilagay lang ang telepono sa bulsa—kusang bibilangin ang hakbang. Puwede mo itong palitan anumang oras.</string>
+    <string name="onb_3_title">Aling mga app ang gusto mong i-pause?</string>
+    <string name="onb_3_body">Laging bukas ang tawag, text, contacts, at mapa.</string>
+    <string name="onb_apps_none_hint">Pumili ng kahit 1 app para alam ng Trecho kung ano ang ipo-pause.</string>
+    <plurals name="onb_apps_selected_count">
+        <item quantity="one">%1$d app ang napili</item>
+        <item quantity="other">%1$d app ang napili</item>
+    </plurals>
+    <string name="onb_4_title">I-on ang mga pahintulot</string>
+    <string name="onb_4_body">Ilang mabilis na switch para mabilang ng Trecho ang hakbang mo at ma-pause ang mga napiling app.</string>
+    <string name="onb_perm_steps_title">Bilangin ang mga hakbang mo</string>
+    <string name="onb_perm_steps_sub">Ginagamit ang step counter na nasa loob na ng telepono mo.</string>
+    <string name="onb_perm_notif_title">Abiso ng progreso</string>
+    <string name="onb_perm_notif_sub">Pinapanatiling maayos ang pagbilang at nag-aabiso kapag tapos na.</string>
+    <string name="onb_perm_usage_title">Alamin kapag binuksan ang naka-pause na app</string>
+    <string name="onb_perm_usage_sub">Hanapin ang Trecho sa listahan at i-on ito.</string>
+    <string name="onb_perm_overlay_title">Ipakita ang pause screen</string>
+    <string name="onb_perm_overlay_sub">Pinapayagang lumabas ang Trecho sa ibabaw ng naka-pause na app.</string>
+    <string name="onb_perm_acc_title">Ipakita ang pause screen</string>
+    <string name="onb_perm_acc_sub">Tinitingnan lang kung aling app ang binuksan; hindi binabasa ang screen mo.</string>
+    <string name="onb_perm_done">Tapos</string>
+    <string name="onb_perm_allow">Payagan</string>
+    <string name="onb_perm_turn_on">I-on</string>
+    <string name="onb_perm_missing_hint">I-on ang mga pahintulot sa itaas para gumana ang Trecho.</string>
+    <string name="disclosure_usage_title">Payagan ang Usage access</string>
+    <string name="disclosure_usage_body">Tinitingnan lang ng Trecho kung aling app ang nakabukas para ma-pause ang mga pinili mo. Sa susunod na screen, hanapin ang Trecho at i-on ito.</string>
+    <string name="disclosure_overlay_title">Payagan ang Display over other apps</string>
+    <string name="disclosure_overlay_body">Pinapayagan nitong ipakita ng Trecho ang screen ng lakad kapag nagbukas ka ng naka-pause na app. Sa susunod na screen, hanapin ang Trecho at i-on ito.</string>
+    <string name="disclosure_restricted_tip">Kung lumabas ang “Pinaghihigpitang setting”: buksan ang Mga Setting → Mga App → Trecho → ⋮ → Payagan ang mga pinaghihigpitang setting.</string>
+    <string name="disclosure_title">Payagan ang pause screen</string>
+    <string name="disclosure_body">Tinitingnan lang ng Trecho kapag nagbukas ang naka-pause na app para ipakita ang screen ng lakad. Hindi nito binabasa ang screen mo at ganap na offline.</string>
+    <string name="disclosure_accept">Buksan ang settings</string>
+
+    <!-- Presets -->
+    <string name="preset_get_up">Bumangon lang</string>
+    <string name="preset_short">Maikli</string>
+    <string name="preset_gentle">Inirerekomenda</string>
+    <string name="preset_nice">Magandang lakad</string>
+    <string name="preset_long">Mahaba</string>
+    <string name="preset_marathon">Maraton</string>
+    <plurals name="approx_min">
+        <item quantity="one">Mga %1$d min</item>
+        <item quantity="other">Mga %1$d min</item>
+    </plurals>
+    <plurals name="steps_count">
+        <item quantity="one">%1$s hakbang</item>
+        <item quantity="other">%1$s hakbang</item>
+    </plurals>
+
+    <!-- Home -->
+    <plurals name="home_greeting_almost">
+        <item quantity="one">Malapit na · mga %1$d min pa</item>
+        <item quantity="other">Malapit na · mga %1$d min pa</item>
+    </plurals>
+    <plurals name="home_greeting_locked">
+        <item quantity="one">Mga %1$d min pa</item>
+        <item quantity="other">Mga %1$d min pa</item>
+    </plurals>
+    <string name="home_greeting_done">Tapos na · Bukas na ang apps ngayon</string>
+    <string name="home_greeting_rest_day">Day off · Bukas ang apps hanggang bukas</string>
+    <string name="home_walk_tip">Ilagay sa bulsa ang telepono—kusang bibilangin ang hakbang.</string>
+    <string name="home_rest_day_resume">I-on ulit ang Trecho ngayon</string>
+    <string name="home_rest_day_link">Mag-day off ngayon?</string>
+    <string name="rest_day_confirm_title">Mag-day off ngayon?</string>
+    <string name="rest_day_confirm_body">Bukas ang apps mo hanggang bukas, at kusang babalik ang Trecho. Mainam kung may sakit ka, nagbibiyahe, o kailangan ng pahinga.</string>
+    <string name="rest_day_confirm_yes">Oo, day off ngayon</string>
+    <string name="rest_day_confirm_no">Ituloy ang lakad</string>
+    <string name="diary_rest_day">Day off</string>
+    <string name="settings_rest_day_title">Mag-day off ngayon</string>
+    <string name="settings_rest_day_off">Buksan lahat ng app ngayong araw kung may sakit, nagbibiyahe, o nagpapahinga</string>
+    <string name="settings_rest_day_on">Bukas ngayon · Kusang babalik bukas</string>
+    <string name="home_perm_banner_title">Hindi pa naka-on ang pause screen</string>
+    <string name="home_perm_banner_body">I-on ang mga pahintulot ng Trecho para manatiling naka-pause ang mga napiling app.</string>
+    <string name="home_perm_banner_btn">Ayusin</string>
+    <string name="home_steps_perm_banner_title">Hindi nabibilang ang mga hakbang</string>
+    <string name="home_steps_perm_banner_body">Payagan ang pagbilang ng hakbang para masubaybayan ng Trecho ang lakad mo.</string>
+    <string name="home_steps_perm_banner_btn">Payagan</string>
+    <string name="home_no_sensor_banner">Walang built-in na step counter ang teleponong ito.</string>
+    <string name="home_moment_active">Bukas saglit ang %1$s · %2$s pa</string>
+    <string name="home_moment_end">I-pause na</string>
+    <string name="home_streak_title">Isang buong linggong paglalakad!</string>
+    <plurals name="home_streak_body">
+        <item quantity="one">Gusto mo bang itaas ang target mo sa %1$s hakbang (mga %2$d min)?</item>
+        <item quantity="other">Gusto mo bang itaas ang target mo sa %1$s hakbang (mga %2$d min)?</item>
+    </plurals>
+    <string name="home_streak_yes">Oo, itaas</string>
+    <string name="home_streak_no">Panatilihin lang</string>
+    <string name="home_resting_title">Naka-pause hanggang matapos ang lakad</string>
+    <string name="home_resting_done_title">Bukas ngayong araw</string>
+    <string name="home_resting_empty">Piliin ang mga app na gusto mong i-pause hanggang matapos kang maglakad</string>
+    <plurals name="home_resting_locked_count">
+        <item quantity="one">%1$d app ang naka-pause hanggang matapos ang lakad</item>
+        <item quantity="other">%1$d app ang naka-pause hanggang matapos ang lakad</item>
+    </plurals>
+    <plurals name="home_resting_done_count">
+        <item quantity="one">%1$d app ang handa na anumang oras</item>
+        <item quantity="other">Lahat ng %1$d app ay handa na anumang oras</item>
+    </plurals>
+    <string name="home_more_apps">+%1$d</string>
+    <string name="home_change">Palitan</string>
+    <string name="home_week_title">Ang linggo mo</string>
+    <string name="home_see_diary">Talaarawan</string>
+    <string name="home_dot_legend">Tuldok = binuksan nang maaga ang isang app</string>
+
+    <!-- Apps -->
+    <string name="apps_title">Mga naka-pause na app</string>
+    <string name="apps_intro">I-on ang mga app na gusto mong i-pause hanggang matapos ang araw-araw mong lakad.</string>
+    <string name="apps_search_hint">Maghanap ng app…</string>
+    <string name="apps_section_selected">Naka-pause</string>
+    <string name="apps_section_suggested">Mungkahi</string>
+    <string name="apps_section_other">Ibang apps</string>
+    <string name="apps_status_locked">Naka-pause hanggang maglakad</string>
+    <string name="apps_status_open">Laging bukas</string>
+    <plurals name="apps_show_all">
+        <item quantity="one">Ipakita ang %1$d pang app</item>
+        <item quantity="other">Ipakita lahat ng app (%1$d)</item>
+    </plurals>
+    <string name="apps_hide_other">Ipakita nang mas kaunti</string>
+    <string name="apps_chat_caution">Chat app: iwanang naka-off kung kailangan mo ito para sa pamilya o lakad.</string>
+    <string name="apps_protected_footer">Laging gumagana ang tawag, text, contacts, mapa, at settings ng telepono.</string>
+    <string name="confirm_unblock_title">Huwag nang i-pause ang %1$s?</string>
+    <plurals name="confirm_unblock_body">
+        <item quantity="one">May mga %1$d min pang natitira sa lakad mo ngayon. Aalisin nito ang app sa naka-pause na listahan.</item>
+        <item quantity="other">May mga %1$d min pang natitira sa lakad mo ngayon. Aalisin nito ang app sa naka-pause na listahan.</item>
+    </plurals>
+    <string name="confirm_unblock_yes">Alisin sa listahan</string>
+    <string name="confirm_unblock_no">Panatilihing naka-pause</string>
+    <plurals name="confirm_goal_title">
+        <item quantity="one">Ibaba ang araw-araw na target sa %1$s hakbang?</item>
+        <item quantity="other">Ibaba ang araw-araw na target sa %1$s hakbang?</item>
+    </plurals>
+    <plurals name="confirm_goal_body">
+        <item quantity="one">May mga %1$d min pa ngayong araw. Ibaba na ngayon ang target mo?</item>
+        <item quantity="other">May mga %1$d min pa ngayong araw. Ibaba na ngayon ang target mo?</item>
+    </plurals>
+    <string name="confirm_yes">Oo, palitan ngayon</string>
+    <string name="confirm_cancel">Panatilihin lang</string>
+
+    <!-- Talaarawan -->
+    <string name="diary_title">Talaarawan ng lakad</string>
+    <plurals name="diary_summary">
+        <item quantity="one">Mga natapos na lakad (%1$d sa %2$d araw)</item>
+        <item quantity="other">Mga natapos na lakad (%1$d sa %2$d araw)</item>
+    </plurals>
+    <string name="diary_today">Ngayon</string>
+    <string name="diary_yesterday">Kahapon</string>
+    <string name="diary_goal_reached">Naabot ang target</string>
+    <string name="diary_in_progress">Nagsisimula pa</string>
+    <plurals name="diary_moment_count">
+        <item quantity="one">Binuksan nang maaga ang app nang %1$d beses</item>
+        <item quantity="other">Binuksan nang maaga ang app nang %1$d beses</item>
+    </plurals>
+    <plurals name="diary_went_back_count">
+        <item quantity="one">Bumalik nang %1$d beses nang hindi nagbubukas</item>
+        <item quantity="other">Bumalik nang %1$d beses nang hindi nagbubukas</item>
+    </plurals>
+    <string name="diary_no_note">Walang tala</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Mga Setting</string>
+    <string name="settings_walk_title">Araw-araw mong lakad</string>
+    <plurals name="settings_walk_sub">
+        <item quantity="one">%1$s hakbang · mga %2$d min</item>
+        <item quantity="other">%1$s hakbang · mga %2$d min</item>
+    </plurals>
+    <string name="settings_apps_title">Mga naka-pause na app</string>
+    <plurals name="settings_apps_sub">
+        <item quantity="one">%1$d app ang naka-pause</item>
+        <item quantity="other">%1$d app ang naka-pause</item>
+    </plurals>
+    <string name="settings_day_title">Oras ng araw-araw na reset</string>
+    <string name="settings_day_reset_sub">Babalik sa 0 ang hakbang at mapo-pause ulit ang apps pagsapit ng %1$s.</string>
+    <string name="settings_permissions_title">Mga pahintulot at baterya</string>
+    <string name="settings_perm_steps_btn">Pagbilang ng hakbang</string>
+    <string name="settings_how_title">Privacy at tungkol dito</string>
+    <string name="settings_how_body">Ginagamit ng Trecho ang step sensor ng telepono at ang mga pinili mo lang na app ang pino-pause. Walang account, walang ads, at ganap na offline.</string>
+    <string name="settings_battery_btn">Panatilihing gumagana sa background</string>
+    <string name="settings_battery_sub">Pinipigilan ang Android na itigil ang pagbilang ng hakbang kapag patay ang screen</string>
+    <string name="battery_dialog_title">Panatilihing gumagana ang Trecho</string>
+    <string name="battery_dialog_body">Sa susunod na screen, hanapin ang Trecho at piliin ang Unrestricted (o Huwag i-optimize) para tuloy-tuloy ang bilang ng hakbang mo buong araw.</string>
+    <string name="battery_dialog_open">Buksan ang battery settings</string>
+    <string name="settings_dynamic_color">Gamitin ang kulay ng wallpaper</string>
+    <string name="settings_language_title">Wika</string>
+    <string name="settings_language_system">Wika ng telepono</string>
+    <string name="onb_language_offer">Gamitin ang Trecho sa Filipino</string>
+    <string name="onb_language_offer_dismiss">Hindi muna</string>
+    <string name="settings_acc_btn">Pahintulot sa pause screen</string>
+    <string name="settings_status_on">Naka-on</string>
+    <string name="settings_status_off">Naka-off</string>
+    <string name="settings_license">Libreng open-source app · v%1$s</string>
+    <string name="settings_credit_prefix">Ginawa nang may ❤️‍🔥 ni </string>
+    <string name="settings_credit_domain">heyanabelle</string>
+    <string name="settings_debug_title">Emulator simulator (Debug)</string>
+    <string name="settings_debug_reboot">I-simulate ang reboot</string>
+    <string name="settings_debug_next_day">Susunod na araw</string>
+    <string name="settings_debug_streak">I-simulate ang 7-araw na streak</string>
+    <string name="settings_debug_preview_pause">I-preview ang pause screen</string>
+
+    <!-- Pause screen -->
+    <string name="pause_headline">Naka-pause ang %1$s</string>
+    <plurals name="pause_body">
+        <item quantity="one">Mga %1$d min pang lakad para mabuksan</item>
+        <item quantity="other">Mga %1$d min pang lakad para mabuksan</item>
+    </plurals>
+    <string name="cue_start">Gawin ang unang hakbang para magsimula.</string>
+    <string name="cue_early">Magandang simula. Tuloy lang sa paglakad.</string>
+    <string name="cue_halfway">Lampas ka na sa kalahati.</string>
+    <string name="cue_almost">Malapit na—ilang hakbang na lang.</string>
+    <string name="pause_primary">Bumalik</string>
+    <string name="pause_secondary">Kailangang-kailangan buksan?</string>
+    <string name="sheet_note_hint">Bakit mo ito kailangan? (opsyonal)</string>
+    <string name="sheet_later">Kanselahin</string>
+    <string name="celebrate_pause_title">Tapos na ang lakad!</string>
+    <string name="celebrate_pause_opening">Binubuksan ang %1$s…</string>
+    <string name="celebrate_break_title">Tapos na ang pahinga!</string>
+    <string name="celebrate_home_badge">Tapos na · Bukas na ang apps</string>
+    <string name="rest_day_reserve_zero">Wala ka pang nagagamit na day off ngayong buwan. Walang limitasyon—paalala lang para tuloy-tuloy ka.</string>
+    <plurals name="rest_day_reserve_used">
+        <item quantity="one">Nakagamit ka ng %1$d day off ngayong buwan (walang limitasyon, paalala lang).</item>
+        <item quantity="other">Nakagamit ka ng %1$d day off ngayong buwan (walang limitasyon, paalala lang).</item>
+    </plurals>
+    <string name="settings_session_break_title">Paalala ng lakad kapag matagal mag-scroll</string>
+    <string name="settings_session_break_body">Opsyonal. Kapag matagal kang nakaupo lang habang gumagamit ng piniling app, hihingi ito ng 250 hakbang (mga 2 min) para gumalaw at magpahinga ang mata. Hindi kasama kapag naglalakad ka.</string>
+    <string name="settings_session_break_off">Naka-off</string>
+    <plurals name="settings_session_break_min">
+        <item quantity="one">Tuwing %1$d min</item>
+        <item quantity="other">Tuwing %1$d min</item>
+    </plurals>
+    <string name="settings_debug_session_break">Subukan ang walking break</string>
+    <string name="pause_break_headline">%1$s · Maikling lakad muna</string>
+    <plurals name="pause_break_after_min">
+        <item quantity="one">%1$d min sa app · maglakad ng mga %2$d min</item>
+        <item quantity="other">%1$d min sa app · maglakad ng mga %2$d min</item>
+    </plurals>
+    <plurals name="pause_break_body">
+        <item quantity="one">Maglakad ng mga %1$d min para mag-unat at ipahinga ang mata</item>
+        <item quantity="other">Maglakad ng mga %1$d min para mag-unat at ipahinga ang mata</item>
+    </plurals>
+    <string name="sheet_intent_title">Buksan saglit ang %1$s?</string>
+    <string name="sheet_intent_body">Piliin kung gaano katagal mo kailangan, tapos huminga nang 10 segundo.</string>
+    <string name="sheet_breathe_cta">Simulan ang 10 segundong hinga</string>
+    <string name="sheet_inhale">Huminga nang malalim…</string>
+    <string name="sheet_exhale">Ibuga nang dahan-dahan…</string>
+    <string name="sheet_confirm_title">Gusto mo pa ring buksan ang %1$s?</string>
+    <string name="sheet_confirm_cancel">Huwag muna, bumalik</string>
+    <plurals name="sheet_confirm_open">
+        <item quantity="one">Buksan ang %1$s (%2$d min)</item>
+        <item quantity="other">Buksan ang %1$s (%2$d min)</item>
+    </plurals>
+</resources>

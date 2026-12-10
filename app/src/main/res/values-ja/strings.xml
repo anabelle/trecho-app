@@ -1,0 +1,269 @@
+<resources>
+    <string name="app_name">Trecho</string>
+    <string name="accessibility_service_label">Trecho · 一時停止画面</string>
+    <string name="accessibility_service_description">一時停止中のアプリを開いたときに散歩画面を表示するために確認します。画面の内容は一切読まず、完全にオフラインで動作します。</string>
+
+    <!-- 共通ボタン -->
+    <string name="back">戻る</string>
+    <string name="save">保存</string>
+    <string name="cancel">キャンセル</string>
+    <string name="close">閉じる</string>
+    <string name="not_now">あとで</string>
+    <string name="step_progress">ステップ %1$d / %2$d</string>
+    <string name="steps_goal_suffix">/ %1$s 歩</string>
+
+    <!-- 通知 -->
+    <string name="notif_channel_progress_name">毎日の散歩の進み具合</string>
+    <string name="notif_channel_progress_desc">Trecho が歩数を数えているあいだの静かな通知です。</string>
+    <string name="notif_channel_goal_name">散歩完了</string>
+    <string name="notif_channel_goal_desc">毎日の目標を達成したときに一度だけお知らせします。</string>
+    <string name="notif_channel_done_name">今日の散歩は完了</string>
+    <string name="notif_channel_done_desc">散歩を終えたあとに表示されます。スワイプで消せます。Trecho は数え続けます。</string>
+    <plurals name="notif_progress_locked">
+        <item quantity="other">あと約 %1$d 分 · %2$s / %3$s 歩</item>
+    </plurals>
+    <plurals name="notif_progress_done">
+        <item quantity="other">散歩完了 · 今日は %1$s 歩</item>
+    </plurals>
+    <string name="notif_progress_rest_day">今日はお休み · 明日自動で再開します</string>
+    <string name="notif_progress_moment">%1$s を少し開いています · 残り %2$s</string>
+    <string name="notif_goal_title">今日の散歩が完了しました</string>
+    <string name="notif_goal_body">残りの時間はアプリを自由に使えます。</string>
+
+    <!-- はじめに -->
+    <string name="onb_1_title">まず歩いて、アプリをひらく。</string>
+    <string name="onb_1_body">Instagram や TikTok などのアプリを選ぶだけ。毎日の短い散歩が終わるまで Trecho が一時停止しておきます。</string>
+    <string name="onb_1_seal">無料 · 登録不要 · オフライン動作</string>
+    <string name="onb_start">はじめる</string>
+    <string name="onb_next">次へ</string>
+    <string name="onb_skip_for_now">あとで選ぶ</string>
+    <string name="onb_done">準備完了</string>
+    <string name="onb_done_later">あとで設定する</string>
+    <string name="onb_2_title">毎日どれくらい歩きますか？</string>
+    <string name="onb_2_body">まずは軽めに。スマホをポケットに入れておくだけで歩数は自動で増えます。いつでも変更できます。</string>
+    <string name="onb_3_title">どのアプリを一時停止しますか？</string>
+    <string name="onb_3_body">電話、メッセージ、連絡先、地図はいつでも使えます。</string>
+    <string name="onb_apps_none_hint">一時停止するアプリを 1 つ以上選んでください。</string>
+    <plurals name="onb_apps_selected_count">
+        <item quantity="other">%1$d 件のアプリを選択中</item>
+    </plurals>
+    <string name="onb_4_title">権限をオンにする</string>
+    <string name="onb_4_body">歩数を数えて選んだアプリを一時停止するため、いくつかの設定をオンにします。</string>
+    <string name="onb_perm_steps_title">歩数を数える</string>
+    <string name="onb_perm_steps_sub">スマホに内蔵された歩数計を使います。</string>
+    <string name="onb_perm_notif_title">進み具合の通知</string>
+    <string name="onb_perm_notif_sub">歩数カウントを安定させ、完了をお知らせします。</string>
+    <string name="onb_perm_usage_title">一時停止中のアプリが開いたか確認</string>
+    <string name="onb_perm_usage_sub">一覧から Trecho を探してオンにしてください。</string>
+    <string name="onb_perm_overlay_title">一時停止画面を表示する</string>
+    <string name="onb_perm_overlay_sub">一時停止中のアプリの上に Trecho を表示できるようにします。</string>
+    <string name="onb_perm_acc_title">一時停止画面を表示する</string>
+    <string name="onb_perm_acc_sub">どのアプリが開いたかだけを確認します。画面内容は読みません。</string>
+    <string name="onb_perm_done">完了</string>
+    <string name="onb_perm_allow">許可</string>
+    <string name="onb_perm_turn_on">オンにする</string>
+    <string name="onb_perm_missing_hint">Trecho が動くよう、上の権限をオンにしてください。</string>
+    <string name="disclosure_usage_title">使用状況へのアクセスを許可</string>
+    <string name="disclosure_usage_body">選んだアプリを一時停止するため、開いているアプリ名だけを確認します。次の画面で Trecho を探してオンにしてください。</string>
+    <string name="disclosure_overlay_title">他のアプリの上に重ねて表示</string>
+    <string name="disclosure_overlay_body">一時停止中のアプリを開いたときに散歩画面を表示するために必要です。次の画面で Trecho を探してオンにしてください。</string>
+    <string name="disclosure_restricted_tip">「制限付き設定」と出た場合：設定 → アプリ → Trecho → ⋮ → 制限付き設定を許可、を開いてください。</string>
+    <string name="disclosure_title">一時停止画面を許可</string>
+    <string name="disclosure_body">一時停止中のアプリが開いたときに散歩画面を表示するためだけに使います。画面の内容は一切読まず、完全にオフラインです。</string>
+    <string name="disclosure_accept">設定を開く</string>
+
+    <!-- プリセット -->
+    <string name="preset_get_up">起きるだけ</string>
+    <string name="preset_short">短め</string>
+    <string name="preset_gentle">おすすめ</string>
+    <string name="preset_nice">しっかり</string>
+    <string name="preset_long">長め</string>
+    <string name="preset_marathon">マラソン</string>
+    <plurals name="approx_min">
+        <item quantity="other">約 %1$d 分</item>
+    </plurals>
+    <plurals name="steps_count">
+        <item quantity="other">%1$s 歩</item>
+    </plurals>
+
+    <!-- ホーム -->
+    <plurals name="home_greeting_almost">
+        <item quantity="other">もう少し · あと約 %1$d 分</item>
+    </plurals>
+    <plurals name="home_greeting_locked">
+        <item quantity="other">あと約 %1$d 分</item>
+    </plurals>
+    <string name="home_greeting_done">散歩完了 · 今日はアプリが使えます</string>
+    <string name="home_greeting_rest_day">お休み日 · 明日までアプリが使えます</string>
+    <string name="home_walk_tip">スマホをポケットに入れておくだけで自動で数えます。</string>
+    <string name="home_rest_day_resume">今日から再開する</string>
+    <string name="home_rest_day_link">今日はお休みにする？</string>
+    <string name="rest_day_confirm_title">今日はお休みにしますか？</string>
+    <string name="rest_day_confirm_body">明日までアプリを自由に使えます。明日になると Trecho が自動で再開します。体調が悪い日や旅行中にも便利です。</string>
+    <string name="rest_day_confirm_yes">はい、今日は休む</string>
+    <string name="rest_day_confirm_no">このまま歩く</string>
+    <string name="diary_rest_day">お休み日</string>
+    <string name="settings_rest_day_title">今日はお休みにする</string>
+    <string name="settings_rest_day_off">体調が悪い日や旅行中など、今日だけすべてのアプリを自由に使えます</string>
+    <string name="settings_rest_day_on">今日は自由に使えます · 明日自動で再開します</string>
+    <string name="home_perm_banner_title">一時停止画面がまだオンではありません</string>
+    <string name="home_perm_banner_body">選んだアプリを一時停止するため、Trecho の権限をオンにしてください。</string>
+    <string name="home_perm_banner_btn">設定する</string>
+    <string name="home_steps_perm_banner_title">歩数がカウントされていません</string>
+    <string name="home_steps_perm_banner_body">散歩を記録するため、歩数の読み取りを許可してください。</string>
+    <string name="home_steps_perm_banner_btn">許可</string>
+    <string name="home_no_sensor_banner">この端末には歩数センサーが搭載されていません。</string>
+    <string name="home_moment_active">%1$s を少し開いています · 残り %2$s</string>
+    <string name="home_moment_end">今すぐ一時停止</string>
+    <string name="home_streak_title">1 週間続けて達成しました！</string>
+    <plurals name="home_streak_body">
+        <item quantity="other">毎日の目標を %1$s 歩（約 %2$d 分）に上げてみますか？</item>
+    </plurals>
+    <string name="home_streak_yes">はい、少し上げる</string>
+    <string name="home_streak_no">今のままにする</string>
+    <string name="home_resting_title">散歩まで一時停止中</string>
+    <string name="home_resting_done_title">今日は自由に使えます</string>
+    <string name="home_resting_empty">散歩が終わるまで一時停止したいアプリを選びましょう</string>
+    <plurals name="home_resting_locked_count">
+        <item quantity="other">%1$d 件のアプリが散歩完了まで一時停止中</item>
+    </plurals>
+    <plurals name="home_resting_done_count">
+        <item quantity="other">%1$d 件のアプリをいつでも開けます</item>
+    </plurals>
+    <string name="home_more_apps">+%1$d</string>
+    <string name="home_change">変更</string>
+    <string name="home_week_title">今週の記録</string>
+    <string name="home_see_diary">日記を見る</string>
+    <string name="home_dot_legend">点 ＝ 早めにアプリを開いた日</string>
+
+    <!-- アプリ -->
+    <string name="apps_title">一時停止するアプリ</string>
+    <string name="apps_intro">毎日の散歩が終わるまで一時停止したいアプリをオンにしてください。</string>
+    <string name="apps_search_hint">アプリを検索…</string>
+    <string name="apps_section_selected">一時停止中</string>
+    <string name="apps_section_suggested">おすすめ</string>
+    <string name="apps_section_other">その他のアプリ</string>
+    <string name="apps_status_locked">散歩まで一時停止</string>
+    <string name="apps_status_open">いつでも使える</string>
+    <plurals name="apps_show_all">
+        <item quantity="other">すべてのアプリを表示（%1$d）</item>
+    </plurals>
+    <string name="apps_hide_other">折りたたむ</string>
+    <string name="apps_chat_caution">チャットアプリ：家族や用事の連絡に必要ならオフのままにしてください。</string>
+    <string name="apps_protected_footer">電話、メッセージ、連絡先、地図、端末の設定はいつでも使えます。</string>
+    <string name="confirm_unblock_title">%1$s の一時停止を外しますか？</string>
+    <plurals name="confirm_unblock_body">
+        <item quantity="other">今日の散歩はあと約 %1$d 分残っています。これを外すと一時停止一覧から削除されます。</item>
+    </plurals>
+    <string name="confirm_unblock_yes">一覧から外す</string>
+    <string name="confirm_unblock_no">一時停止のまま</string>
+    <plurals name="confirm_goal_title">
+        <item quantity="other">毎日の目標を %1$s 歩に下げますか？</item>
+    </plurals>
+    <plurals name="confirm_goal_body">
+        <item quantity="other">今日の目標まであと約 %1$d 分残っています。今すぐ下げますか？</item>
+    </plurals>
+    <string name="confirm_yes">はい、変更する</string>
+    <string name="confirm_cancel">今のままにする</string>
+
+    <!-- 日記 -->
+    <string name="diary_title">散歩の日記</string>
+    <plurals name="diary_summary">
+        <item quantity="other">達成した日（%1$d / %2$d 日）</item>
+    </plurals>
+    <string name="diary_today">今日</string>
+    <string name="diary_yesterday">昨日</string>
+    <string name="diary_goal_reached">目標達成</string>
+    <string name="diary_in_progress">進行中</string>
+    <plurals name="diary_moment_count">
+        <item quantity="other">早めにアプリを開いた回数：%1$d 回</item>
+    </plurals>
+    <plurals name="diary_went_back_count">
+        <item quantity="other">開かずに戻った回数：%1$d 回</item>
+    </plurals>
+    <string name="diary_no_note">メモなし</string>
+
+    <!-- 設定 -->
+    <string name="settings_title">設定</string>
+    <string name="settings_walk_title">毎日の散歩目標</string>
+    <plurals name="settings_walk_sub">
+        <item quantity="other">%1$s 歩 · 約 %2$d 分</item>
+    </plurals>
+    <string name="settings_apps_title">一時停止するアプリ</string>
+    <plurals name="settings_apps_sub">
+        <item quantity="other">%1$d 件を一時停止中</item>
+    </plurals>
+    <string name="settings_day_title">1 日のリセット時刻</string>
+    <string name="settings_day_reset_sub">%1$s に歩数が 0 に戻り、アプリが再び一時停止されます。</string>
+    <string name="settings_permissions_title">権限とバッテリー</string>
+    <string name="settings_perm_steps_btn">歩数のカウント</string>
+    <string name="settings_how_title">プライバシーとアプリ情報</string>
+    <string name="settings_how_body">Trecho はスマホの歩数センサーを使い、選んだアプリだけを一時停止します。アカウント不要・広告なし・完全オフラインです。</string>
+    <string name="settings_battery_btn">バックグラウンド動作を維持</string>
+    <string name="settings_battery_sub">画面オフ時に Android が歩数カウントを止めるのを防ぎます</string>
+    <string name="battery_dialog_title">Trecho を動かし続ける</string>
+    <string name="battery_dialog_body">次の画面で Trecho を選び、「制限なし」（または最適化しない）にすると一日中しっかり歩数を数えられます。</string>
+    <string name="battery_dialog_open">バッテリー設定を開く</string>
+    <string name="settings_dynamic_color">壁紙のカラーを使う</string>
+    <string name="settings_language_title">言語</string>
+    <string name="settings_language_system">端末の言語</string>
+    <string name="onb_language_offer">Trechoを日本語で使う</string>
+    <string name="onb_language_offer_dismiss">あとで</string>
+    <string name="settings_acc_btn">一時停止画面の権限</string>
+    <string name="settings_status_on">オン</string>
+    <string name="settings_status_off">オフ</string>
+    <string name="settings_license">無料のオープンソースアプリ · v%1$s</string>
+    <string name="settings_credit_prefix">❤️‍🔥を込めて制作： </string>
+    <string name="settings_credit_domain">heyanabelle</string>
+    <string name="settings_debug_title">エミュレーター用シミュレーター (Debug)</string>
+    <string name="settings_debug_reboot">再起動をテスト</string>
+    <string name="settings_debug_next_day">次の日へ</string>
+    <string name="settings_debug_streak">7 日連続をテスト</string>
+    <string name="settings_debug_preview_pause">一時停止画面をプレビュー</string>
+
+    <!-- 一時停止画面 -->
+    <string name="pause_headline">%1$s は一時停止中</string>
+    <plurals name="pause_body">
+        <item quantity="other">開くまであと約 %1$d 分の散歩</item>
+    </plurals>
+    <string name="cue_start">まずは最初の一歩から。</string>
+    <string name="cue_early">いい調子です。そのまま歩きましょう。</string>
+    <string name="cue_halfway">半分を超えました。</string>
+    <string name="cue_almost">もうすぐゴール、あと少しです。</string>
+    <string name="pause_primary">戻る</string>
+    <string name="pause_secondary">急ぎで開く必要がありますか？</string>
+    <string name="sheet_note_hint">開く理由（任意・自分用メモ）</string>
+    <string name="sheet_later">キャンセル</string>
+    <string name="celebrate_pause_title">散歩完了！</string>
+    <string name="celebrate_pause_opening">%1$s を開いています…</string>
+    <string name="celebrate_break_title">休憩完了！</string>
+    <string name="celebrate_home_badge">散歩完了 · アプリが使えます</string>
+    <string name="rest_day_reserve_zero">今月はまだお休み日を使っていません。回数制限はありません。</string>
+    <plurals name="rest_day_reserve_used">
+        <item quantity="other">今月のお休み日は %1$d 日目です（回数制限はありません）。</item>
+    </plurals>
+    <string name="settings_session_break_title">使いすぎ防止の歩く休憩</string>
+    <string name="settings_session_break_body">任意設定。一時停止対象のアプリをじっと座ったまま長く使ったあと、250 歩（約 2 分）歩いて目と体を休めます。歩きながらの利用はカウントしません。</string>
+    <string name="settings_session_break_off">オフ</string>
+    <plurals name="settings_session_break_min">
+        <item quantity="other">%1$d 分ごと</item>
+    </plurals>
+    <string name="settings_debug_session_break">歩く休憩をテスト</string>
+    <string name="pause_break_headline">%1$s · ちょっと歩く休憩</string>
+    <plurals name="pause_break_after_min">
+        <item quantity="other">%1$d 分続けて利用中 · 約 %2$d 分歩きましょう</item>
+    </plurals>
+    <plurals name="pause_break_body">
+        <item quantity="other">約 %1$d 分歩いて体と目を休めましょう</item>
+    </plurals>
+    <string name="sheet_intent_title">%1$s を少しだけ開きますか？</string>
+    <string name="sheet_intent_body">必要な時間を選んで、10 秒だけゆっくり深呼吸します。</string>
+    <string name="sheet_breathe_cta">10 秒深呼吸して進む</string>
+    <string name="sheet_inhale">ゆっくり吸って…</string>
+    <string name="sheet_exhale">ゆっくり吐いて…</string>
+    <string name="sheet_confirm_title">それでも %1$s を開きますか？</string>
+    <string name="sheet_confirm_cancel">やめて戻る</string>
+    <plurals name="sheet_confirm_open">
+        <item quantity="other">%1$s を開く（%2$d 分）</item>
+    </plurals>
+</resources>

@@ -1,0 +1,22 @@
+Pick apps like Instagram, TikTok or YouTube. Trecho pauses them until you finish a short walk each day. Calls, texts and maps always stay open.
+
+<b>How it works</b>
+<ul>
+<li>Pick which apps to pause.</li>
+<li>Walk with your phone in your pocket. Trecho counts your steps by itself; there is nothing to start.</li>
+<li>When you reach your daily goal (about 15 to 20 minutes of walking), your apps stay open for the rest of the day.</li>
+<li>Take a rest day whenever you want. If you really need an app early, take one 10-second breath to open it for 5 or 15 minutes.</li>
+</ul>
+
+<b>Private by design</b>
+Trecho has no internet permission, so nothing can leave your phone. No account, no ads, no tracking. It never reads what is on your screen.
+
+<b>Permissions</b>
+<ul>
+<li>Physical activity: reads the phone's step counter.</li>
+<li>Usage access: tells Trecho which app is in front, so it can pause the ones you chose.</li>
+<li>Display over other apps: shows the pause screen.</li>
+<li>Notifications and a foreground service: keep counting steps and tell you when your walk is done.</li>
+</ul>
+
+Every choice in Trecho starts from published studies on short pauses, walking and breaks from sitting. 13 languages.

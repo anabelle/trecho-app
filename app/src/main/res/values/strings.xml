@@ -1,0 +1,294 @@
+<resources>
+    <string name="app_name">Trecho</string>
+    <string name="accessibility_service_label">Trecho · Pause screen</string>
+    <string name="accessibility_service_description">Checks when you open one of your paused apps so Trecho can show the walk screen. Never reads your screen and works completely offline.</string>
+
+    <!-- Common actions -->
+    <string name="back">Back</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="close">Close</string>
+    <string name="not_now">Not now</string>
+    <string name="step_progress">Step %1$d of %2$d</string>
+    <string name="steps_goal_suffix">/ %1$s steps</string>
+
+    <!-- Notification channels & copy -->
+    <string name="notif_channel_progress_name">Daily walk progress</string>
+    <string name="notif_channel_progress_desc">Quiet notification while Trecho counts your daily steps.</string>
+    <string name="notif_channel_goal_name">Walk finished</string>
+    <string name="notif_channel_goal_desc">One gentle notification when you reach your daily walk.</string>
+    <string name="notif_channel_done_name">Walk done for today</string>
+    <string name="notif_channel_done_desc">Shows once your walk is done. Swipe it away if you like; Trecho keeps counting.</string>
+    <plurals name="notif_progress_locked">
+        <item quantity="one">About %1$d min left · %2$s / %3$s steps</item>
+        <item quantity="other">About %1$d min left · %2$s / %3$s steps</item>
+    </plurals>
+    <plurals name="notif_progress_done">
+        <item quantity="one">Walk done · %1$s step today</item>
+        <item quantity="other">Walk done · %1$s steps today</item>
+    </plurals>
+    <string name="notif_progress_rest_day">Day off today · Turns back on tomorrow</string>
+    <string name="notif_progress_moment">%1$s open for a bit · %2$s left</string>
+    <string name="notif_goal_title">Today\'s walk is done</string>
+    <string name="notif_goal_body">Your apps are open for the rest of the day.</string>
+
+    <!-- Onboarding -->
+    <string name="onb_1_title">Walk first. Unlock your apps.</string>
+    <string name="onb_1_body">Pick apps like Instagram or TikTok. Trecho pauses them until you finish a short walk each day.</string>
+    <string name="onb_1_seal">Free · No account · Works offline</string>
+    <string name="onb_start">Get started</string>
+    <string name="onb_next">Continue</string>
+    <string name="onb_skip_for_now">Skip for now</string>
+    <string name="onb_done">All set</string>
+    <string name="onb_done_later">Finish setup later</string>
+    <string name="onb_2_title">How far do you want to walk each day?</string>
+    <string name="onb_2_body">Start easy. Keep your phone in your pocket—steps count automatically. You can change this anytime.</string>
+    <string name="onb_3_title">Which apps do you want to pause?</string>
+    <string name="onb_3_body">Phone calls, text messages, contacts, and maps always stay open.</string>
+    <string name="onb_apps_none_hint">Pick at least 1 app so Trecho knows what to pause.</string>
+    <plurals name="onb_apps_selected_count">
+        <item quantity="one">%1$d app selected</item>
+        <item quantity="other">%1$d apps selected</item>
+    </plurals>
+    <string name="onb_4_title">Turn on permissions</string>
+    <string name="onb_4_body">A few quick switches so Trecho can count your steps and pause your chosen apps.</string>
+    <string name="onb_perm_steps_title">Count your steps</string>
+    <string name="onb_perm_steps_sub">Uses the step counter already inside your phone.</string>
+    <string name="onb_perm_notif_title">Progress notification</string>
+    <string name="onb_perm_notif_sub">Keeps step counting steady and tells you when your walk is done.</string>
+    <string name="onb_perm_usage_title">See when paused apps open</string>
+    <string name="onb_perm_usage_sub">Find Trecho in the list and turn it on.</string>
+    <string name="onb_perm_overlay_title">Show the pause screen</string>
+    <string name="onb_perm_overlay_sub">Lets Trecho appear over paused apps.</string>
+    <string name="onb_perm_acc_title">Show the pause screen</string>
+    <string name="onb_perm_acc_sub">Only checks which app opens; never reads your screen.</string>
+    <string name="onb_perm_done">Done</string>
+    <string name="onb_perm_allow">Allow</string>
+    <string name="onb_perm_turn_on">Turn on</string>
+    <string name="onb_perm_missing_hint">Turn on the permissions above so Trecho can work.</string>
+    <string name="disclosure_usage_title">Allow Usage access</string>
+    <string name="disclosure_usage_body">Trecho only checks which app is open so it can pause your chosen apps. On the next screen, find Trecho and turn it on.</string>
+    <string name="disclosure_overlay_title">Allow Display over other apps</string>
+    <string name="disclosure_overlay_body">This lets Trecho show the walk screen when you open a paused app. On the next screen, find Trecho and turn it on.</string>
+    <string name="disclosure_restricted_tip">If Android says “Restricted setting”: open phone Settings → Apps → Trecho → ⋮ → Allow restricted settings.</string>
+    <string name="disclosure_title">Allow pause screen</string>
+    <string name="disclosure_body">Trecho only checks when one of your paused apps opens so it can show the walk screen. It never reads your screen and works completely offline.</string>
+    <string name="disclosure_accept">Open settings</string>
+
+    <!-- Presets -->
+    <string name="preset_get_up">Just get up</string>
+    <string name="preset_short">Short</string>
+    <string name="preset_gentle">Recommended</string>
+    <string name="preset_nice">Nice walk</string>
+    <string name="preset_long">Long</string>
+    <string name="preset_marathon">Marathon</string>
+    <plurals name="approx_min">
+        <item quantity="one">About %1$d min</item>
+        <item quantity="other">About %1$d min</item>
+    </plurals>
+    <plurals name="steps_count">
+        <item quantity="one">%1$s step</item>
+        <item quantity="other">%1$s steps</item>
+    </plurals>
+
+    <!-- Home -->
+    <plurals name="home_greeting_almost">
+        <item quantity="one">Almost there · about %1$d min left</item>
+        <item quantity="other">Almost there · about %1$d min left</item>
+    </plurals>
+    <plurals name="home_greeting_locked">
+        <item quantity="one">About %1$d min left</item>
+        <item quantity="other">About %1$d min left</item>
+    </plurals>
+    <string name="home_greeting_done">Walk done · Apps open today</string>
+    <string name="home_greeting_rest_day">Day off · Apps open until tomorrow</string>
+    <string name="home_walk_tip">Keep your phone in your pocket—steps count automatically.</string>
+    <string name="home_rest_day_resume">Turn Trecho back on today</string>
+    <string name="home_rest_day_link">Take today off?</string>
+    <string name="rest_day_confirm_title">Take today off?</string>
+    <string name="rest_day_confirm_body">Your apps stay open until tomorrow, and Trecho turns back on by itself. Great if you\'re sick, traveling, or need a break.</string>
+    <string name="rest_day_confirm_yes">Yes, take today off</string>
+    <string name="rest_day_confirm_no">Keep my walk</string>
+    <string name="diary_rest_day">Day off</string>
+    <string name="settings_rest_day_title">Take today off</string>
+    <string name="settings_rest_day_off">Keep all apps open today if you\'re sick, traveling, or need a break</string>
+    <string name="settings_rest_day_on">Apps open today · Turns back on tomorrow</string>
+    <string name="home_perm_banner_title">Pause screen isn\'t turned on yet</string>
+    <string name="home_perm_banner_body">Turn on Trecho\'s permissions so your chosen apps stay paused.</string>
+    <string name="home_perm_banner_btn">Fix now</string>
+    <string name="home_steps_perm_banner_title">Steps aren\'t being counted</string>
+    <string name="home_steps_perm_banner_body">Allow step counting so Trecho can track your walk.</string>
+    <string name="home_steps_perm_banner_btn">Allow</string>
+    <string name="home_no_sensor_banner">This phone does not have a built-in step counter.</string>
+    <string name="home_moment_active">%1$s open for a bit · %2$s left</string>
+    <string name="home_moment_end">Pause now</string>
+    <string name="home_streak_title">A full week of daily walks!</string>
+    <plurals name="home_streak_body">
+        <item quantity="one">Want to raise your daily walk to %1$s step (about %2$d min)?</item>
+        <item quantity="other">Want to raise your daily walk to %1$s steps (about %2$d min)?</item>
+    </plurals>
+    <string name="home_streak_yes">Yes, raise it</string>
+    <string name="home_streak_no">Keep it as is</string>
+    <string name="home_resting_title">Paused until your walk</string>
+    <string name="home_resting_done_title">Open for today</string>
+    <string name="home_resting_empty">Pick the apps you want to pause until you finish your walk</string>
+    <plurals name="home_resting_locked_count">
+        <item quantity="one">%1$d app paused until your walk is done</item>
+        <item quantity="other">%1$d apps paused until your walk is done</item>
+    </plurals>
+    <plurals name="home_resting_done_count">
+        <item quantity="one">%1$d app ready whenever you want</item>
+        <item quantity="other">All %1$d apps are ready whenever you want</item>
+    </plurals>
+    <string name="home_more_apps">+%1$d</string>
+    <string name="home_change">Change</string>
+    <string name="home_week_title">Your week</string>
+    <string name="home_see_diary">Walk diary</string>
+    <string name="home_dot_legend">Dot = opened an app early</string>
+
+    <!-- Apps -->
+    <string name="apps_title">Paused apps</string>
+    <string name="apps_intro">Turn on the apps you want to pause until you finish your daily walk.</string>
+    <string name="apps_search_hint">Find an app…</string>
+    <string name="apps_section_selected">Paused</string>
+    <string name="apps_section_suggested">Suggested</string>
+    <string name="apps_section_other">Other apps</string>
+    <string name="apps_status_locked">Paused until your walk</string>
+    <string name="apps_status_open">Always open</string>
+    <plurals name="apps_show_all">
+        <item quantity="one">Show %1$d other app</item>
+        <item quantity="other">Show all apps (%1$d)</item>
+    </plurals>
+    <string name="apps_hide_other">Show fewer</string>
+    <string name="apps_chat_caution">Chat app: leave it off if you need it for family or errands.</string>
+    <string name="apps_protected_footer">Phone calls, text messages, contacts, maps, and phone settings always work.</string>
+    <string name="confirm_unblock_title">Stop pausing %1$s?</string>
+    <plurals name="confirm_unblock_body">
+        <item quantity="one">You still have about %1$d min left on today\'s walk. This removes it from your paused list.</item>
+        <item quantity="other">You still have about %1$d min left on today\'s walk. This removes it from your paused list.</item>
+    </plurals>
+    <string name="confirm_unblock_yes">Remove from list</string>
+    <string name="confirm_unblock_no">Keep paused</string>
+    <plurals name="confirm_goal_title">
+        <item quantity="one">Lower your daily goal to %1$s step?</item>
+        <item quantity="other">Lower your daily goal to %1$s steps?</item>
+    </plurals>
+    <plurals name="confirm_goal_body">
+        <item quantity="one">You still have about %1$d min left today. Lower your daily goal now?</item>
+        <item quantity="other">You still have about %1$d min left today. Lower your daily goal now?</item>
+    </plurals>
+    <string name="confirm_yes">Yes, change now</string>
+    <string name="confirm_cancel">Keep as is</string>
+
+    <!-- Diary -->
+    <string name="diary_title">Walk diary</string>
+    <plurals name="diary_summary">
+        <item quantity="one">Walks finished (%1$d of %2$d day)</item>
+        <item quantity="other">Walks finished (%1$d of %2$d days)</item>
+    </plurals>
+    <string name="diary_today">Today</string>
+    <string name="diary_yesterday">Yesterday</string>
+    <string name="diary_goal_reached">Goal reached</string>
+    <string name="diary_in_progress">In progress</string>
+    <plurals name="diary_moment_count">
+        <item quantity="one">Opened an app early %1$d time</item>
+        <item quantity="other">Opened an app early %1$d times</item>
+    </plurals>
+    <plurals name="diary_went_back_count">
+        <item quantity="one">Went back %1$d time instead of opening</item>
+        <item quantity="other">Went back %1$d times instead of opening</item>
+    </plurals>
+    <string name="diary_no_note">No note</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_walk_title">Your daily walk</string>
+    <plurals name="settings_walk_sub">
+        <item quantity="one">%1$s step · about %2$d min</item>
+        <item quantity="other">%1$s steps · about %2$d min</item>
+    </plurals>
+    <string name="settings_apps_title">Paused apps</string>
+    <plurals name="settings_apps_sub">
+        <item quantity="one">%1$d app paused</item>
+        <item quantity="other">%1$d apps paused</item>
+    </plurals>
+    <string name="settings_day_title">Daily reset time</string>
+    <string name="settings_day_reset_sub">Steps reset to 0 and apps pause again at %1$s.</string>
+    <string name="settings_permissions_title">Phone permissions &amp; battery</string>
+    <string name="settings_perm_steps_btn">Step counting</string>
+    <string name="settings_how_title">Privacy &amp; about</string>
+    <string name="settings_how_body">Trecho counts steps using your phone\'s built-in sensor and only pauses the apps you pick. No account, no ads, and works completely offline.</string>
+    <string name="settings_battery_btn">Keep running in background</string>
+    <string name="settings_battery_sub">Stops Android from pausing step counting when the screen is off</string>
+    <string name="battery_dialog_title">Keep Trecho running</string>
+    <string name="battery_dialog_body">On the next screen, find Trecho and choose Unrestricted (or Don\'t optimize) so your steps keep counting all day.</string>
+    <string name="battery_dialog_open">Open battery settings</string>
+    <string name="settings_dynamic_color">Use phone wallpaper colors</string>
+    <string name="settings_language_title">Language</string>
+    <string name="settings_language_system">Phone language</string>
+    <string name="onb_language_offer">Use Trecho in English</string>
+    <string name="onb_language_offer_dismiss">Not now</string>
+    <string name="settings_acc_btn">Pause screen permission</string>
+    <string name="settings_status_on">On</string>
+    <string name="settings_status_off">Off</string>
+    <string name="settings_license">Free &amp; open-source app · v%1$s</string>
+    <string name="settings_credit_prefix">Made with ❤️‍🔥 by </string>
+    <string name="settings_credit_domain">heyanabelle</string>
+    <string name="settings_debug_title">Emulator simulator (Debug)</string>
+    <string name="settings_debug_reboot">Simulate reboot</string>
+    <string name="settings_debug_next_day">Next day</string>
+    <string name="settings_debug_streak">Simulate 7-day streak</string>
+    <string name="settings_debug_preview_pause">Preview pause screen</string>
+
+    <!-- Pause / Lock Screen -->
+    <string name="pause_headline">%1$s is paused</string>
+    <plurals name="pause_body">
+        <item quantity="one">About %1$d min walking left to open</item>
+        <item quantity="other">About %1$d min walking left to open</item>
+    </plurals>
+    <string name="cue_start">Take your first steps to get going.</string>
+    <string name="cue_early">Off to a good start. Keep walking.</string>
+    <string name="cue_halfway">More than halfway there.</string>
+    <string name="cue_almost">Almost there—just a few more steps.</string>
+    <string name="pause_primary">Go back</string>
+    <string name="pause_secondary">Need to open it urgently?</string>
+    <string name="sheet_note_hint">Why do you need it? (optional)</string>
+    <string name="sheet_later">Cancel</string>
+    <string name="celebrate_pause_title">Walk complete!</string>
+    <string name="celebrate_pause_opening">Opening %1$s…</string>
+    <string name="celebrate_break_title">Break complete!</string>
+    <string name="celebrate_home_badge">Walk complete · Apps open</string>
+    <string name="rest_day_reserve_zero">No days off used this month. There\'s no limit—just a reminder to keep your rhythm.</string>
+    <plurals name="rest_day_reserve_used">
+        <item quantity="one">You\'ve taken %1$d day off this month (no limit—just a reminder).</item>
+        <item quantity="other">You\'ve taken %1$d days off this month (no limit—just a reminder).</item>
+    </plurals>
+    <string name="settings_session_break_title">Scrolling break reminders</string>
+    <string name="settings_session_break_body">Optional. After a long stretch sitting still in a paused app, asks for 250 steps (about 2 min) to move and rest your eyes. Walking while you use it doesn’t count.</string>
+    <string name="settings_session_break_off">Off</string>
+    <plurals name="settings_session_break_min">
+        <item quantity="one">Every %1$d min</item>
+        <item quantity="other">Every %1$d min</item>
+    </plurals>
+    <string name="settings_debug_session_break">Test walking break</string>
+    <string name="pause_break_headline">%1$s · Quick walking break</string>
+    <plurals name="pause_break_after_min">
+        <item quantity="one">%1$d min in app · walk about %2$d min</item>
+        <item quantity="other">%1$d min in app · walk about %2$d min</item>
+    </plurals>
+    <plurals name="pause_break_body">
+        <item quantity="one">Walk about %1$d min to stretch and rest your eyes</item>
+        <item quantity="other">Walk about %1$d min to stretch and rest your eyes</item>
+    </plurals>
+    <string name="sheet_intent_title">Open %1$s for a bit?</string>
+    <string name="sheet_intent_body">Pick how long you need, then take one 10-second breath.</string>
+    <string name="sheet_breathe_cta">Start 10-second breath</string>
+    <string name="sheet_inhale">Breathe in slowly…</string>
+    <string name="sheet_exhale">Breathe out slowly…</string>
+    <string name="sheet_confirm_title">Still want to open %1$s?</string>
+    <string name="sheet_confirm_cancel">Not right now, go back</string>
+    <plurals name="sheet_confirm_open">
+        <item quantity="one">Open %1$s (%2$d min)</item>
+        <item quantity="other">Open %1$s (%2$d min)</item>
+    </plurals>
+</resources>

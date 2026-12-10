@@ -1,0 +1,269 @@
+<resources>
+    <string name="app_name">Trecho</string>
+    <string name="accessibility_service_label">Trecho · 暂停界面</string>
+    <string name="accessibility_service_description">仅在你打开已暂停的应用时显示散步界面。绝不读取屏幕内容，完全离线运行。</string>
+
+    <!-- 常用操作 -->
+    <string name="back">返回</string>
+    <string name="save">保存</string>
+    <string name="cancel">取消</string>
+    <string name="close">关闭</string>
+    <string name="not_now">暂不</string>
+    <string name="step_progress">第 %1$d / %2$d 步</string>
+    <string name="steps_goal_suffix">/ %1$s 步</string>
+
+    <!-- 通知 -->
+    <string name="notif_channel_progress_name">今日步数进度</string>
+    <string name="notif_channel_progress_desc">Trecho 记录每日步数时的安静提示。</string>
+    <string name="notif_channel_goal_name">散步完成</string>
+    <string name="notif_channel_goal_desc">完成每日目标时轻声提醒你一次。</string>
+    <string name="notif_channel_done_name">今日步行已完成</string>
+    <string name="notif_channel_done_desc">走完后显示。想隐藏就滑掉它，Trecho 会继续计步。</string>
+    <plurals name="notif_progress_locked">
+        <item quantity="other">还差约 %1$d 分钟 · %2$s / %3$s 步</item>
+    </plurals>
+    <plurals name="notif_progress_done">
+        <item quantity="other">散步完成 · 今日 %1$s 步</item>
+    </plurals>
+    <string name="notif_progress_rest_day">今日休息 · 明天自动恢复开启</string>
+    <string name="notif_progress_moment">%1$s 临时打开 · 还剩 %2$s</string>
+    <string name="notif_goal_title">今天的散步完成了</string>
+    <string name="notif_goal_body">今天剩下的时间都可以自由打开应用。</string>
+
+    <!-- 引导页 -->
+    <string name="onb_1_title">先走几步，再解锁应用。</string>
+    <string name="onb_1_body">选出 Instagram 或 TikTok 等应用。每天走完一小段路前，Trecho 会先让它们暂停。</string>
+    <string name="onb_1_seal">免费 · 无需账号 · 离线运行</string>
+    <string name="onb_start">开始使用</string>
+    <string name="onb_next">下一步</string>
+    <string name="onb_skip_for_now">暂时跳过</string>
+    <string name="onb_done">全部就绪</string>
+    <string name="onb_done_later">稍后完成设置</string>
+    <string name="onb_2_title">你每天想走多少步？</string>
+    <string name="onb_2_body">先轻松开始。把手机放在口袋里就会自动计步，随时都可以调整。</string>
+    <string name="onb_3_title">你想暂停哪些应用？</string>
+    <string name="onb_3_body">电话、短信、联系人和地图永远保持可用。</string>
+    <string name="onb_apps_none_hint">至少选 1 个应用，Trecho 才知道要暂停什么。</string>
+    <plurals name="onb_apps_selected_count">
+        <item quantity="other">已选 %1$d 个应用</item>
+    </plurals>
+    <string name="onb_4_title">开启权限</string>
+    <string name="onb_4_body">打开这几个开关，Trecho 就能帮你计步并暂停所选应用。</string>
+    <string name="onb_perm_steps_title">记录步数</string>
+    <string name="onb_perm_steps_sub">使用手机自带的计步传感器。</string>
+    <string name="onb_perm_notif_title">进度通知</string>
+    <string name="onb_perm_notif_sub">让计步更稳定，并在完成时提醒你。</string>
+    <string name="onb_perm_usage_title">检测何时打开已暂停应用</string>
+    <string name="onb_perm_usage_sub">在列表里找到 Trecho 并打开开关。</string>
+    <string name="onb_perm_overlay_title">显示暂停界面</string>
+    <string name="onb_perm_overlay_sub">允许 Trecho 显示在已暂停的应用上方。</string>
+    <string name="onb_perm_acc_title">显示暂停界面</string>
+    <string name="onb_perm_acc_sub">只查看打开了哪个应用，绝不读取屏幕内容。</string>
+    <string name="onb_perm_done">已开启</string>
+    <string name="onb_perm_allow">允许</string>
+    <string name="onb_perm_turn_on">去开启</string>
+    <string name="onb_perm_missing_hint">开启上面的权限后，Trecho 才能正常工作。</string>
+    <string name="disclosure_usage_title">允许使用情况访问权限</string>
+    <string name="disclosure_usage_body">Trecho 只检查当前打开了哪个应用，以便暂停你选的应用。在下一页找到 Trecho 并开启即可。</string>
+    <string name="disclosure_overlay_title">允许显示在其他应用上层</string>
+    <string name="disclosure_overlay_body">这样当你打开已暂停的应用时，Trecho 才能弹出散步界面。在下一页找到 Trecho 并开启即可。</string>
+    <string name="disclosure_restricted_tip">如果 Android 提示“受限设置”：前往手机设置 → 应用 → Trecho → ⋮ → 允许受限制的设置。</string>
+    <string name="disclosure_title">开启暂停界面</string>
+    <string name="disclosure_body">Trecho 仅在你打开已暂停的应用时弹出散步界面，绝不读取屏幕内容，且完全离线。</string>
+    <string name="disclosure_accept">前往设置</string>
+
+    <!-- 预设 -->
+    <string name="preset_get_up">起床就好</string>
+    <string name="preset_short">短途</string>
+    <string name="preset_gentle">推荐</string>
+    <string name="preset_nice">舒展走走</string>
+    <string name="preset_long">长途</string>
+    <string name="preset_marathon">马拉松</string>
+    <plurals name="approx_min">
+        <item quantity="other">约 %1$d 分钟</item>
+    </plurals>
+    <plurals name="steps_count">
+        <item quantity="other">%1$s 步</item>
+    </plurals>
+
+    <!-- 首页 -->
+    <plurals name="home_greeting_almost">
+        <item quantity="other">快到了 · 还差约 %1$d 分钟</item>
+    </plurals>
+    <plurals name="home_greeting_locked">
+        <item quantity="other">还差约 %1$d 分钟</item>
+    </plurals>
+    <string name="home_greeting_done">散步完成 · 今日应用自由打开</string>
+    <string name="home_greeting_rest_day">今日休息 · 明天前都保持打开</string>
+    <string name="home_walk_tip">把手机放在口袋里，步数会自动增加。</string>
+    <string name="home_rest_day_resume">今天重新开启 Trecho</string>
+    <string name="home_rest_day_link">今天想休息一天？</string>
+    <string name="rest_day_confirm_title">今天休息一天？</string>
+    <string name="rest_day_confirm_body">今天所有应用都保持打开，明天 Trecho 会自动重新开启。生病、旅行或想放松时很实用。</string>
+    <string name="rest_day_confirm_yes">是的，今天休息</string>
+    <string name="rest_day_confirm_no">继续散步</string>
+    <string name="diary_rest_day">休息日</string>
+    <string name="settings_rest_day_title">今天休息一天</string>
+    <string name="settings_rest_day_off">生病、出差或想休息时，今天让所有应用保持打开</string>
+    <string name="settings_rest_day_on">今日保持打开 · 明天自动恢复开启</string>
+    <string name="home_perm_banner_title">暂停界面尚未开启</string>
+    <string name="home_perm_banner_body">请开启 Trecho 权限，这样你选的应用才会保持暂停。</string>
+    <string name="home_perm_banner_btn">去修复</string>
+    <string name="home_steps_perm_banner_title">步数暂未记录</string>
+    <string name="home_steps_perm_banner_body">请允许计步权限，让 Trecho 记录你的散步。</string>
+    <string name="home_steps_perm_banner_btn">允许</string>
+    <string name="home_no_sensor_banner">这部手机没有内置计步传感器。</string>
+    <string name="home_moment_active">%1$s 临时打开 · 还剩 %2$s</string>
+    <string name="home_moment_end">立即暂停</string>
+    <string name="home_streak_title">连续一整周完成散步！</string>
+    <plurals name="home_streak_body">
+        <item quantity="other">要把每日目标提高到 %1$s 步（约 %2$d 分钟）吗？</item>
+    </plurals>
+    <string name="home_streak_yes">好的，调高一点</string>
+    <string name="home_streak_no">保持现在</string>
+    <string name="home_resting_title">散步前暂停的应用</string>
+    <string name="home_resting_done_title">今日自由打开</string>
+    <string name="home_resting_empty">选择散步完成前需要暂停的应用</string>
+    <plurals name="home_resting_locked_count">
+        <item quantity="other">%1$d 个应用暂停至散步完成</item>
+    </plurals>
+    <plurals name="home_resting_done_count">
+        <item quantity="other">这 %1$d 个应用随时都可以打开</item>
+    </plurals>
+    <string name="home_more_apps">+%1$d</string>
+    <string name="home_change">修改</string>
+    <string name="home_week_title">本周记录</string>
+    <string name="home_see_diary">散步日记</string>
+    <string name="home_dot_legend">圆点 = 提前打开过应用</string>
+
+    <!-- 应用列表 -->
+    <string name="apps_title">已暂停的应用</string>
+    <string name="apps_intro">打开开关即可在完成每日散步前暂停对应应用。</string>
+    <string name="apps_search_hint">搜索应用…</string>
+    <string name="apps_section_selected">已暂停</string>
+    <string name="apps_section_suggested">推荐</string>
+    <string name="apps_section_other">其他应用</string>
+    <string name="apps_status_locked">散步前暂停</string>
+    <string name="apps_status_open">始终可用</string>
+    <plurals name="apps_show_all">
+        <item quantity="other">查看全部应用（%1$d）</item>
+    </plurals>
+    <string name="apps_hide_other">收起</string>
+    <string name="apps_chat_caution">聊天应用：如果家人联系或办事需要，请保持关闭。</string>
+    <string name="apps_protected_footer">电话、短信、联系人、地图和手机设置始终保持可用。</string>
+    <string name="confirm_unblock_title">不再暂停 %1$s？</string>
+    <plurals name="confirm_unblock_body">
+        <item quantity="other">今天还差约 %1$d 分钟散步。确认后会把它从暂停列表中移除。</item>
+    </plurals>
+    <string name="confirm_unblock_yes">移出列表</string>
+    <string name="confirm_unblock_no">继续暂停</string>
+    <plurals name="confirm_goal_title">
+        <item quantity="other">将每日目标降为 %1$s 步？</item>
+    </plurals>
+    <plurals name="confirm_goal_body">
+        <item quantity="other">今天还差约 %1$d 分钟。要现在调低每日目标吗？</item>
+    </plurals>
+    <string name="confirm_yes">是的，立即修改</string>
+    <string name="confirm_cancel">保持不变</string>
+
+    <!-- 日记 -->
+    <string name="diary_title">散步日记</string>
+    <plurals name="diary_summary">
+        <item quantity="other">已完成散步（%1$d / %2$d 天）</item>
+    </plurals>
+    <string name="diary_today">今天</string>
+    <string name="diary_yesterday">昨天</string>
+    <string name="diary_goal_reached">已达标</string>
+    <string name="diary_in_progress">进行中</string>
+    <plurals name="diary_moment_count">
+        <item quantity="other">提前打开应用 %1$d 次</item>
+    </plurals>
+    <plurals name="diary_went_back_count">
+        <item quantity="other">未打开并选择返回 %1$d 次</item>
+    </plurals>
+    <string name="diary_no_note">无备注</string>
+
+    <!-- 设置 -->
+    <string name="settings_title">设置</string>
+    <string name="settings_walk_title">每日步数目标</string>
+    <plurals name="settings_walk_sub">
+        <item quantity="other">%1$s 步 · 约 %2$d 分钟</item>
+    </plurals>
+    <string name="settings_apps_title">已暂停的应用</string>
+    <plurals name="settings_apps_sub">
+        <item quantity="other">已暂停 %1$d 个应用</item>
+    </plurals>
+    <string name="settings_day_title">每日重置时间</string>
+    <string name="settings_day_reset_sub">每天 %1$s 步数清零，应用重新暂停。</string>
+    <string name="settings_permissions_title">手机权限与电池</string>
+    <string name="settings_perm_steps_btn">步数记录</string>
+    <string name="settings_how_title">隐私与关于</string>
+    <string name="settings_how_body">Trecho 使用手机自带传感器计步，只暂停你选择的应用。无账号、无广告，完全离线运行。</string>
+    <string name="settings_battery_btn">保持后台运行</string>
+    <string name="settings_battery_sub">防止熄屏后系统暂停计步</string>
+    <string name="battery_dialog_title">让 Trecho 保持运行</string>
+    <string name="battery_dialog_body">在下一页找到 Trecho，选择“无限制”（或“不优化”），就能保证全天稳定计步。</string>
+    <string name="battery_dialog_open">打开电池设置</string>
+    <string name="settings_dynamic_color">跟随手机壁纸配色</string>
+    <string name="settings_language_title">语言</string>
+    <string name="settings_language_system">跟随手机语言</string>
+    <string name="onb_language_offer">使用简体中文版</string>
+    <string name="onb_language_offer_dismiss">暂不</string>
+    <string name="settings_acc_btn">暂停界面权限</string>
+    <string name="settings_status_on">已开</string>
+    <string name="settings_status_off">未开</string>
+    <string name="settings_license">免费开源应用 · v%1$s</string>
+    <string name="settings_credit_prefix">❤️‍🔥 制作： </string>
+    <string name="settings_credit_domain">heyanabelle</string>
+    <string name="settings_debug_title">模拟器测试 (Debug)</string>
+    <string name="settings_debug_reboot">模拟重启</string>
+    <string name="settings_debug_next_day">下一天</string>
+    <string name="settings_debug_streak">模拟连续 7 天</string>
+    <string name="settings_debug_preview_pause">预览暂停界面</string>
+
+    <!-- 暂停界面 -->
+    <string name="pause_headline">%1$s 已暂停</string>
+    <plurals name="pause_body">
+        <item quantity="other">还需步行约 %1$d 分钟即可打开</item>
+    </plurals>
+    <string name="cue_start">迈出第一步就开始了。</string>
+    <string name="cue_early">开了个好头，继续走。</string>
+    <string name="cue_halfway">已经走过一半啦。</string>
+    <string name="cue_almost">马上就到，只差最后几步。</string>
+    <string name="pause_primary">返回</string>
+    <string name="pause_secondary">急着要打开吗？</string>
+    <string name="sheet_note_hint">为什么需要打开？（选填）</string>
+    <string name="sheet_later">取消</string>
+    <string name="celebrate_pause_title">散步完成！</string>
+    <string name="celebrate_pause_opening">正在打开 %1$s…</string>
+    <string name="celebrate_break_title">休息完成！</string>
+    <string name="celebrate_home_badge">散步完成 · 应用已开放</string>
+    <string name="rest_day_reserve_zero">本月还没有用过休息日。没有硬性上限，只是帮你保持节奏。</string>
+    <plurals name="rest_day_reserve_used">
+        <item quantity="other">本月已休息 %1$d 天（没有硬性上限，仅作参考）。</item>
+    </plurals>
+    <string name="settings_session_break_title">久刷走动提醒</string>
+    <string name="settings_session_break_body">可选功能。坐着不动刷已选应用太久后，提醒你走 250 步（约 2 分钟）活动一下并放松眼睛。边走边用不计时。</string>
+    <string name="settings_session_break_off">关闭</string>
+    <plurals name="settings_session_break_min">
+        <item quantity="other">每 %1$d 分钟</item>
+    </plurals>
+    <string name="settings_debug_session_break">测试走动提醒</string>
+    <string name="pause_break_headline">%1$s · 起来走走吧</string>
+    <plurals name="pause_break_after_min">
+        <item quantity="other">已连续使用 %1$d 分钟 · 步行约 %2$d 分钟</item>
+    </plurals>
+    <plurals name="pause_break_body">
+        <item quantity="other">步行约 %1$d 分钟，伸展一下并放松眼睛</item>
+    </plurals>
+    <string name="sheet_intent_title">临时打开 %1$s 一会儿？</string>
+    <string name="sheet_intent_body">选好需要的时长，然后做一次 10 秒深呼吸。</string>
+    <string name="sheet_breathe_cta">开始 10 秒深呼吸</string>
+    <string name="sheet_inhale">慢慢吸气…</string>
+    <string name="sheet_exhale">慢慢呼气…</string>
+    <string name="sheet_confirm_title">还要打开 %1$s 吗？</string>
+    <string name="sheet_confirm_cancel">算了，返回</string>
+    <plurals name="sheet_confirm_open">
+        <item quantity="other">打开 %1$s（%2$d 分钟）</item>
+    </plurals>
+</resources>

@@ -1,0 +1,294 @@
+<resources>
+    <string name="app_name">Trecho</string>
+    <string name="accessibility_service_label">Trecho · पॉज़ स्क्रीन</string>
+    <string name="accessibility_service_description">केवल यह देखता है कि आपने कोई पॉज़ किया गया ऐप खोला या नहीं, ताकि सैर स्क्रीन दिखा सके। आपकी स्क्रीन कभी नहीं पढ़ता और पूरी तरह ऑफ़लाइन काम करता है।</string>
+
+    <!-- सामान्य बटन -->
+    <string name="back">वापस</string>
+    <string name="save">सहेजें</string>
+    <string name="cancel">रद्द करें</string>
+    <string name="close">बंद करें</string>
+    <string name="not_now">अभी नहीं</string>
+    <string name="step_progress">चरण %1$d / %2$d</string>
+    <string name="steps_goal_suffix">/ %1$s कदम</string>
+
+    <!-- सूचनाएँ -->
+    <string name="notif_channel_progress_name">रोज़ की सैर की प्रगति</string>
+    <string name="notif_channel_progress_desc">जब Trecho आपके कदम गिनता है तब की शांत सूचना।</string>
+    <string name="notif_channel_goal_name">सैर पूरी हुई</string>
+    <string name="notif_channel_goal_desc">रोज़ का लक्ष्य पूरा होने पर एक हल्की सूचना।</string>
+    <string name="notif_channel_done_name">आज की सैर पूरी</string>
+    <string name="notif_channel_done_desc">सैर पूरी होने के बाद दिखती है। चाहें तो स्वाइप करके हटा दें; Trecho गिनता रहता है।</string>
+    <plurals name="notif_progress_locked">
+        <item quantity="one">लगभग %1$d मिनट बाकी · %2$s / %3$s कदम</item>
+        <item quantity="other">लगभग %1$d मिनट बाकी · %2$s / %3$s कदम</item>
+    </plurals>
+    <plurals name="notif_progress_done">
+        <item quantity="one">सैर पूरी · आज %1$s कदम</item>
+        <item quantity="other">सैर पूरी · आज %1$s कदम</item>
+    </plurals>
+    <string name="notif_progress_rest_day">आज छुट्टी · कल अपने आप फिर चालू होगा</string>
+    <string name="notif_progress_moment">%1$s थोड़ी देर के लिए खुला · %2$s बाकी</string>
+    <string name="notif_goal_title">आज की सैर पूरी हुई</string>
+    <string name="notif_goal_body">आज के बाकी समय के लिए आपके ऐप खुले हैं।</string>
+
+    <!-- शुरुआत -->
+    <string name="onb_1_title">पहले टहलें, फिर ऐप खोलें।</string>
+    <string name="onb_1_body">Instagram या TikTok जैसे ऐप चुनें। रोज़ थोड़ी सैर पूरी होने तक Trecho उन्हें पॉज़ रखता है।</string>
+    <string name="onb_1_seal">मुफ़्त · बिना खाते · बिना इंटरनेट</string>
+    <string name="onb_start">शुरू करें</string>
+    <string name="onb_next">आगे बढ़ें</string>
+    <string name="onb_skip_for_now">अभी छोड़ें</string>
+    <string name="onb_done">सब तैयार है</string>
+    <string name="onb_done_later">बाद में पूरा करें</string>
+    <string name="onb_2_title">आप रोज़ कितना चलना चाहते हैं?</string>
+    <string name="onb_2_body">आसान लक्ष्य से शुरू करें। बस फ़ोन जेब में रखें—कदम अपने आप गिने जाएँगे। इसे कभी भी बदल सकते हैं।</string>
+    <string name="onb_3_title">किन ऐप को पॉज़ करना है?</string>
+    <string name="onb_3_body">कॉल, मैसेज, संपर्क और मैप हमेशा खुले रहते हैं।</string>
+    <string name="onb_apps_none_hint">कम से कम 1 ऐप चुनें ताकि Trecho को पता चले क्या पॉज़ करना है।</string>
+    <plurals name="onb_apps_selected_count">
+        <item quantity="one">%1$d ऐप चुना गया</item>
+        <item quantity="other">%1$d ऐप चुने गए</item>
+    </plurals>
+    <string name="onb_4_title">अनुमतियाँ चालू करें</string>
+    <string name="onb_4_body">कुछ आसान अनुमतियाँ ताकि Trecho आपके कदम गिन सके और चुने गए ऐप पॉज़ कर सके।</string>
+    <string name="onb_perm_steps_title">कदम गिनना</string>
+    <string name="onb_perm_steps_sub">फ़ोन में पहले से मौजूद स्टेप काउंटर का उपयोग करता है।</string>
+    <string name="onb_perm_notif_title">प्रगति सूचना</string>
+    <string name="onb_perm_notif_sub">कदम गिनना स्थिर रखता है और पूरा होने पर बताता है।</string>
+    <string name="onb_perm_usage_title">जानें कि पॉज़ किया ऐप कब खुला</string>
+    <string name="onb_perm_usage_sub">सूची में Trecho ढूँढें और उसे चालू करें।</string>
+    <string name="onb_perm_overlay_title">पॉज़ स्क्रीन दिखाएँ</string>
+    <string name="onb_perm_overlay_sub">पॉज़ किए गए ऐप के ऊपर Trecho स्क्रीन दिखाने की अनुमति देता है।</string>
+    <string name="onb_perm_acc_title">पॉज़ स्क्रीन दिखाएँ</string>
+    <string name="onb_perm_acc_sub">केवल देखता है कि कौन-सा ऐप खुला; स्क्रीन कभी नहीं पढ़ता।</string>
+    <string name="onb_perm_done">हो गया</string>
+    <string name="onb_perm_allow">अनुमति दें</string>
+    <string name="onb_perm_turn_on">चालू करें</string>
+    <string name="onb_perm_missing_hint">Trecho ठीक से काम करे इसके लिए ऊपर की अनुमतियाँ चालू करें।</string>
+    <string name="disclosure_usage_title">उपयोग की पहुँच की अनुमति दें</string>
+    <string name="disclosure_usage_body">Trecho केवल यह देखता है कि कौन-सा ऐप खुला है ताकि चुने हुए ऐप पॉज़ हो सकें। अगली स्क्रीन में Trecho ढूँढें और चालू करें।</string>
+    <string name="disclosure_overlay_title">अन्य ऐप के ऊपर दिखाने की अनुमति दें</string>
+    <string name="disclosure_overlay_body">इससे पॉज़ किया ऐप खोलने पर Trecho सैर स्क्रीन दिखा पाता है। अगली स्क्रीन में Trecho ढूँढें और चालू करें।</string>
+    <string name="disclosure_restricted_tip">अगर “पाबंदी वाली सेटिंग” दिखे: फ़ोन सेटिंग → ऐप्लिकेशन → Trecho → ⋮ → पाबंदी वाली सेटिंग को अनुमति दें।</string>
+    <string name="disclosure_title">पॉज़ स्क्रीन की अनुमति दें</string>
+    <string name="disclosure_body">Trecho केवल तब देखता है जब कोई पॉज़ किया ऐप खुलता है ताकि सैर स्क्रीन दिखा सके। यह स्क्रीन नहीं पढ़ता और पूरी तरह ऑफ़लाइन है।</string>
+    <string name="disclosure_accept">सेटिंग खोलें</string>
+
+    <!-- प्रीसेट -->
+    <string name="preset_get_up">बस उठ जाओ</string>
+    <string name="preset_short">छोटा</string>
+    <string name="preset_gentle">सुझाया गया</string>
+    <string name="preset_nice">अच्छी सैर</string>
+    <string name="preset_long">लंबा</string>
+    <string name="preset_marathon">मैराथन</string>
+    <plurals name="approx_min">
+        <item quantity="one">लगभग %1$d मिनट</item>
+        <item quantity="other">लगभग %1$d मिनट</item>
+    </plurals>
+    <plurals name="steps_count">
+        <item quantity="one">%1$s कदम</item>
+        <item quantity="other">%1$s कदम</item>
+    </plurals>
+
+    <!-- होम -->
+    <plurals name="home_greeting_almost">
+        <item quantity="one">लगभग हो गया · %1$d मिनट बाकी</item>
+        <item quantity="other">लगभग हो गया · %1$d मिनट बाकी</item>
+    </plurals>
+    <plurals name="home_greeting_locked">
+        <item quantity="one">लगभग %1$d मिनट बाकी</item>
+        <item quantity="other">लगभग %1$d मिनट बाकी</item>
+    </plurals>
+    <string name="home_greeting_done">सैर पूरी · आज ऐप खुले हैं</string>
+    <string name="home_greeting_rest_day">आराम का दिन · कल तक ऐप खुले हैं</string>
+    <string name="home_walk_tip">बस फ़ोन जेब में रखें—कदम अपने आप गिने जाएँगे।</string>
+    <string name="home_rest_day_resume">आज फिर से Trecho चालू करें</string>
+    <string name="home_rest_day_link">आज छुट्टी लेनी है?</string>
+    <string name="rest_day_confirm_title">आज छुट्टी लेनी है?</string>
+    <string name="rest_day_confirm_body">कल तक आपके सभी ऐप खुले रहेंगे और कल Trecho अपने आप फिर चालू हो जाएगा। बीमारी, सफ़र या थकान में उपयोगी।</string>
+    <string name="rest_day_confirm_yes">हाँ, आज आराम</string>
+    <string name="rest_day_confirm_no">सैर जारी रखें</string>
+    <string name="diary_rest_day">आराम का दिन</string>
+    <string name="settings_rest_day_title">आज आराम का दिन</string>
+    <string name="settings_rest_day_off">बीमार हों, सफ़र में हों या आराम चाहिए तो आज सभी ऐप खुले रखें</string>
+    <string name="settings_rest_day_on">आज ऐप खुले हैं · कल अपने आप फिर चालू होगा</string>
+    <string name="home_perm_banner_title">पॉज़ स्क्रीन अभी चालू नहीं है</string>
+    <string name="home_perm_banner_body">चुने हुए ऐप पॉज़ रखने के लिए Trecho की अनुमतियाँ चालू करें।</string>
+    <string name="home_perm_banner_btn">ठीक करें</string>
+    <string name="home_steps_perm_banner_title">कदम नहीं गिने जा रहे</string>
+    <string name="home_steps_perm_banner_body">सैर गिनने के लिए कदम गिनने की अनुमति दें।</string>
+    <string name="home_steps_perm_banner_btn">अनुमति दें</string>
+    <string name="home_no_sensor_banner">इस फ़ोन में इनबिल्ट स्टेप काउंटर नहीं है।</string>
+    <string name="home_moment_active">%1$s थोड़ी देर के लिए खुला · %2$s बाकी</string>
+    <string name="home_moment_end">अभी पॉज़ करें</string>
+    <string name="home_streak_title">पूरे हफ़्ते रोज़ सैर पूरी हुई!</string>
+    <plurals name="home_streak_body">
+        <item quantity="one">क्या रोज़ का लक्ष्य बढ़ाकर %1$s कदम (लगभग %2$d मिनट) करें?</item>
+        <item quantity="other">क्या रोज़ का लक्ष्य बढ़ाकर %1$s कदम (लगभग %2$d मिनट) करें?</item>
+    </plurals>
+    <string name="home_streak_yes">हाँ, बढ़ाएँ</string>
+    <string name="home_streak_no">यही ठीक है</string>
+    <string name="home_resting_title">सैर पूरी होने तक पॉज़</string>
+    <string name="home_resting_done_title">आज के लिए खुले हैं</string>
+    <string name="home_resting_empty">सैर पूरी होने तक पॉज़ करने वाले ऐप चुनें</string>
+    <plurals name="home_resting_locked_count">
+        <item quantity="one">सैर पूरी होने तक %1$d ऐप पॉज़ है</item>
+        <item quantity="other">सैर पूरी होने तक %1$d ऐप पॉज़ हैं</item>
+    </plurals>
+    <plurals name="home_resting_done_count">
+        <item quantity="one">%1$d ऐप कभी भी खोलने के लिए तैयार है</item>
+        <item quantity="other">सभी %1$d ऐप कभी भी खोलने के लिए तैयार हैं</item>
+    </plurals>
+    <string name="home_more_apps">+%1$d</string>
+    <string name="home_change">बदलें</string>
+    <string name="home_week_title">आपका सप्ताह</string>
+    <string name="home_see_diary">सैर डायरी</string>
+    <string name="home_dot_legend">बिंदु = कोई ऐप पहले खोला गया</string>
+
+    <!-- ऐप -->
+    <string name="apps_title">पॉज़ किए गए ऐप</string>
+    <string name="apps_intro">रोज़ की सैर पूरी होने तक जिन ऐप को पॉज़ रखना है उन्हें चालू करें।</string>
+    <string name="apps_search_hint">ऐप खोजें…</string>
+    <string name="apps_section_selected">पॉज़ किए गए</string>
+    <string name="apps_section_suggested">सुझाए गए</string>
+    <string name="apps_section_other">अन्य ऐप</string>
+    <string name="apps_status_locked">सैर तक पॉज़</string>
+    <string name="apps_status_open">हमेशा खुला</string>
+    <plurals name="apps_show_all">
+        <item quantity="one">%1$d अन्य ऐप दिखाएँ</item>
+        <item quantity="other">सभी ऐप दिखाएँ (%1$d)</item>
+    </plurals>
+    <string name="apps_hide_other">कम दिखाएँ</string>
+    <string name="apps_chat_caution">चैट ऐप: परिवार या ज़रूरी काम के लिए चाहिए तो इसे बंद ही रखें।</string>
+    <string name="apps_protected_footer">कॉल, मैसेज, संपर्क, मैप और फ़ोन सेटिंग हमेशा चलते रहते हैं।</string>
+    <string name="confirm_unblock_title">%1$s को पॉज़ करना बंद करें?</string>
+    <plurals name="confirm_unblock_body">
+        <item quantity="one">आज की सैर में अभी लगभग %1$d मिनट बाकी हैं। इससे यह ऐप पॉज़ सूची से हट जाएगा।</item>
+        <item quantity="other">आज की सैर में अभी लगभग %1$d मिनट बाकी हैं। इससे यह ऐप पॉज़ सूची से हट जाएगा।</item>
+    </plurals>
+    <string name="confirm_unblock_yes">सूची से हटाएँ</string>
+    <string name="confirm_unblock_no">पॉज़ रखें</string>
+    <plurals name="confirm_goal_title">
+        <item quantity="one">रोज़ का लक्ष्य घटाकर %1$s कदम करें?</item>
+        <item quantity="other">रोज़ का लक्ष्य घटाकर %1$s कदम करें?</item>
+    </plurals>
+    <plurals name="confirm_goal_body">
+        <item quantity="one">आज अभी लगभग %1$d मिनट बाकी हैं। अभी लक्ष्य कम करें?</item>
+        <item quantity="other">आज अभी लगभग %1$d मिनट बाकी हैं। अभी लक्ष्य कम करें?</item>
+    </plurals>
+    <string name="confirm_yes">हाँ, अभी बदलें</string>
+    <string name="confirm_cancel">ऐसा ही रखें</string>
+
+    <!-- डायरी -->
+    <string name="diary_title">सैर डायरी</string>
+    <plurals name="diary_summary">
+        <item quantity="one">पूरी की गई सैर (%2$d में से %1$d दिन)</item>
+        <item quantity="other">पूरी की गई सैर (%2$d में से %1$d दिन)</item>
+    </plurals>
+    <string name="diary_today">आज</string>
+    <string name="diary_yesterday">कल</string>
+    <string name="diary_goal_reached">लक्ष्य पूरा</string>
+    <string name="diary_in_progress">जारी है</string>
+    <plurals name="diary_moment_count">
+        <item quantity="one">ऐप पहले %1$d बार खोला गया</item>
+        <item quantity="other">ऐप पहले %1$d बार खोला गया</item>
+    </plurals>
+    <plurals name="diary_went_back_count">
+        <item quantity="one">बिना खोले %1$d बार वापस गए</item>
+        <item quantity="other">बिना खोले %1$d बार वापस गए</item>
+    </plurals>
+    <string name="diary_no_note">कोई नोट नहीं</string>
+
+    <!-- सेटिंग -->
+    <string name="settings_title">सेटिंग</string>
+    <string name="settings_walk_title">आपकी रोज़ की सैर</string>
+    <plurals name="settings_walk_sub">
+        <item quantity="one">%1$s कदम · लगभग %2$d मिनट</item>
+        <item quantity="other">%1$s कदम · लगभग %2$d मिनट</item>
+    </plurals>
+    <string name="settings_apps_title">पॉज़ किए गए ऐप</string>
+    <plurals name="settings_apps_sub">
+        <item quantity="one">%1$d ऐप पॉज़ है</item>
+        <item quantity="other">%1$d ऐप पॉज़ हैं</item>
+    </plurals>
+    <string name="settings_day_title">रोज़ाना रीसेट समय</string>
+    <string name="settings_day_reset_sub">%1$s पर कदम 0 हो जाते हैं और ऐप फिर से पॉज़ हो जाते हैं।</string>
+    <string name="settings_permissions_title">अनुमतियाँ और बैटरी</string>
+    <string name="settings_perm_steps_btn">कदम गिनना</string>
+    <string name="settings_how_title">गोपनीयता और जानकारी</string>
+    <string name="settings_how_body">Trecho आपके फ़ोन के सेंसर से कदम गिनता है और सिर्फ़ आपके चुने हुए ऐप पॉज़ करता है। कोई खाता नहीं, कोई विज्ञापन नहीं, और पूरी तरह ऑफ़लाइन।</string>
+    <string name="settings_battery_btn">बैकग्राउंड में चालू रखें</string>
+    <string name="settings_battery_sub">स्क्रीन बंद होने पर Android को कदम गिनना रोकने से बचाता है</string>
+    <string name="battery_dialog_title">Trecho को चलता रखें</string>
+    <string name="battery_dialog_body">अगली स्क्रीन में Trecho ढूँढें और ‘अप्रतिबंधित’ (या ‘ऑप्टिमाइज़ न करें’) चुनें ताकि पूरे दिन कदम सही गिने जाएँ।</string>
+    <string name="battery_dialog_open">बैटरी सेटिंग खोलें</string>
+    <string name="settings_dynamic_color">वॉलपेपर के रंग इस्तेमाल करें</string>
+    <string name="settings_language_title">भाषा</string>
+    <string name="settings_language_system">फ़ोन की भाषा</string>
+    <string name="onb_language_offer">Trecho को हिंदी में इस्तेमाल करें</string>
+    <string name="onb_language_offer_dismiss">अभी नहीं</string>
+    <string name="settings_acc_btn">पॉज़ स्क्रीन अनुमति</string>
+    <string name="settings_status_on">चालू</string>
+    <string name="settings_status_off">बंद</string>
+    <string name="settings_license">मुफ़्त और ओपन-सोर्स ऐप · v%1$s</string>
+    <string name="settings_credit_prefix">प्यार से बनाया ❤️‍🔥 · </string>
+    <string name="settings_credit_domain">heyanabelle</string>
+    <string name="settings_debug_title">एमुलेटर सिम्युलेटर (Debug)</string>
+    <string name="settings_debug_reboot">रीबूट टेस्ट करें</string>
+    <string name="settings_debug_next_day">अगला दिन</string>
+    <string name="settings_debug_streak">7 दिन की स्ट्रीक टेस्ट करें</string>
+    <string name="settings_debug_preview_pause">पॉज़ स्क्रीन प्रीव्यू</string>
+
+    <!-- पॉज़ स्क्रीन -->
+    <string name="pause_headline">%1$s पॉज़ है</string>
+    <plurals name="pause_body">
+        <item quantity="one">खोलने के लिए लगभग %1$d मिनट चलना बाकी</item>
+        <item quantity="other">खोलने के लिए लगभग %1$d मिनट चलना बाकी</item>
+    </plurals>
+    <string name="cue_start">शुरू करने के लिए पहला कदम बढ़ाएँ।</string>
+    <string name="cue_early">अच्छी शुरुआत। चलते रहें।</string>
+    <string name="cue_halfway">आधे से ज़्यादा पूरा हो गया।</string>
+    <string name="cue_almost">लगभग पहुँच गए—बस कुछ और कदम।</string>
+    <string name="pause_primary">वापस जाएँ</string>
+    <string name="pause_secondary">क्या इसे तुरंत खोलना ज़रूरी है?</string>
+    <string name="sheet_note_hint">क्यों ज़रूरी है? (वैकल्पिक)</string>
+    <string name="sheet_later">रद्द करें</string>
+    <string name="celebrate_pause_title">सैर पूरी हुई!</string>
+    <string name="celebrate_pause_opening">%1$s खुल रहा है…</string>
+    <string name="celebrate_break_title">ब्रेक पूरा हुआ!</string>
+    <string name="celebrate_home_badge">सैर पूरी · ऐप खुल गए</string>
+    <string name="rest_day_reserve_zero">इस महीने अभी कोई छुट्टी नहीं ली गई। कोई सख़्त सीमा नहीं है—यह बस लय बनाए रखने में मदद करता है।</string>
+    <plurals name="rest_day_reserve_used">
+        <item quantity="one">इस महीने आपने %1$d दिन की छुट्टी ली है (कोई सीमा नहीं, केवल याद दिलाने के लिए)।</item>
+        <item quantity="other">इस महीने आपने %1$d दिन की छुट्टी ली है (कोई सीमा नहीं, केवल याद दिलाने के लिए)।</item>
+    </plurals>
+    <string name="settings_session_break_title">लगातार स्क्रॉल करने पर ब्रेक</string>
+    <string name="settings_session_break_body">वैकल्पिक। किसी चुने हुए ऐप में देर तक एक जगह बैठे रहने पर 250 कदम (लगभग 2 मिनट) चलने को कहता है ताकि शरीर और आँखों को आराम मिले। चलते हुए इस्तेमाल गिना नहीं जाता।</string>
+    <string name="settings_session_break_off">बंद</string>
+    <plurals name="settings_session_break_min">
+        <item quantity="one">हर %1$d मिनट</item>
+        <item quantity="other">हर %1$d मिनट</item>
+    </plurals>
+    <string name="settings_debug_session_break">ब्रेक टेस्ट करें</string>
+    <string name="pause_break_headline">%1$s · थोड़ा टहलने का ब्रेक</string>
+    <plurals name="pause_break_after_min">
+        <item quantity="one">ऐप में %1$d मिनट हो गए · लगभग %2$d मिनट टहलें</item>
+        <item quantity="other">ऐप में %1$d मिनट हो गए · लगभग %2$d मिनट टहलें</item>
+    </plurals>
+    <plurals name="pause_break_body">
+        <item quantity="one">लगभग %1$d मिनट टहलें और आँखों को आराम दें</item>
+        <item quantity="other">लगभग %1$d मिनट टहलें और आँखों को आराम दें</item>
+    </plurals>
+    <string name="sheet_intent_title">%1$s थोड़ी देर के लिए खोलें?</string>
+    <string name="sheet_intent_body">जितना समय चाहिए चुनें, फिर 10 सेकंड की शांत साँस लें।</string>
+    <string name="sheet_breathe_cta">10 सेकंड साँस शुरू करें</string>
+    <string name="sheet_inhale">धीरे-धीरे साँस अंदर लें…</string>
+    <string name="sheet_exhale">धीरे-धीरे साँस बाहर छोड़ें…</string>
+    <string name="sheet_confirm_title">क्या अभी भी %1$s खोलना चाहते हैं?</string>
+    <string name="sheet_confirm_cancel">अभी नहीं, वापस जाएँ</string>
+    <plurals name="sheet_confirm_open">
+        <item quantity="one">%1$s खोलें (%2$d मिनट)</item>
+        <item quantity="other">%1$s खोलें (%2$d मिनट)</item>
+    </plurals>
+</resources>

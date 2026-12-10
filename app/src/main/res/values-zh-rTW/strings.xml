@@ -1,0 +1,269 @@
+<resources>
+    <string name="app_name">Trecho</string>
+    <string name="accessibility_service_label">Trecho · 暫停畫面</string>
+    <string name="accessibility_service_description">只會在你打開已暫停的 App 時顯示散步畫面。絕不讀取螢幕內容，完全離線運作。</string>
+
+    <!-- 常用操作 -->
+    <string name="back">返回</string>
+    <string name="save">儲存</string>
+    <string name="cancel">取消</string>
+    <string name="close">關閉</string>
+    <string name="not_now">先不要</string>
+    <string name="step_progress">第 %1$d / %2$d 步</string>
+    <string name="steps_goal_suffix">/ %1$s 步</string>
+
+    <!-- 通知 -->
+    <string name="notif_channel_progress_name">今日步數進度</string>
+    <string name="notif_channel_progress_desc">Trecho 計算每日步數時的安靜通知。</string>
+    <string name="notif_channel_goal_name">散步完成</string>
+    <string name="notif_channel_goal_desc">完成每日目標時輕輕提醒你一次。</string>
+    <string name="notif_channel_done_name">今日步行已完成</string>
+    <string name="notif_channel_done_desc">走完後顯示。想隱藏就滑掉它，Trecho 會繼續計步。</string>
+    <plurals name="notif_progress_locked">
+        <item quantity="other">還差約 %1$d 分鐘 · %2$s / %3$s 步</item>
+    </plurals>
+    <plurals name="notif_progress_done">
+        <item quantity="other">散步完成 · 今日 %1$s 步</item>
+    </plurals>
+    <string name="notif_progress_rest_day">今日休息 · 明天自動重新啟用</string>
+    <string name="notif_progress_moment">%1$s 暫時開啟 · 還剩 %2$s</string>
+    <string name="notif_goal_title">今天的散步完成了</string>
+    <string name="notif_goal_body">今天剩下的時間都能自由開啟 App。</string>
+
+    <!-- 引導頁 -->
+    <string name="onb_1_title">先走幾步，再解鎖 App。</string>
+    <string name="onb_1_body">選出 Instagram 或 TikTok 等 App。每天走完一小段路前，Trecho 會先讓它們暫停。</string>
+    <string name="onb_1_seal">免費 · 免帳號 · 離線運作</string>
+    <string name="onb_start">開始使用</string>
+    <string name="onb_next">下一步</string>
+    <string name="onb_skip_for_now">暫時略過</string>
+    <string name="onb_done">全部就緒</string>
+    <string name="onb_done_later">稍後再設定</string>
+    <string name="onb_2_title">你每天想走幾步？</string>
+    <string name="onb_2_body">先輕鬆開始。把手機放口袋就會自動計步，隨時都能更改。</string>
+    <string name="onb_3_title">你想暫停哪些 App？</string>
+    <string name="onb_3_body">電話、簡訊、聯絡人和地圖永遠保持開啟。</string>
+    <string name="onb_apps_none_hint">至少選 1 個 App，Trecho 才知道要暫停什麼。</string>
+    <plurals name="onb_apps_selected_count">
+        <item quantity="other">已選 %1$d 個 App</item>
+    </plurals>
+    <string name="onb_4_title">開啟權限</string>
+    <string name="onb_4_body">打開這幾個開關，Trecho 就能幫你計步並暫停所選 App。</string>
+    <string name="onb_perm_steps_title">計算步數</string>
+    <string name="onb_perm_steps_sub">使用手機內建的計步感測器。</string>
+    <string name="onb_perm_notif_title">進度通知</string>
+    <string name="onb_perm_notif_sub">讓計步更穩定，並在完成時通知你。</string>
+    <string name="onb_perm_usage_title">偵測何時開啟已暫停 App</string>
+    <string name="onb_perm_usage_sub">在清單中找到 Trecho 並開啟。</string>
+    <string name="onb_perm_overlay_title">顯示暫停畫面</string>
+    <string name="onb_perm_overlay_sub">讓 Trecho 可以顯示在已暫停的 App 上方。</string>
+    <string name="onb_perm_acc_title">顯示暫停畫面</string>
+    <string name="onb_perm_acc_sub">只檢查打開了哪個 App，絕不讀取螢幕內容。</string>
+    <string name="onb_perm_done">已開啟</string>
+    <string name="onb_perm_allow">允許</string>
+    <string name="onb_perm_turn_on">去開啟</string>
+    <string name="onb_perm_missing_hint">請先開啟上方權限，Trecho 才能正常運作。</string>
+    <string name="disclosure_usage_title">允許使用情況存取權</string>
+    <string name="disclosure_usage_body">Trecho 只檢查目前開啟的是哪個 App，才能暫停你選的 App。在下一頁找到 Trecho 並開啟即可。</string>
+    <string name="disclosure_overlay_title">允許顯示在其他應用程式上層</string>
+    <string name="disclosure_overlay_body">這樣當你打開已暫停的 App 時，Trecho 才能顯示散步畫面。在下一頁找到 Trecho 並開啟即可。</string>
+    <string name="disclosure_restricted_tip">如果 Android 顯示「受限制的設定」：前往手機設定 → 應用程式 → Trecho → ⋮ → 解除受限制的設定。</string>
+    <string name="disclosure_title">開啟暫停畫面</string>
+    <string name="disclosure_body">Trecho 只在你開啟已暫停的 App 時顯示散步畫面，絕不讀取螢幕內容，且完全離線。</string>
+    <string name="disclosure_accept">前往設定</string>
+
+    <!-- 預設選項 -->
+    <string name="preset_get_up">起床就好</string>
+    <string name="preset_short">短程</string>
+    <string name="preset_gentle">推薦</string>
+    <string name="preset_nice">輕鬆散步</string>
+    <string name="preset_long">長程</string>
+    <string name="preset_marathon">馬拉松</string>
+    <plurals name="approx_min">
+        <item quantity="other">約 %1$d 分鐘</item>
+    </plurals>
+    <plurals name="steps_count">
+        <item quantity="other">%1$s 步</item>
+    </plurals>
+
+    <!-- 首頁 -->
+    <plurals name="home_greeting_almost">
+        <item quantity="other">快到了 · 還差約 %1$d 分鐘</item>
+    </plurals>
+    <plurals name="home_greeting_locked">
+        <item quantity="other">還差約 %1$d 分鐘</item>
+    </plurals>
+    <string name="home_greeting_done">散步完成 · 今日 App 自由開啟</string>
+    <string name="home_greeting_rest_day">今日休息 · 明天前都保持開啟</string>
+    <string name="home_walk_tip">把手機放口袋，步數就會自動增加。</string>
+    <string name="home_rest_day_resume">今天重新啟用 Trecho</string>
+    <string name="home_rest_day_link">今天想休息一天？</string>
+    <string name="rest_day_confirm_title">今天休息一天？</string>
+    <string name="rest_day_confirm_body">今天所有 App 都會保持開啟，明天 Trecho 會自動重新啟用。生病、旅行或想放鬆時很方便。</string>
+    <string name="rest_day_confirm_yes">好，今天休息</string>
+    <string name="rest_day_confirm_no">繼續散步</string>
+    <string name="diary_rest_day">休息日</string>
+    <string name="settings_rest_day_title">今天休息一天</string>
+    <string name="settings_rest_day_off">生病、旅行或想休息時，今天讓所有 App 保持開啟</string>
+    <string name="settings_rest_day_on">今日保持開啟 · 明天自動重新啟用</string>
+    <string name="home_perm_banner_title">暫停畫面尚未開啟</string>
+    <string name="home_perm_banner_body">請開啟 Trecho 權限，這樣你選的 App 才會保持暫停。</string>
+    <string name="home_perm_banner_btn">去開啟</string>
+    <string name="home_steps_perm_banner_title">尚未開始計步</string>
+    <string name="home_steps_perm_banner_body">請允許計步權限，讓 Trecho 記錄你的散步。</string>
+    <string name="home_steps_perm_banner_btn">允許</string>
+    <string name="home_no_sensor_banner">這支手機沒有內建計步感測器。</string>
+    <string name="home_moment_active">%1$s 暫時開啟 · 還剩 %2$s</string>
+    <string name="home_moment_end">立即暫停</string>
+    <string name="home_streak_title">連續一整週完成散步！</string>
+    <plurals name="home_streak_body">
+        <item quantity="other">要把每日目標提高到 %1$s 步（約 %2$d 分鐘）嗎？</item>
+    </plurals>
+    <string name="home_streak_yes">好，調高一點</string>
+    <string name="home_streak_no">維持現在</string>
+    <string name="home_resting_title">散步前暫停的 App</string>
+    <string name="home_resting_done_title">今日自由開啟</string>
+    <string name="home_resting_empty">選出散步完成前想暫停的 App</string>
+    <plurals name="home_resting_locked_count">
+        <item quantity="other">%1$d 個 App 暫停至散步完成</item>
+    </plurals>
+    <plurals name="home_resting_done_count">
+        <item quantity="other">這 %1$d 個 App 隨時都能開啟</item>
+    </plurals>
+    <string name="home_more_apps">+%1$d</string>
+    <string name="home_change">變更</string>
+    <string name="home_week_title">本週紀錄</string>
+    <string name="home_see_diary">散步日記</string>
+    <string name="home_dot_legend">圓點 = 提早開啟過 App</string>
+
+    <!-- App 清單 -->
+    <string name="apps_title">暫停的 App</string>
+    <string name="apps_intro">開啟開關就能在完成每日散步前暫停對應的 App。</string>
+    <string name="apps_search_hint">搜尋 App…</string>
+    <string name="apps_section_selected">已暫停</string>
+    <string name="apps_section_suggested">推薦</string>
+    <string name="apps_section_other">其他 App</string>
+    <string name="apps_status_locked">散步前暫停</string>
+    <string name="apps_status_open">永遠開啟</string>
+    <plurals name="apps_show_all">
+        <item quantity="other">顯示全部 App（%1$d）</item>
+    </plurals>
+    <string name="apps_hide_other">顯示較少</string>
+    <string name="apps_chat_caution">聊天 App：如果家人聯絡或辦事需要，請保持關閉。</string>
+    <string name="apps_protected_footer">電話、簡訊、聯絡人、地圖與手機設定永遠都能使用。</string>
+    <string name="confirm_unblock_title">不再暫停 %1$s？</string>
+    <plurals name="confirm_unblock_body">
+        <item quantity="other">今天還差約 %1$d 分鐘散步。確認後會將它從暫停清單移除。</item>
+    </plurals>
+    <string name="confirm_unblock_yes">從清單移除</string>
+    <string name="confirm_unblock_no">維持暫停</string>
+    <plurals name="confirm_goal_title">
+        <item quantity="other">將每日目標降為 %1$s 步？</item>
+    </plurals>
+    <plurals name="confirm_goal_body">
+        <item quantity="other">今天還差約 %1$d 分鐘。現在要調低每日目標嗎？</item>
+    </plurals>
+    <string name="confirm_yes">是，立即變更</string>
+    <string name="confirm_cancel">維持現狀</string>
+
+    <!-- 日記 -->
+    <string name="diary_title">散步日記</string>
+    <plurals name="diary_summary">
+        <item quantity="other">已完成散步（%1$d / %2$d 天）</item>
+    </plurals>
+    <string name="diary_today">今天</string>
+    <string name="diary_yesterday">昨天</string>
+    <string name="diary_goal_reached">已達標</string>
+    <string name="diary_in_progress">進行中</string>
+    <plurals name="diary_moment_count">
+        <item quantity="other">提早開啟 App %1$d 次</item>
+    </plurals>
+    <plurals name="diary_went_back_count">
+        <item quantity="other">未開啟並返回 %1$d 次</item>
+    </plurals>
+    <string name="diary_no_note">無備註</string>
+
+    <!-- 設定 -->
+    <string name="settings_title">設定</string>
+    <string name="settings_walk_title">每日散步目標</string>
+    <plurals name="settings_walk_sub">
+        <item quantity="other">%1$s 步 · 約 %2$d 分鐘</item>
+    </plurals>
+    <string name="settings_apps_title">暫停的 App</string>
+    <plurals name="settings_apps_sub">
+        <item quantity="other">已暫停 %1$d 個 App</item>
+    </plurals>
+    <string name="settings_day_title">每日重置時間</string>
+    <string name="settings_day_reset_sub">每天 %1$s 步數歸零，App 重新暫停。</string>
+    <string name="settings_permissions_title">手機權限與電池</string>
+    <string name="settings_perm_steps_btn">步數計算</string>
+    <string name="settings_how_title">隱私與關於</string>
+    <string name="settings_how_body">Trecho 使用手機內建感測器計步，只暫停你選擇的 App。免帳號、無廣告，完全離線運作。</string>
+    <string name="settings_battery_btn">保持背景運作</string>
+    <string name="settings_battery_sub">避免關閉螢幕後系統暫停計步</string>
+    <string name="battery_dialog_title">讓 Trecho 持續運作</string>
+    <string name="battery_dialog_body">在下一頁找到 Trecho，選擇「無限制」（或「不最佳化」），就能確保整天穩定計步。</string>
+    <string name="battery_dialog_open">開啟電池設定</string>
+    <string name="settings_dynamic_color">套用手機桌布配色</string>
+    <string name="settings_language_title">語言</string>
+    <string name="settings_language_system">跟隨手機語言</string>
+    <string name="onb_language_offer">使用繁體中文版</string>
+    <string name="onb_language_offer_dismiss">先不要</string>
+    <string name="settings_acc_btn">暫停畫面權限</string>
+    <string name="settings_status_on">已開</string>
+    <string name="settings_status_off">未開</string>
+    <string name="settings_license">免費開源 App · v%1$s</string>
+    <string name="settings_credit_prefix">❤️‍🔥 製作： </string>
+    <string name="settings_credit_domain">heyanabelle</string>
+    <string name="settings_debug_title">模擬器測試 (Debug)</string>
+    <string name="settings_debug_reboot">模擬重開機</string>
+    <string name="settings_debug_next_day">下一天</string>
+    <string name="settings_debug_streak">模擬連續 7 天</string>
+    <string name="settings_debug_preview_pause">預覽暫停畫面</string>
+
+    <!-- 暫停畫面 -->
+    <string name="pause_headline">%1$s 已暫停</string>
+    <plurals name="pause_body">
+        <item quantity="other">還需步行約 %1$d 分鐘即可開啟</item>
+    </plurals>
+    <string name="cue_start">踏出第一步就開始了。</string>
+    <string name="cue_early">很棒的開始，繼續走吧。</string>
+    <string name="cue_halfway">已經走過一半了。</string>
+    <string name="cue_almost">快到了，只差最後幾步。</string>
+    <string name="pause_primary">返回</string>
+    <string name="pause_secondary">急著需要打開嗎？</string>
+    <string name="sheet_note_hint">為什麼需要打開？（選填）</string>
+    <string name="sheet_later">取消</string>
+    <string name="celebrate_pause_title">散步完成！</string>
+    <string name="celebrate_pause_opening">正在開啟 %1$s…</string>
+    <string name="celebrate_break_title">休息完成！</string>
+    <string name="celebrate_home_badge">散步完成 · App 已開放</string>
+    <string name="rest_day_reserve_zero">這個月還沒有使用休息日。沒有硬性上限，只是幫你保持節奏。</string>
+    <plurals name="rest_day_reserve_used">
+        <item quantity="other">本月已休息 %1$d 天（沒有硬性上限，僅供參考）。</item>
+    </plurals>
+    <string name="settings_session_break_title">滑太久走動提醒</string>
+    <string name="settings_session_break_body">可選功能。坐著不動使用已選 App 太久後，請你走 250 步（約 2 分鐘）活動一下並放鬆眼睛。邊走邊用不計時。</string>
+    <string name="settings_session_break_off">關閉</string>
+    <plurals name="settings_session_break_min">
+        <item quantity="other">每 %1$d 分鐘</item>
+    </plurals>
+    <string name="settings_debug_session_break">測試走動提醒</string>
+    <string name="pause_break_headline">%1$s · 起來走走吧</string>
+    <plurals name="pause_break_after_min">
+        <item quantity="other">已連續使用 %1$d 分鐘 · 步行約 %2$d 分鐘</item>
+    </plurals>
+    <plurals name="pause_break_body">
+        <item quantity="other">步行約 %1$d 分鐘，伸展身體並放鬆眼睛</item>
+    </plurals>
+    <string name="sheet_intent_title">暫時打開 %1$s 一下？</string>
+    <string name="sheet_intent_body">選好需要的時間，再做一次 10 秒深呼吸。</string>
+    <string name="sheet_breathe_cta">開始 10 秒深呼吸</string>
+    <string name="sheet_inhale">慢慢吸氣…</string>
+    <string name="sheet_exhale">慢慢吐氣…</string>
+    <string name="sheet_confirm_title">還想打開 %1$s 嗎？</string>
+    <string name="sheet_confirm_cancel">先不用，返回</string>
+    <plurals name="sheet_confirm_open">
+        <item quantity="other">開啟 %1$s（%2$d 分鐘）</item>
+    </plurals>
+</resources>

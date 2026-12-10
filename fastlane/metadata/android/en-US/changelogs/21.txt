@@ -1,0 +1,1 @@
+First open-source release. No more Google dependency metadata in the APK. Pause screen, walk diary, rest days and a 10-second breath to open an app early.

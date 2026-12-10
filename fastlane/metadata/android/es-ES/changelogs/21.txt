@@ -1,0 +1,1 @@
+Primera versión de código abierto. El APK ya no lleva metadatos de dependencias de Google. Pantalla de pausa, diario de caminatas, días de descanso y respiro de 10 segundos para abrir una app antes.

@@ -1,0 +1,128 @@
+/* Trecho iOS — English */
+"back" = "Back";
+"save" = "Save";
+"cancel" = "Cancel";
+
+/* Onboarding */
+"onb_1_seal" = "Free · No account · Works offline";
+"onb_1_title" = "Walk first. Unlock your apps.";
+"onb_1_body" = "Pick apps like Instagram or TikTok. Trecho pauses them until you finish a short walk each day.";
+"onb_start" = "Get started";
+"onb_next" = "Continue";
+"onb_done" = "All set";
+"onb_2_title" = "How far do you want to walk each day?";
+"onb_2_body" = "Start easy. Keep your iPhone in your pocket—steps count automatically. You can change this anytime.";
+"onb_3_title" = "Which apps do you want to pause?";
+"onb_3_body" = "Phone calls, messages, and maps always stay open.";
+"onb_4_title" = "Quick setup";
+"onb_4_body" = "Two quick steps on iPhone. Everything stays private on your phone with zero internet.";
+"onb_perm_steps_title" = "Count your steps";
+"onb_perm_steps_sub" = "Uses your iPhone's built-in step counter.";
+"allow_steps_btn" = "Allow step counting";
+
+/* Shortcuts guide */
+"shortcuts_card_title" = "Connect to Apple Shortcuts (one-time setup)";
+"shortcuts_card_body" = "Apple requires one quick rule in the Shortcuts app so Trecho can pause apps when you open them:";
+"shortcuts_step_1" = "1. Open the Shortcuts app, tap Automation at the bottom, then tap +.";
+"shortcuts_step_2" = "2. Tap App, pick Instagram, TikTok, etc., choose Is Opened, and choose Run Immediately.";
+"shortcuts_step_3" = "3. Tap New Blank Automation, search for Trecho, and tap Check Trecho Pause.";
+"shortcuts_step_4" = "4. That’s it! Once you finish your daily walk, your apps open normally.";
+"open_shortcuts_btn" = "Open Shortcuts";
+"shortcuts_done_btn" = "I set it up";
+"preview_pause_btn" = "Preview pause screen";
+
+/* Presets & Goal */
+"preset_get_up" = "Just get up";
+"preset_short" = "Short";
+"preset_gentle" = "Recommended";
+"preset_nice" = "Nice walk";
+"preset_long" = "Long";
+"preset_marathon" = "Marathon";
+"preset_sub_fmt" = "%@ steps · about %d min";
+"goal_picker_title" = "Daily walk goal";
+"goal_custom" = "Adjust steps";
+
+/* Biomes */
+"biome_hillside" = "Hillside neighborhood";
+"biome_coastal" = "Coastal promenade";
+"biome_forest" = "Forest trail";
+"biome_paramo" = "Highland ridge";
+
+/* Home */
+"home_greeting_done" = "Walk done · Apps open today";
+"home_greeting_rest_day" = "Day off · Apps open until tomorrow";
+"home_greeting_locked_fmt" = "About %d min left";
+"home_steps_of_fmt" = "%@ / %@ steps";
+"home_walk_tip" = "Keep your iPhone in your pocket—steps count automatically.";
+"home_steps_perm_banner_title" = "Steps aren't being counted yet";
+"home_steps_perm_banner_body" = "Allow step counting so Trecho can track your daily walk.";
+"home_shortcuts_banner_title" = "Connect your paused apps";
+"home_shortcuts_banner_body" = "One quick setup in Apple Shortcuts so Trecho can show the pause screen.";
+"home_moment_active_fmt" = "%@ open for a bit · about %d min left";
+"home_moment_active_sub" = "Temporary open active";
+"home_moment_end" = "Pause now";
+"home_streak_title" = "A full week of daily walks!";
+"home_streak_body_fmt" = "Want to raise your daily walk to %@ steps (about %d min)?";
+"home_streak_yes" = "Yes, raise it";
+"home_streak_no" = "Keep it as is";
+"home_resting_title" = "Paused until your walk";
+"home_resting_done_title" = "Open for today";
+"home_resting_empty" = "Pick the apps you want to pause until you finish your walk";
+"home_change" = "Change";
+"home_week_title" = "Your week";
+"home_see_diary" = "Walk diary";
+"home_rest_day_link" = "Take today off?";
+"home_rest_day_resume" = "Turn Trecho back on today";
+"rest_day_confirm_title" = "Take today off?";
+"rest_day_confirm_body" = "Your apps stay open until tomorrow, and Trecho turns back on by itself.";
+"rest_day_confirm_yes" = "Yes, take today off";
+"rest_day_confirm_no" = "Keep my walk";
+
+/* Pause Screen */
+"pause_title" = "Walk first to open.";
+"pause_subtitle_fmt" = "%@ steps left · about %d min walking";
+"pause_go_back" = "Go back";
+"pause_need_moment" = "Need to open it urgently?";
+"moment_choose_title" = "How long do you need it?";
+"moment_note_placeholder" = "Why do you need it? (optional)";
+"moment_start_breath" = "Start 10-second breath";
+"moment_breathe_label" = "breathe";
+"moment_breathe_hint" = "Take one calm breath before opening.";
+"moment_ready_title_fmt" = "%@ is ready for %d minutes.";
+"moment_enter_btn" = "Open app";
+"moment_switch_manual_fmt" = "%@ is open for %d min — you can switch back to it now.";
+
+/* Apps */
+"apps_title" = "Paused apps";
+"apps_intro" = "Pick the apps you want to pause until your daily walk is done, then connect them once in Apple Shortcuts.";
+"apps_curated_header" = "Apps to pause";
+"apps_status_locked" = "Paused until your walk";
+"apps_status_open" = "Always open";
+
+/* Diary */
+"diary_title" = "Walk diary";
+"diary_today" = "Today";
+"diary_yesterday" = "Yesterday";
+"diary_rest_day" = "Day off";
+"diary_summary_fmt" = "%d of %d days walked";
+"diary_returned_fmt" = "Went back %d× instead of opening";
+"diary_moments_count_fmt" = "Opened an app early %d×";
+
+/* Settings */
+"settings_title" = "Settings";
+"settings_section_walk" = "Daily walk";
+"settings_daily_goal" = "Daily goal";
+"settings_reset_hour" = "Daily reset time";
+"settings_breath_duration" = "Urgent open wait time";
+"breath_5s" = "5 seconds";
+"breath_10s_rec" = "10 seconds (recommended)";
+"breath_15s" = "15 seconds";
+"settings_rest_day_title" = "Take today off";
+"settings_section_apps" = "Paused apps & Shortcuts";
+"settings_section_beta" = "TestFlight preview tools";
+"beta_add_500_steps" = "+500 test steps";
+"beta_preview_pause" = "Preview pause screen";
+"beta_cycle_biome" = "Preview next landscape";
+"beta_reset_preview" = "Reset preview overrides";
+"settings_section_privacy" = "Privacy";
+"settings_privacy_body" = "Trecho works completely offline on your iPhone. No internet, no accounts, and nothing ever leaves your phone.";

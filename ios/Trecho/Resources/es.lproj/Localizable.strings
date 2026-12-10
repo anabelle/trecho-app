@@ -1,0 +1,128 @@
+/* Trecho iOS — Español */
+"back" = "Volver";
+"save" = "Guardar";
+"cancel" = "Cancelar";
+
+/* Onboarding */
+"onb_1_seal" = "Gratis · Sin cuenta · Sin internet";
+"onb_1_title" = "Camina primero. Desbloquea tus apps.";
+"onb_1_body" = "Elige apps como Instagram o TikTok. Trecho las pausa hasta que hagas una caminata corta cada día.";
+"onb_start" = "Empezar";
+"onb_next" = "Continuar";
+"onb_done" = "Todo listo";
+"onb_2_title" = "¿Cuánto quieres caminar cada día?";
+"onb_2_body" = "Empieza suave. Lleva tu iPhone en el bolsillo: los pasos se cuentan solos. Puedes cambiarlo cuando quieras.";
+"onb_3_title" = "¿Qué apps quieres pausar?";
+"onb_3_body" = "Llamadas, mensajes y mapas siempre quedan abiertos.";
+"onb_4_title" = "Configuración rápida";
+"onb_4_body" = "Dos pasos rápidos en iPhone. Todo se queda privado en tu teléfono, sin internet.";
+"onb_perm_steps_title" = "Contar tus pasos";
+"onb_perm_steps_sub" = "Usa el contador de pasos que ya trae tu iPhone.";
+"allow_steps_btn" = "Permitir conteo de pasos";
+
+/* Shortcuts guide */
+"shortcuts_card_title" = "Conectar con Atajos de Apple (una sola vez)";
+"shortcuts_card_body" = "En iPhone hace falta una regla rápida en la app Atajos para que Trecho pause apps al abrirlas:";
+"shortcuts_step_1" = "1. Abre la app Atajos, toca Automatización abajo y luego toca +.";
+"shortcuts_step_2" = "2. Toca App, elige Instagram, TikTok, etc., marca Al abrirse y elige Ejecutar de inmediato.";
+"shortcuts_step_3" = "3. Toca Nueva automatización en blanco, busca Trecho y elige Check Trecho Pause.";
+"shortcuts_step_4" = "4. ¡Listo! Cuando termines tu caminata diaria, tus apps se abrirán normal.";
+"open_shortcuts_btn" = "Abrir Atajos";
+"shortcuts_done_btn" = "Ya lo configuré";
+"preview_pause_btn" = "Probar pausa";
+
+/* Presets & Goal */
+"preset_get_up" = "Solo levantarte";
+"preset_short" = "Corto";
+"preset_gentle" = "Recomendado";
+"preset_nice" = "Buen paseo";
+"preset_long" = "Largo";
+"preset_marathon" = "Maratón";
+"preset_sub_fmt" = "%@ pasos · unos %d min";
+"goal_picker_title" = "Meta diaria de caminata";
+"goal_custom" = "Ajustar pasos";
+
+/* Biomes */
+"biome_hillside" = "Barrio de ladera";
+"biome_coastal" = "Paseo costero";
+"biome_forest" = "Sendero de bosque";
+"biome_paramo" = "Páramo alto";
+
+/* Home */
+"home_greeting_done" = "Caminata lista · Apps libres hoy";
+"home_greeting_rest_day" = "Día libre · Apps abiertas hasta mañana";
+"home_greeting_locked_fmt" = "%d min para abrir tus apps";
+"home_steps_of_fmt" = "%@ / %@ pasos";
+"home_walk_tip" = "Lleva tu iPhone en el bolsillo: los pasos se cuentan solos.";
+"home_steps_perm_banner_title" = "Aún no se cuentan tus pasos";
+"home_steps_perm_banner_body" = "Permite contar pasos para que Trecho mida tu caminata diaria.";
+"home_shortcuts_banner_title" = "Conecta tus apps en pausa";
+"home_shortcuts_banner_body" = "Una configuración rápida en Atajos de Apple para activar la pantalla de pausa.";
+"home_moment_active_fmt" = "%@ abierta un rato · %d min";
+"home_moment_active_sub" = "Apertura temporal activa";
+"home_moment_end" = "Pausar ya";
+"home_streak_title" = "¡Una semana completa caminando!";
+"home_streak_body_fmt" = "¿Quieres subir tu caminata diaria a %@ pasos (unos %d min)?";
+"home_streak_yes" = "Sí, subirla";
+"home_streak_no" = "Dejarla así";
+"home_resting_title" = "En pausa hasta caminar";
+"home_resting_done_title" = "Libres por hoy";
+"home_resting_empty" = "Elige las apps que quieres pausar hasta terminar tu caminata";
+"home_change" = "Cambiar";
+"home_week_title" = "Tu semana";
+"home_see_diary" = "Diario de caminatas";
+"home_rest_day_link" = "¿Descansar hoy?";
+"home_rest_day_resume" = "Volver a activar hoy";
+"rest_day_confirm_title" = "¿Descansar hoy?";
+"rest_day_confirm_body" = "Tus apps quedan abiertas hasta mañana y Trecho vuelve a activarse solo.";
+"rest_day_confirm_yes" = "Sí, descansar hoy";
+"rest_day_confirm_no" = "Seguir con mi caminata";
+
+/* Pause Screen */
+"pause_title" = "Camina primero para abrirla.";
+"pause_subtitle_fmt" = "%@ pasos · %d min caminando";
+"pause_go_back" = "Volver";
+"pause_need_moment" = "¿La necesitas con urgencia?";
+"moment_choose_title" = "¿Cuánto tiempo la necesitas?";
+"moment_note_placeholder" = "¿Para qué la necesitas? (opcional)";
+"moment_start_breath" = "Respirar 10 segundos primero";
+"moment_breathe_label" = "respira";
+"moment_breathe_hint" = "Una respiración tranquila antes de abrir.";
+"moment_ready_title_fmt" = "%@ queda abierta por %d minutos.";
+"moment_enter_btn" = "Abrir app";
+"moment_switch_manual_fmt" = "%@ quedó abierta por %d min — ya puedes volver a abrirla.";
+
+/* Apps */
+"apps_title" = "Apps en pausa";
+"apps_intro" = "Elige las apps que quieres pausar hasta tu caminata diaria y conéctalas una sola vez en Atajos de Apple.";
+"apps_curated_header" = "Apps para pausar";
+"apps_status_locked" = "En pausa hasta caminar";
+"apps_status_open" = "Siempre abierta";
+
+/* Diary */
+"diary_title" = "Diario de caminatas";
+"diary_today" = "Hoy";
+"diary_yesterday" = "Ayer";
+"diary_rest_day" = "Día libre";
+"diary_summary_fmt" = "%d de %d días caminados";
+"diary_returned_fmt" = "Volviste %d× sin abrir";
+"diary_moments_count_fmt" = "Abriste una app antes %d×";
+
+/* Settings */
+"settings_title" = "Ajustes";
+"settings_section_walk" = "Caminata diaria";
+"settings_daily_goal" = "Meta diaria";
+"settings_reset_hour" = "Hora de reinicio diario";
+"settings_breath_duration" = "Espera al abrir con urgencia";
+"breath_5s" = "5 segundos";
+"breath_10s_rec" = "10 segundos (recomendado)";
+"breath_15s" = "15 segundos";
+"settings_rest_day_title" = "Descansar hoy";
+"settings_section_apps" = "Apps en pausa y Atajos";
+"settings_section_beta" = "Herramientas de prueba (TestFlight)";
+"beta_add_500_steps" = "+500 pasos de prueba";
+"beta_preview_pause" = "Probar pantalla de pausa";
+"beta_cycle_biome" = "Probar siguiente paisaje";
+"beta_reset_preview" = "Restablecer pruebas";
+"settings_section_privacy" = "Privacidad";
+"settings_privacy_body" = "Trecho funciona completamente sin internet en tu iPhone. Sin cuentas y nada sale jamás de tu teléfono.";

@@ -1,0 +1,294 @@
+<resources>
+    <string name="app_name">Trecho</string>
+    <string name="accessibility_service_label">Trecho · Pausenbildschirm</string>
+    <string name="accessibility_service_description">Prüft, wenn du eine pausierte App öffnest, um den Geh-Bildschirm zu zeigen. Liest nie deinen Bildschirm und läuft komplett offline.</string>
+
+    <!-- Allgemeine Aktionen -->
+    <string name="back">Zurück</string>
+    <string name="save">Speichern</string>
+    <string name="cancel">Abbrechen</string>
+    <string name="close">Schließen</string>
+    <string name="not_now">Nicht jetzt</string>
+    <string name="step_progress">Schritt %1$d von %2$d</string>
+    <string name="steps_goal_suffix">/ %1$s Schritte</string>
+
+    <!-- Benachrichtigungen -->
+    <string name="notif_channel_progress_name">Tagesfortschritt</string>
+    <string name="notif_channel_progress_desc">Stille Benachrichtigung, während Trecho deine täglichen Schritte zählt.</string>
+    <string name="notif_channel_goal_name">Spaziergang geschafft</string>
+    <string name="notif_channel_goal_desc">Eine sanfte Meldung, sobald du dein Tagesziel erreichst.</string>
+    <string name="notif_channel_done_name">Heute schon gelaufen</string>
+    <string name="notif_channel_done_desc">Erscheint, wenn dein Spaziergang geschafft ist. Wisch sie weg, wenn du magst – Trecho zählt weiter.</string>
+    <plurals name="notif_progress_locked">
+        <item quantity="one">Noch ca. %1$d Min. · %2$s / %3$s Schritte</item>
+        <item quantity="other">Noch ca. %1$d Min. · %2$s / %3$s Schritte</item>
+    </plurals>
+    <plurals name="notif_progress_done">
+        <item quantity="one">Geschafft · %1$s Schritt heute</item>
+        <item quantity="other">Geschafft · %1$s Schritte heute</item>
+    </plurals>
+    <string name="notif_progress_rest_day">Ruhetag · Schaltet sich morgen wieder ein</string>
+    <string name="notif_progress_moment">%1$s kurz offen · noch %2$s</string>
+    <string name="notif_goal_title">Spaziergang heute geschafft</string>
+    <string name="notif_goal_body">Deine Apps sind für den Rest des Tages frei.</string>
+
+    <!-- Einführung -->
+    <string name="onb_1_title">Erst gehen. Dann Apps entsperren.</string>
+    <string name="onb_1_body">Wähle Apps wie Instagram oder TikTok. Trecho pausiert sie, bis du jeden Tag kurz spazieren gehst.</string>
+    <string name="onb_1_seal">Kostenlos · Ohne Konto · Offline</string>
+    <string name="onb_start">Los geht\'s</string>
+    <string name="onb_next">Weiter</string>
+    <string name="onb_skip_for_now">Erstmal überspringen</string>
+    <string name="onb_done">Alles bereit</string>
+    <string name="onb_done_later">Später abschließen</string>
+    <string name="onb_2_title">Wie weit möchtest du jeden Tag gehen?</string>
+    <string name="onb_2_body">Starte leicht. Steck das Handy einfach in die Tasche – Schritte zählen automatisch. Du kannst das jederzeit ändern.</string>
+    <string name="onb_3_title">Welche Apps sollen pausiert werden?</string>
+    <string name="onb_3_body">Anrufe, Nachrichten, Kontakte und Karten bleiben immer offen.</string>
+    <string name="onb_apps_none_hint">Wähle mindestens 1 App aus, damit Trecho weiß, was pausiert werden soll.</string>
+    <plurals name="onb_apps_selected_count">
+        <item quantity="one">%1$d App ausgewählt</item>
+        <item quantity="other">%1$d Apps ausgewählt</item>
+    </plurals>
+    <string name="onb_4_title">Berechtigungen einschalten</string>
+    <string name="onb_4_body">Ein paar schnelle Schalter, damit Trecho Schritte zählen und gewählte Apps pausieren kann.</string>
+    <string name="onb_perm_steps_title">Schritte zählen</string>
+    <string name="onb_perm_steps_sub">Nutzt den eingebauten Schrittzähler deines Handys.</string>
+    <string name="onb_perm_notif_title">Fortschritts-Hinweis</string>
+    <string name="onb_perm_notif_sub">Hält das Zählen stabil und meldet, wenn du fertig bist.</string>
+    <string name="onb_perm_usage_title">Erkennen, wenn pausierte Apps öffnen</string>
+    <string name="onb_perm_usage_sub">Suche Trecho in der Liste und schalte es ein.</string>
+    <string name="onb_perm_overlay_title">Pausenbildschirm anzeigen</string>
+    <string name="onb_perm_overlay_sub">Erlaubt Trecho, über pausierten Apps zu erscheinen.</string>
+    <string name="onb_perm_acc_title">Pausenbildschirm anzeigen</string>
+    <string name="onb_perm_acc_sub">Prüft nur, welche App öffnet; liest nie deinen Bildschirm.</string>
+    <string name="onb_perm_done">Fertig</string>
+    <string name="onb_perm_allow">Erlauben</string>
+    <string name="onb_perm_turn_on">Einschalten</string>
+    <string name="onb_perm_missing_hint">Aktiviere die Berechtigungen oben, damit Trecho arbeiten kann.</string>
+    <string name="disclosure_usage_title">Nutzungsdatenzugriff erlauben</string>
+    <string name="disclosure_usage_body">Trecho prüft nur, welche App gerade offen ist, um gewählte Apps zu pausieren. Suche auf der nächsten Seite Trecho und schalte es ein.</string>
+    <string name="disclosure_overlay_title">Über anderen Apps einblenden</string>
+    <string name="disclosure_overlay_body">So kann Trecho den Geh-Bildschirm zeigen, wenn du eine pausierte App öffnest. Suche auf der nächsten Seite Trecho und schalte es ein.</string>
+    <string name="disclosure_restricted_tip">Wenn Android „Eingeschränkte Einstellung“ meldet: Einstellungen → Apps → Trecho → ⋮ → Eingeschränkte Einstellungen zulassen.</string>
+    <string name="disclosure_title">Pausenbildschirm erlauben</string>
+    <string name="disclosure_body">Trecho merkt nur, wenn du eine pausierte App öffnest, um den Geh-Bildschirm zu zeigen. Es liest nie deinen Bildschirm und arbeitet komplett offline.</string>
+    <string name="disclosure_accept">Einstellungen öffnen</string>
+
+    <!-- Presets -->
+    <string name="preset_get_up">Nur aufstehen</string>
+    <string name="preset_short">Kurz</string>
+    <string name="preset_gentle">Empfohlen</string>
+    <string name="preset_nice">Schöne Runde</string>
+    <string name="preset_long">Lang</string>
+    <string name="preset_marathon">Marathon</string>
+    <plurals name="approx_min">
+        <item quantity="one">Etwa %1$d Min.</item>
+        <item quantity="other">Etwa %1$d Min.</item>
+    </plurals>
+    <plurals name="steps_count">
+        <item quantity="one">%1$s Schritt</item>
+        <item quantity="other">%1$s Schritte</item>
+    </plurals>
+
+    <!-- Start -->
+    <plurals name="home_greeting_almost">
+        <item quantity="one">Fast geschafft · noch ca. %1$d Min.</item>
+        <item quantity="other">Fast geschafft · noch ca. %1$d Min.</item>
+    </plurals>
+    <plurals name="home_greeting_locked">
+        <item quantity="one">Noch ca. %1$d Min.</item>
+        <item quantity="other">Noch ca. %1$d Min.</item>
+    </plurals>
+    <string name="home_greeting_done">Geschafft · Apps heute frei</string>
+    <string name="home_greeting_rest_day">Ruhetag · Apps bis morgen frei</string>
+    <string name="home_walk_tip">Steck das Handy in die Tasche – Schritte zählen automatisch.</string>
+    <string name="home_rest_day_resume">Trecho heute wieder einschalten</string>
+    <string name="home_rest_day_link">Heute freinehmen?</string>
+    <string name="rest_day_confirm_title">Heute freinehmen?</string>
+    <string name="rest_day_confirm_body">Deine Apps bleiben bis morgen offen und Trecho schaltet sich von selbst wieder ein. Ideal bei Krankheit, auf Reisen oder wenn du eine Auszeit brauchst.</string>
+    <string name="rest_day_confirm_yes">Ja, heute frei</string>
+    <string name="rest_day_confirm_no">Weiter gehen</string>
+    <string name="diary_rest_day">Ruhetag</string>
+    <string name="settings_rest_day_title">Heute freinehmen</string>
+    <string name="settings_rest_day_off">Alle Apps für heute offen lassen, z. B. bei Krankheit oder auf Reisen</string>
+    <string name="settings_rest_day_on">Heute offen · Schaltet sich morgen wieder ein</string>
+    <string name="home_perm_banner_title">Der Pausenbildschirm ist noch aus</string>
+    <string name="home_perm_banner_body">Schalte die Berechtigungen ein, damit gewählte Apps pausiert bleiben.</string>
+    <string name="home_perm_banner_btn">Aktivieren</string>
+    <string name="home_steps_perm_banner_title">Schritte werden nicht gezählt</string>
+    <string name="home_steps_perm_banner_body">Erlaube das Schrittzählen, damit Trecho deinen Weg messen kann.</string>
+    <string name="home_steps_perm_banner_btn">Erlauben</string>
+    <string name="home_no_sensor_banner">Dieses Handy hat keinen eingebauten Schrittzähler.</string>
+    <string name="home_moment_active">%1$s kurz offen · noch %2$s</string>
+    <string name="home_moment_end">Jetzt pausieren</string>
+    <string name="home_streak_title">Eine ganze Woche täglich gegangen!</string>
+    <plurals name="home_streak_body">
+        <item quantity="one">Möchtest du dein Tagesziel auf %1$s Schritt (ca. %2$d Min.) erhöhen?</item>
+        <item quantity="other">Möchtest du dein Tagesziel auf %1$s Schritte (ca. %2$d Min.) erhöhen?</item>
+    </plurals>
+    <string name="home_streak_yes">Ja, erhöhen</string>
+    <string name="home_streak_no">So lassen</string>
+    <string name="home_resting_title">Pausiert bis zum Spaziergang</string>
+    <string name="home_resting_done_title">Heute offen</string>
+    <string name="home_resting_empty">Wähle die Apps aus, die bis zu deinem Spaziergang pausiert bleiben sollen</string>
+    <plurals name="home_resting_locked_count">
+        <item quantity="one">%1$d App pausiert bis du fertig bist</item>
+        <item quantity="other">%1$d Apps pausiert bis du fertig bist</item>
+    </plurals>
+    <plurals name="home_resting_done_count">
+        <item quantity="one">%1$d App jederzeit bereit</item>
+        <item quantity="other">Alle %1$d Apps sind jederzeit bereit</item>
+    </plurals>
+    <string name="home_more_apps">+%1$d</string>
+    <string name="home_change">Ändern</string>
+    <string name="home_week_title">Deine Woche</string>
+    <string name="home_see_diary">Tagebuch</string>
+    <string name="home_dot_legend">Punkt = App früher geöffnet</string>
+
+    <!-- Apps -->
+    <string name="apps_title">Pausierte Apps</string>
+    <string name="apps_intro">Schalte die Apps ein, die bis zum Ende deines täglichen Spaziergangs pausiert sein sollen.</string>
+    <string name="apps_search_hint">App suchen…</string>
+    <string name="apps_section_selected">Pausiert</string>
+    <string name="apps_section_suggested">Vorgeschlagen</string>
+    <string name="apps_section_other">Weitere Apps</string>
+    <string name="apps_status_locked">Pausiert bis zum Spaziergang</string>
+    <string name="apps_status_open">Immer offen</string>
+    <plurals name="apps_show_all">
+        <item quantity="one">%1$d weitere App anzeigen</item>
+        <item quantity="other">Alle Apps anzeigen (%1$d)</item>
+    </plurals>
+    <string name="apps_hide_other">Weniger anzeigen</string>
+    <string name="apps_chat_caution">Chat-App: Lass sie aus, wenn du sie für Familie oder Erledigungen brauchst.</string>
+    <string name="apps_protected_footer">Anrufe, Nachrichten, Kontakte, Karten und Handyeinstellungen funktionieren immer.</string>
+    <string name="confirm_unblock_title">%1$s nicht mehr pausieren?</string>
+    <plurals name="confirm_unblock_body">
+        <item quantity="one">Du hast heute noch ca. %1$d Min. übrig. Dadurch wird die App aus deiner Pausenliste entfernt.</item>
+        <item quantity="other">Du hast heute noch ca. %1$d Min. übrig. Dadurch wird die App aus deiner Pausenliste entfernt.</item>
+    </plurals>
+    <string name="confirm_unblock_yes">Von Liste entfernen</string>
+    <string name="confirm_unblock_no">Pausiert lassen</string>
+    <plurals name="confirm_goal_title">
+        <item quantity="one">Tagesziel auf %1$s Schritt senken?</item>
+        <item quantity="other">Tagesziel auf %1$s Schritte senken?</item>
+    </plurals>
+    <plurals name="confirm_goal_body">
+        <item quantity="one">Du hast heute noch ca. %1$d Min. offen. Tagesziel jetzt senken?</item>
+        <item quantity="other">Du hast heute noch ca. %1$d Min. offen. Tagesziel jetzt senken?</item>
+    </plurals>
+    <string name="confirm_yes">Ja, jetzt ändern</string>
+    <string name="confirm_cancel">So lassen</string>
+
+    <!-- Tagebuch -->
+    <string name="diary_title">Geh-Tagebuch</string>
+    <plurals name="diary_summary">
+        <item quantity="one">Geschaffte Tage (%1$d von %2$d Tag)</item>
+        <item quantity="other">Geschaffte Tage (%1$d von %2$d Tagen)</item>
+    </plurals>
+    <string name="diary_today">Heute</string>
+    <string name="diary_yesterday">Gestern</string>
+    <string name="diary_goal_reached">Ziel erreicht</string>
+    <string name="diary_in_progress">Unterwegs</string>
+    <plurals name="diary_moment_count">
+        <item quantity="one">%1$d Mal eine App früher geöffnet</item>
+        <item quantity="other">%1$d Mal eine App früher geöffnet</item>
+    </plurals>
+    <plurals name="diary_went_back_count">
+        <item quantity="one">%1$d Mal zurückgegangen statt zu öffnen</item>
+        <item quantity="other">%1$d Mal zurückgegangen statt zu öffnen</item>
+    </plurals>
+    <string name="diary_no_note">Keine Notiz</string>
+
+    <!-- Einstellungen -->
+    <string name="settings_title">Einstellungen</string>
+    <string name="settings_walk_title">Dein täglicher Spaziergang</string>
+    <plurals name="settings_walk_sub">
+        <item quantity="one">%1$s Schritt · ca. %2$d Min.</item>
+        <item quantity="other">%1$s Schritte · ca. %2$d Min.</item>
+    </plurals>
+    <string name="settings_apps_title">Pausierte Apps</string>
+    <plurals name="settings_apps_sub">
+        <item quantity="one">%1$d App pausiert</item>
+        <item quantity="other">%1$d Apps pausiert</item>
+    </plurals>
+    <string name="settings_day_title">Tägliche Rücksetzzeit</string>
+    <string name="settings_day_reset_sub">Schritte starten bei 0 und Apps pausieren wieder um %1$s.</string>
+    <string name="settings_permissions_title">Berechtigungen &amp; Akku</string>
+    <string name="settings_perm_steps_btn">Schrittzählung</string>
+    <string name="settings_how_title">Datenschutz &amp; Info</string>
+    <string name="settings_how_body">Trecho zählt Schritte mit dem Sensor deines Handys und pausiert nur deine gewählten Apps. Ohne Konto, ohne Werbung und komplett offline.</string>
+    <string name="settings_battery_btn">Im Hintergrund aktiv halten</string>
+    <string name="settings_battery_sub">Verhindert, dass Android das Schrittzählen bei ausgeschaltetem Bildschirm stoppt</string>
+    <string name="battery_dialog_title">Trecho aktiv halten</string>
+    <string name="battery_dialog_body">Suche auf dem nächsten Bildschirm Trecho und wähle Uneingeschränkt (oder Nicht optimieren), damit deine Schritte den ganzen Tag gezählt werden.</string>
+    <string name="battery_dialog_open">Akku-Einstellungen öffnen</string>
+    <string name="settings_dynamic_color">Farben vom Hintergrundbild nutzen</string>
+    <string name="settings_language_title">Sprache</string>
+    <string name="settings_language_system">Handysprache</string>
+    <string name="onb_language_offer">Trecho auf Deutsch verwenden</string>
+    <string name="onb_language_offer_dismiss">Nicht jetzt</string>
+    <string name="settings_acc_btn">Berechtigung für Pausenbildschirm</string>
+    <string name="settings_status_on">Ein</string>
+    <string name="settings_status_off">Aus</string>
+    <string name="settings_license">Kostenlose Open-Source-App · v%1$s</string>
+    <string name="settings_credit_prefix">Mit ❤️‍🔥 gemacht von </string>
+    <string name="settings_credit_domain">heyanabelle</string>
+    <string name="settings_debug_title">Emulator-Simulator (Debug)</string>
+    <string name="settings_debug_reboot">Neustart simulieren</string>
+    <string name="settings_debug_next_day">Nächster Tag</string>
+    <string name="settings_debug_streak">7-Tage-Serie simulieren</string>
+    <string name="settings_debug_preview_pause">Pausenbildschirm testen</string>
+
+    <!-- Pausenbildschirm -->
+    <string name="pause_headline">%1$s pausiert</string>
+    <plurals name="pause_body">
+        <item quantity="one">Noch ca. %1$d Min. gehen zum Öffnen</item>
+        <item quantity="other">Noch ca. %1$d Min. gehen zum Öffnen</item>
+    </plurals>
+    <string name="cue_start">Mach die ersten Schritte, dann geht\'s los.</string>
+    <string name="cue_early">Guter Start. Geh weiter.</string>
+    <string name="cue_halfway">Mehr als die Hälfte geschafft.</string>
+    <string name="cue_almost">Fast geschafft – nur noch ein paar Schritte.</string>
+    <string name="pause_primary">Zurück</string>
+    <string name="pause_secondary">Dringend öffnen?</string>
+    <string name="sheet_note_hint">Wofür brauchst du es? (optional)</string>
+    <string name="sheet_later">Abbrechen</string>
+    <string name="celebrate_pause_title">Geschafft!</string>
+    <string name="celebrate_pause_opening">%1$s wird geöffnet…</string>
+    <string name="celebrate_break_title">Pause geschafft!</string>
+    <string name="celebrate_home_badge">Geschafft · Apps frei</string>
+    <string name="rest_day_reserve_zero">Diesen Monat noch keinen Ruhetag genutzt. Kein festes Limit – nur eine kleine Hilfe für deinen Rhythmus.</string>
+    <plurals name="rest_day_reserve_used">
+        <item quantity="one">Du hast diesen Monat %1$d Ruhetag genommen (kein Limit, nur als Hinweis).</item>
+        <item quantity="other">Du hast diesen Monat %1$d Ruhetage genommen (kein Limit, nur als Hinweis).</item>
+    </plurals>
+    <string name="settings_session_break_title">Pausen beim langen Scrollen</string>
+    <string name="settings_session_break_body">Optional. Nach längerem Stillsitzen in einer pausierten App bittet Trecho um 250 Schritte (ca. 2 Min.) zum Bewegen und Augen-Entspannen. Nutzung beim Gehen zählt nicht.</string>
+    <string name="settings_session_break_off">Aus</string>
+    <plurals name="settings_session_break_min">
+        <item quantity="one">Alle %1$d Min.</item>
+        <item quantity="other">Alle %1$d Min.</item>
+    </plurals>
+    <string name="settings_debug_session_break">Gehpause testen</string>
+    <string name="pause_break_headline">%1$s · Kurze Gehpause</string>
+    <plurals name="pause_break_after_min">
+        <item quantity="one">%1$d Min. in der App · geh ca. %2$d Min.</item>
+        <item quantity="other">%1$d Min. in der App · geh ca. %2$d Min.</item>
+    </plurals>
+    <plurals name="pause_break_body">
+        <item quantity="one">Geh ca. %1$d Min. zum Strecken und Augen-Ausruhen</item>
+        <item quantity="other">Geh ca. %1$d Min. zum Strecken und Augen-Ausruhen</item>
+    </plurals>
+    <string name="sheet_intent_title">%1$s kurz öffnen?</string>
+    <string name="sheet_intent_body">Wähle, wie lange du es brauchst, und atme 10 Sekunden ruhig durch.</string>
+    <string name="sheet_breathe_cta">10 Sek. atmen &amp; weiter</string>
+    <string name="sheet_inhale">Langsam einatmen…</string>
+    <string name="sheet_exhale">Langsam ausatmen…</string>
+    <string name="sheet_confirm_title">%1$s wirklich öffnen?</string>
+    <string name="sheet_confirm_cancel">Lieber nicht, zurück</string>
+    <plurals name="sheet_confirm_open">
+        <item quantity="one">%1$s öffnen (%2$d Min.)</item>
+        <item quantity="other">%1$s öffnen (%2$d Min.)</item>
+    </plurals>
+</resources>
