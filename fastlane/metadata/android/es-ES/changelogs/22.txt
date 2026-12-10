@@ -1,0 +1,1 @@
+Limpieza de compilación para F-Droid (sin el plugin que descarga Java). La app no cambia.

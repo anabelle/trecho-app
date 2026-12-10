@@ -1,0 +1,1 @@
+Build cleanup for F-Droid (no Gradle toolchain download plugin). No changes to the app.
